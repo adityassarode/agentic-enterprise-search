@@ -1,23 +1,18 @@
-from langchain_community.document_loaders import WebBaseLoader
-from pathlib import Path
+from langchain_community.document_loaders import (
+    DirectoryLoader,
+    TextLoader
+)
+from langchain_core.documents import Document
 
-urls = [
-    "https://handbook.gitlab.com/handbook/engineering/",
-    "https://handbook.gitlab.com/handbook/security/",
-    "https://handbook.gitlab.com/handbook/people-group/"
-]
 
-def load_documents():
-    """Loads documents from the specified URLs and saves them to the data/documents folder."""
-    loader = WebBaseLoader(web_paths=urls)
+def load_documents() -> list[Document]:
+    loader = DirectoryLoader(
+        path="data/documents/gitlab-handbook-dataset",
+        glob="**/*.md",
+        loader_cls=TextLoader,
+        loader_kwargs={"encoding": "utf-8"},
+        recursive=True,
+        show_progress=True
+    )
 
-    docs = loader.load()
-
-    folder = Path("data/documents")
-    folder.mkdir(parents=True, exist_ok=True)
-
-    for i, doc in enumerate(docs):
-        file = folder / f"document_{i}.txt"
-        file.write_text(doc.page_content, encoding="utf-8")
-
-    return docs
+    return loader.load()

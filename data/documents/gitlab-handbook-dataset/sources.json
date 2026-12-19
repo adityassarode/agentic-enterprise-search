@@ -1,0 +1,812 @@
+{
+  "repository": "https://gitlab.com/gitlab-com/content-sites/handbook",
+  "source_revision": "dbaf3e99a5cb5b1aa7bc08008557dfa33b9eaace",
+  "license": {
+    "name": "MIT License",
+    "copyright": "Copyright (c) 2011-present GitLab B.V.",
+    "license_file": "LICENSE"
+  },
+  "documents": [
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/_index.md",
+      "original_repository_path": "content/handbook/total-rewards/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/",
+      "title": "GitLab's Guide to Total Rewards",
+      "sha256": "aeacc08a2b1bb2052c1be65ad5c1b4d335e57c4101083e302fadb7a7b5fc2374",
+      "size_bytes": 2081
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/_index.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/",
+      "title": "Benefits",
+      "sha256": "6d9ea2fc36bb65f5d84e993cd43c462366510b56d59810a4e855313ab67cf0ed",
+      "size_bytes": 6174
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/general-and-entity-benefits/_index.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/",
+      "title": "General & Entity Specific Benefits & Information",
+      "sha256": "bad1cd52632a91be8c8a999586154d20b4071032ad3c91f811e748013c9d82be",
+      "size_bytes": 27375
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/",
+      "title": "GitLab Inc (US) Benefits",
+      "sha256": "c7c0a5f7493e3e035980faf1d41978cdacf6a32a14c5a40d86a5f1af7371ece8",
+      "size_bytes": 46424
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/global-expansion/",
+      "title": "Global Expansion",
+      "sha256": "4c1b3481e5d1487f976c2868ee2db50630410d05162b4320b37106956463a69f",
+      "size_bytes": 44635
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/general-and-entity-benefits/financial-wellness.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/financial-wellness.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/financial-wellness/",
+      "title": "Financial Wellness",
+      "sha256": "6b1ef1e71f9f00c3378f352cca7988f778ab97cade6c184914fe74d260a4e241",
+      "size_bytes": 7365
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/remote-com/",
+      "title": "Remote.com",
+      "sha256": "bb6148f0903d9c569ac19d142d4d5f53a560a91c0ac0d99b564ab3cd1f24c2cd",
+      "size_bytes": 36608
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/modern-health.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/modern-health.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/modern-health/",
+      "title": "Modern Health",
+      "sha256": "8e9adb42583835d35d2de252eb18c0af7cba5f62535affd3756da1784dade8c2",
+      "size_bytes": 7148
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/canada-corp-benefits/",
+      "title": "GitLab Canada Corp",
+      "sha256": "61e6d569be44bb45c8a84dbeddf7066df1d1b8f7493f02ccc96ed15429389079",
+      "size_bytes": 12511
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/ltd-benefits-uk/",
+      "title": "GitLab LTD (UK) Benefits",
+      "sha256": "2388b53572d81dce7426ba78f6e66b1c4e40a1f00f7aeacbb96e94a1520f8a34",
+      "size_bytes": 36439
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/",
+      "title": "GitLab Ireland Ltd",
+      "sha256": "dcec122bf65b80cf5394ca10566048f4c2625130d67e2bef32d77fc148af0f11",
+      "size_bytes": 18635
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/pty-benefits-australia/",
+      "title": "PTY LTD Benefits",
+      "sha256": "b7e3d6e97b18e29928d41d2e17806e1e993fca2fc3752ab8ecc1541ea0504360",
+      "size_bytes": 28742
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/compensation/_index.md",
+      "original_repository_path": "content/handbook/total-rewards/compensation/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/compensation/",
+      "title": "Compensation at Gitlab",
+      "sha256": "89c2f6efc52d7f7647dcc7e2840dea27a0698b55e2f17609845ff8f769cafe15",
+      "size_bytes": 12841
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/compensation/compensation-review-cycle/_index.md",
+      "original_repository_path": "content/handbook/total-rewards/compensation/compensation-review-cycle/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/compensation/compensation-review-cycle/",
+      "title": "Annual Compensation Review Cycle",
+      "sha256": "37158730165aace7d9a7a40fac7597d238cd7db7c19d4edc4f905d95cac99787",
+      "size_bytes": 4288
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/incentives.md",
+      "original_repository_path": "content/handbook/total-rewards/incentives.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/incentives/",
+      "title": "Incentives at GitLab",
+      "sha256": "841b25992c3a230f0da25bb3e0f6370dcea009bed557991978ccdac6574f0e31",
+      "size_bytes": 40539
+    },
+    {
+      "category": "benefits",
+      "dataset_path": "gitlab-handbook-dataset/benefits/total-rewards/stock-options.md",
+      "original_repository_path": "content/handbook/total-rewards/stock-options.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/stock-options/",
+      "title": "Equity Compensation",
+      "sha256": "24a75276001ebe9d90afd2e7198104edc970583b35bc2748f4b64d2c2b9843d7",
+      "size_bytes": 23059
+    },
+    {
+      "category": "leave",
+      "dataset_path": "gitlab-handbook-dataset/leave/people-group/time-off-and-absence/_index.md",
+      "original_repository_path": "content/handbook/people-group/time-off-and-absence/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/",
+      "title": "Time Off and Absence at GitLab",
+      "sha256": "d580c6887c382a9210c4899b794684cd88654c48ef5843faf859cab450f3538b",
+      "size_bytes": 1225
+    },
+    {
+      "category": "leave",
+      "dataset_path": "gitlab-handbook-dataset/leave/people-group/time-off-and-absence/leave-types.md",
+      "original_repository_path": "content/handbook/people-group/time-off-and-absence/leave-types.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/",
+      "title": "Leave Types",
+      "sha256": "79d4dc410fb27c6da95bb844f740d0c38ce473036516d61b5dde3e0a04ba2330",
+      "size_bytes": 18767
+    },
+    {
+      "category": "leave",
+      "dataset_path": "gitlab-handbook-dataset/leave/people-group/time-off-and-absence/time-away-philosophy.md",
+      "original_repository_path": "content/handbook/people-group/time-off-and-absence/time-away-philosophy.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-away-philosophy/",
+      "title": "Time Away Philosophy",
+      "sha256": "2bda936a42706979339909b04125e1382564df4aa6f91d28a6a6fedf634c6466",
+      "size_bytes": 17468
+    },
+    {
+      "category": "leave",
+      "dataset_path": "gitlab-handbook-dataset/leave/people-group/time-off-and-absence/time-off-types.md",
+      "original_repository_path": "content/handbook/people-group/time-off-and-absence/time-off-types.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/",
+      "title": "Time Off Types",
+      "sha256": "3db32b26ee9a141b4c07005516d7f717fe80e56351d3c45eb0ac795e5d94f0a3",
+      "size_bytes": 30957
+    },
+    {
+      "category": "leave",
+      "dataset_path": "gitlab-handbook-dataset/leave/people-policies/leave-of-absence/_index.md",
+      "original_repository_path": "content/handbook/people-policies/leave-of-absence/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/",
+      "title": "Leave of Absence",
+      "sha256": "3557f25dde83ff1710840d6f22edd5bcdf8c6ecb707392abaac74b59c282bac1",
+      "size_bytes": 3417
+    },
+    {
+      "category": "leave",
+      "dataset_path": "gitlab-handbook-dataset/leave/people-policies/leave-of-absence/us.md",
+      "original_repository_path": "content/handbook/people-policies/leave-of-absence/us.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+      "title": "United States Leave of Absence Policies",
+      "sha256": "98c21d0534985da06487151abb8771b45696bec4a217cfb0cf29d178ddcf7f98",
+      "size_bytes": 38925
+    },
+    {
+      "category": "leave",
+      "dataset_path": "gitlab-handbook-dataset/leave/total-rewards/benefits/parental-leave-toolkit.md",
+      "original_repository_path": "content/handbook/total-rewards/benefits/parental-leave-toolkit.md",
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/parental-leave-toolkit/",
+      "title": "Leave of Absence Toolkit for Team Members and Managers",
+      "sha256": "54128296e0dd27846a2ceeb105c8989977497e3de1c632585495ed66f84321cd",
+      "size_bytes": 9457
+    },
+    {
+      "category": "onboarding",
+      "dataset_path": "gitlab-handbook-dataset/onboarding/people-group/general-onboarding/_index.md",
+      "original_repository_path": "content/handbook/people-group/general-onboarding/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/general-onboarding/",
+      "title": "GitLab Onboarding",
+      "sha256": "86790b9b2bdda7aea84c8481b6529de9b5a91be7a029c910dcda2d033d24892f",
+      "size_bytes": 10709
+    },
+    {
+      "category": "onboarding",
+      "dataset_path": "gitlab-handbook-dataset/onboarding/people-group/general-onboarding/onboarding-buddies.md",
+      "original_repository_path": "content/handbook/people-group/general-onboarding/onboarding-buddies.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/general-onboarding/onboarding-buddies/",
+      "title": "GitLab Onboarding Buddies",
+      "sha256": "0421e283dcdb917015b6c4a1536169b3ba9d1fab014c2b3457f0b3c0e00bf610",
+      "size_bytes": 11226
+    },
+    {
+      "category": "onboarding",
+      "dataset_path": "gitlab-handbook-dataset/onboarding/people-group/general-onboarding/mr-buddies.md",
+      "original_repository_path": "content/handbook/people-group/general-onboarding/mr-buddies.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/general-onboarding/mr-buddies/",
+      "title": "Merge Request Buddies",
+      "sha256": "fc71c53faa384f153779ccaf31bbedbe9b860880522e8606516c4233f8d85cab",
+      "size_bytes": 2352
+    },
+    {
+      "category": "onboarding",
+      "dataset_path": "gitlab-handbook-dataset/onboarding/company/culture/all-remote/onboarding.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/onboarding.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/onboarding/",
+      "title": "The complete guide to remote onboarding for new-hires",
+      "sha256": "45f2c6af79af0086a27514d8cc459adbd10375678a2e4b20155548bbc056e581",
+      "size_bytes": 20137
+    },
+    {
+      "category": "onboarding",
+      "dataset_path": "gitlab-handbook-dataset/onboarding/engineering/workflow/developer-onboarding.md",
+      "original_repository_path": "content/handbook/engineering/workflow/developer-onboarding.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/developer-onboarding/",
+      "title": "Developer Onboarding",
+      "sha256": "f79efe0ebbc1c5e28d725063ebb5adc5a1be8ab003ac010d752840c248ff767e",
+      "size_bytes": 8745
+    },
+    {
+      "category": "remote_work",
+      "dataset_path": "gitlab-handbook-dataset/remote_work/company/culture/all-remote/_index.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/",
+      "title": "All Remote",
+      "sha256": "c79ca92890a2dd6194c7b5c9ca85a236d96f78d1e2fa09bebc9d5f0d867b60b7",
+      "size_bytes": 23870
+    },
+    {
+      "category": "remote_work",
+      "dataset_path": "gitlab-handbook-dataset/remote_work/company/culture/all-remote/getting-started.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/getting-started.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/getting-started/",
+      "title": "The complete guide to starting a remote job",
+      "sha256": "9cc7c981b2f648d96e2bed12ec74432aa02332dcfc67e3d5051e866fff2af063",
+      "size_bytes": 26521
+    },
+    {
+      "category": "remote_work",
+      "dataset_path": "gitlab-handbook-dataset/remote_work/company/culture/all-remote/remote-work-starter-guide.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/remote-work-starter-guide.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/remote-work-starter-guide/",
+      "title": "Remote/work-from-home starter guide",
+      "sha256": "515843b3ee2e98252e7b15189169f1c453ea2fd781655bbb21025c2e732de36c",
+      "size_bytes": 9463
+    },
+    {
+      "category": "remote_work",
+      "dataset_path": "gitlab-handbook-dataset/remote_work/company/culture/all-remote/non-linear-workday.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/non-linear-workday.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/non-linear-workday/",
+      "title": "The complete guide to asynchronous and non-linear working",
+      "sha256": "29d045d2ea4e3ac8a3bbab4e0df4515b39a824735f26ca64308a5735c97dd6d3",
+      "size_bytes": 21073
+    },
+    {
+      "category": "remote_work",
+      "dataset_path": "gitlab-handbook-dataset/remote_work/company/culture/all-remote/workspace.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/workspace.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/workspace/",
+      "title": "How to create the perfect home office setup for remote working",
+      "sha256": "1cf44a7db67ae4956926a2e195e2f295e93be81a1eef9259cb1a5362ffd80b81",
+      "size_bytes": 31638
+    },
+    {
+      "category": "remote_work",
+      "dataset_path": "gitlab-handbook-dataset/remote_work/company/culture/all-remote/remote-work-emergency-plan.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/remote-work-emergency-plan.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/remote-work-emergency-plan/",
+      "title": "Remote work emergency plan: What to do (and where to start)",
+      "sha256": "ab98cd28fa9ce2ffa70aa14de34318326b8e27025a712f86a1a3f56556c9a36f",
+      "size_bytes": 9654
+    },
+    {
+      "category": "remote_work",
+      "dataset_path": "gitlab-handbook-dataset/remote_work/company/culture/all-remote/remote-benefits.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/remote-benefits.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/remote-benefits/",
+      "title": "A complete guide to the benefits of an all-remote company",
+      "sha256": "4252efc8a9c841c708495610ecb62a134c8acd168cf5ed3e81467e8847bb4f8a",
+      "size_bytes": 22957
+    },
+    {
+      "category": "remote_work",
+      "dataset_path": "gitlab-handbook-dataset/remote_work/company/culture/all-remote/being-a-great-remote-manager.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/being-a-great-remote-manager.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/being-a-great-remote-manager/",
+      "title": "How to be a great remote manager - the complete guide",
+      "sha256": "077c91d3f9a140ad727a363dfe65539b04e65e37163f5cf5e2561c3541e947e4",
+      "size_bytes": 31895
+    },
+    {
+      "category": "communication",
+      "dataset_path": "gitlab-handbook-dataset/communication/communication/_index.md",
+      "original_repository_path": "content/handbook/communication/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/communication/",
+      "title": "GitLab Communication",
+      "sha256": "2328f8def18142113493e237e149148371b435930e95f2f5d4b916a197f7ea99",
+      "size_bytes": 156873
+    },
+    {
+      "category": "communication",
+      "dataset_path": "gitlab-handbook-dataset/communication/communication/chat.md",
+      "original_repository_path": "content/handbook/communication/chat.md",
+      "source_url": "https://handbook.gitlab.com/handbook/communication/chat/",
+      "title": "GitLab Communication Chat",
+      "sha256": "b2130710fc84f2295955b19548c28d007dec147bb01063ad1687a593cb246eb6",
+      "size_bytes": 31658
+    },
+    {
+      "category": "communication",
+      "dataset_path": "gitlab-handbook-dataset/communication/communication/sync-vs-async-culture.md",
+      "original_repository_path": "content/handbook/communication/sync-vs-async-culture.md",
+      "source_url": "https://handbook.gitlab.com/handbook/communication/sync-vs-async-culture/",
+      "title": "Sync vs. Async Culture",
+      "sha256": "228d8b9f05f24791373468dabb01adf13904d87750e8b48608fcacc93e6fc0fe",
+      "size_bytes": 6372
+    },
+    {
+      "category": "communication",
+      "dataset_path": "gitlab-handbook-dataset/communication/communication/confidentiality-levels.md",
+      "original_repository_path": "content/handbook/communication/confidentiality-levels.md",
+      "source_url": "https://handbook.gitlab.com/handbook/communication/confidentiality-levels/",
+      "title": "Confidentiality levels",
+      "sha256": "36adc4263bc31e971661b94e4a1bc0f26d4d742982491a3bf250dabc89596660",
+      "size_bytes": 13342
+    },
+    {
+      "category": "communication",
+      "dataset_path": "gitlab-handbook-dataset/communication/communication/deep-dives.md",
+      "original_repository_path": "content/handbook/communication/deep-dives.md",
+      "source_url": "https://handbook.gitlab.com/handbook/communication/deep-dives/",
+      "title": "Deep Dives",
+      "sha256": "50ef328f6dd3b345aebc59751e83c6cfa31c0ab124d62606f0174d8999d4a211",
+      "size_bytes": 4168
+    },
+    {
+      "category": "communication",
+      "dataset_path": "gitlab-handbook-dataset/communication/company/culture/all-remote/meetings.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/meetings.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/meetings/",
+      "title": "All-Remote Meetings",
+      "sha256": "5e37c91bfbe2553c08eb3d0c2973788230bb55c9f73e1ddac58bb5c0f1e0dac0",
+      "size_bytes": 40326
+    },
+    {
+      "category": "communication",
+      "dataset_path": "gitlab-handbook-dataset/communication/company/culture/all-remote/live-doc-meetings.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/live-doc-meetings.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/live-doc-meetings/",
+      "title": "GitLab Meeting Best Practices: Live Doc Meetings",
+      "sha256": "5b22becd8df51e2032b29607581b0fcd06ed6e1dfe2442ff2fc7d42a884a931c",
+      "size_bytes": 11773
+    },
+    {
+      "category": "communication",
+      "dataset_path": "gitlab-handbook-dataset/communication/company/culture/all-remote/informal-communication.md",
+      "original_repository_path": "content/handbook/company/culture/all-remote/informal-communication.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/all-remote/informal-communication/",
+      "title": "Informal Communication in an all-remote environment",
+      "sha256": "e758253771b0bc0f7006ac32e867d1bba96454f931cd68e9555695a05aa2024c",
+      "size_bytes": 39464
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/_index.md",
+      "original_repository_path": "content/handbook/engineering/workflow/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/",
+      "title": "Engineering Workflow",
+      "sha256": "6fc0cfabcf34dcbe3747b8b7f3c4ffb4c541302fa489a371ceb67a222292234a",
+      "size_bytes": 69434
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/code-review.md",
+      "original_repository_path": "content/handbook/engineering/workflow/code-review.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/code-review/",
+      "title": "Code Review Guidelines",
+      "sha256": "ee1536a281e4a6eb9f11bdbd00c049093a928c11a7ef55b65486bd299572b78a",
+      "size_bytes": 52976
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/reviewer-values.md",
+      "original_repository_path": "content/handbook/engineering/workflow/reviewer-values.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/reviewer-values/",
+      "title": "Code Review Values",
+      "sha256": "3081b96fdd66de84ac0f0e84dd1958bf8521c28b1f094f72d78dbaee369014d7",
+      "size_bytes": 14422
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/iteration.md",
+      "original_repository_path": "content/handbook/engineering/workflow/iteration.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/iteration/",
+      "title": "Iteration",
+      "sha256": "f5634d5711a22769df0b619eb7449044b069a1a41bb8d1f388ff77fc86116e04",
+      "size_bytes": 4587
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/development-processes/rollout-plans.md",
+      "original_repository_path": "content/handbook/engineering/workflow/development-processes/rollout-plans.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/development-processes/rollout-plans/",
+      "title": "Rollout Plan Process for Development",
+      "sha256": "f2aec3e59fb26c8fb2fbdce87121ef5c0d477a5ad4b8516c63531e7a2cfc3d32",
+      "size_bytes": 6313
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/development-processes/follow-the-sun-coverage.md",
+      "original_repository_path": "content/handbook/engineering/workflow/development-processes/follow-the-sun-coverage.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/development-processes/follow-the-sun-coverage/",
+      "title": "Follow the Sun Coverage - Development Department",
+      "sha256": "9a27e30612954809be4c52e8bba48cae74af961ac8c3db058983583697b9a83c",
+      "size_bytes": 6571
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/development/principles.md",
+      "original_repository_path": "content/handbook/engineering/development/principles.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/development/principles/",
+      "title": "Engineering Principles",
+      "sha256": "534bd6bd6fbfc7769c590a5badefd30382fb88015f1ae7acad42f0062376f903",
+      "size_bytes": 24515
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/development/required-approvals.md",
+      "original_repository_path": "content/handbook/engineering/development/required-approvals.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/development/required-approvals/",
+      "title": "Development Required Approvals",
+      "sha256": "ce8a0d82f8e8099f1c9c63a38a2dbf668f65a1e7a81d53ce9e9f8d4d491c80e1",
+      "size_bytes": 3598
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/deployments-and-releases/_index.md",
+      "original_repository_path": "content/handbook/engineering/deployments-and-releases/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/deployments-and-releases/",
+      "title": "Deployments and Releases",
+      "sha256": "f14ba047f7c6d78d8c7cb94b2acfe1ce2fd677d9c31fc22965c52c1f7f466b00",
+      "size_bytes": 20820
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/root-cause-analysis.md",
+      "original_repository_path": "content/handbook/engineering/workflow/root-cause-analysis.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/root-cause-analysis/",
+      "title": "Root Cause Analysis",
+      "sha256": "c3fd498a59c3c8ec990c6f17a5129aa0e61ca92f16ed355426238758cb9b356b",
+      "size_bytes": 4661
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/automation.md",
+      "original_repository_path": "content/handbook/engineering/workflow/automation.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/automation/",
+      "title": "Guidelines for automation and access tokens",
+      "sha256": "265db102ce10b7efa5bfde7cdf32aa6d4d6ff8ee4170c1017134388338f2d5fc",
+      "size_bytes": 7511
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/gitlab-repositories.md",
+      "original_repository_path": "content/handbook/engineering/workflow/gitlab-repositories.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/gitlab-repositories/",
+      "title": "GitLab Repositories",
+      "sha256": "40c76aad677dff9c6bbfa422a86fd63f94cb22219ecc3f26baed914f147fd82e",
+      "size_bytes": 10286
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/engineering-innovation.md",
+      "original_repository_path": "content/handbook/engineering/workflow/engineering-innovation.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/engineering-innovation/",
+      "title": "Innovation at GitLab",
+      "sha256": "0ebfdb30652eafdab076233b8e550e9461cd204b051aeb132916145cf06a604f",
+      "size_bytes": 15612
+    },
+    {
+      "category": "engineering",
+      "dataset_path": "gitlab-handbook-dataset/engineering/engineering/workflow/ai-assisted-development/_index.md",
+      "original_repository_path": "content/handbook/engineering/workflow/ai-assisted-development/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/workflow/ai-assisted-development/",
+      "title": "AI-Assisted Development Playbook",
+      "sha256": "3ea7565db8137fee3e523026f2c55bdeda5ec0b26031e3cef14054f3f44d1f1d",
+      "size_bytes": 20463
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/security-and-technology-policies/change-management-policy.md",
+      "original_repository_path": "content/handbook/security/security-and-technology-policies/change-management-policy.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/security-and-technology-policies/change-management-policy/",
+      "title": "Change Management Policy",
+      "sha256": "e4eb7fdd5d8f94063c983ad77b1bb2665979006226b3e6ca1b9125c7c7133702",
+      "size_bytes": 3490
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/security-and-technology-policies/access-management-policy.md",
+      "original_repository_path": "content/handbook/security/security-and-technology-policies/access-management-policy.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/security-and-technology-policies/access-management-policy/",
+      "title": "Access Management Policy",
+      "sha256": "982cb3533f828a3988a01c3f78789b1c9c96f01ab051d889e950bd0c3d1a60d1",
+      "size_bytes": 1829
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/security-and-technology-policies/software-development-lifecycle-policy.md",
+      "original_repository_path": "content/handbook/security/security-and-technology-policies/software-development-lifecycle-policy.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/security-and-technology-policies/software-development-lifecycle-policy/",
+      "title": "Software Development Lifecycle Policy",
+      "sha256": "b7167c332d2b786b34d954ecd76a99ef1ca7518875b0a60fdfc285c909f378f9",
+      "size_bytes": 2162
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/security-and-technology-policies/audit-logging-policy.md",
+      "original_repository_path": "content/handbook/security/security-and-technology-policies/audit-logging-policy.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/security-and-technology-policies/audit-logging-policy/",
+      "title": "GitLab Audit Logging Policy",
+      "sha256": "ce818aa5965ef0630816220cef6b530dd77bc310d70fabd2e373b94c97c96b07",
+      "size_bytes": 2259
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/security-and-technology-policies/penetration-testing-policy.md",
+      "original_repository_path": "content/handbook/security/security-and-technology-policies/penetration-testing-policy.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/security-and-technology-policies/penetration-testing-policy/",
+      "title": "Penetration Testing Policy",
+      "sha256": "8fb8ba0c0cfc75dcacff349faa484932aa9c208d29f1b807d0ab696ea4bd5989",
+      "size_bytes": 2208
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/policies_and_standards/data-classification-standard.md",
+      "original_repository_path": "content/handbook/security/policies_and_standards/data-classification-standard.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/policies_and_standards/data-classification-standard/",
+      "title": "GitLab Data Classification Standard",
+      "sha256": "2745d85c84572c545091bdfa72457e889fbf1d05ced3d71e32e16a0bfdf20fbd",
+      "size_bytes": 12436
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/product-security/vulnerability-management/_index.md",
+      "original_repository_path": "content/handbook/security/product-security/vulnerability-management/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/",
+      "title": "Vulnerability Management",
+      "sha256": "15de476fbf994c22f647014886c42bf35e618ab65e588d069f847be8d49ba918",
+      "size_bytes": 12238
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/product-security/vulnerability-management/lifecycle.md",
+      "original_repository_path": "content/handbook/security/product-security/vulnerability-management/lifecycle.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/lifecycle/",
+      "title": "Vulnerability Lifecycle",
+      "sha256": "742f55622bc73bc8b3de7416158fa23502d2806da453ba5f49635891013eb026",
+      "size_bytes": 9254
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/product-security/vulnerability-management/sla.md",
+      "original_repository_path": "content/handbook/security/product-security/vulnerability-management/sla.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/sla/",
+      "title": "Vulnerability Resolution SLAs",
+      "sha256": "8ba85f73eeeb850d60941433d781cbd873c9ea4e97e6301dca040d98dd5adf38",
+      "size_bytes": 13720
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/product-security/vulnerability-management/infrastructure-vulnerability-procedure.md",
+      "original_repository_path": "content/handbook/security/product-security/vulnerability-management/infrastructure-vulnerability-procedure.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/infrastructure-vulnerability-procedure/",
+      "title": "Infrastructure Vulnerability Management Procedure",
+      "sha256": "40c312dc9125d6d3466f02b40643b5de9fbb2d75fe7002c49fd2801c269513fe",
+      "size_bytes": 12968
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/security-operations/sirt/sec-incident-response.md",
+      "original_repository_path": "content/handbook/security/security-operations/sirt/sec-incident-response.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/security-operations/sirt/sec-incident-response/",
+      "title": "Security Incident Response Guide",
+      "sha256": "f66c7f34e11f978b60519558403def7e9c6c955d9271dfcd7d7cda5d27e1b7bd",
+      "size_bytes": 18191
+    },
+    {
+      "category": "security",
+      "dataset_path": "gitlab-handbook-dataset/security/security/security-operations/sirt/security-incident-communication-plan.md",
+      "original_repository_path": "content/handbook/security/security-operations/sirt/security-incident-communication-plan.md",
+      "source_url": "https://handbook.gitlab.com/handbook/security/security-operations/sirt/security-incident-communication-plan/",
+      "title": "Security Incident Communications Plan",
+      "sha256": "525b3d2858ef23a2cdb5238430943e642155ff7757f3aa23c38905213c3cf16b",
+      "size_bytes": 28092
+    },
+    {
+      "category": "company",
+      "dataset_path": "gitlab-handbook-dataset/company/company/culture/_index.md",
+      "original_repository_path": "content/handbook/company/culture/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/",
+      "title": "GitLab Culture",
+      "sha256": "76bc4447d015d4ccf1b8195286da8f416d433226d55e615f065a5f8e7578a98f",
+      "size_bytes": 3900
+    },
+    {
+      "category": "company",
+      "dataset_path": "gitlab-handbook-dataset/company/company/culture/ecoc.md",
+      "original_repository_path": "content/handbook/company/culture/ecoc.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/culture/ecoc/",
+      "title": "GitLab Events Code of Conduct",
+      "sha256": "3590345299cdaef0fc6bebfc8a8a753965a478dc8a694c6ebf332c191d5e6603",
+      "size_bytes": 8160
+    },
+    {
+      "category": "company",
+      "dataset_path": "gitlab-handbook-dataset/company/company/operating-principles/_index.md",
+      "original_repository_path": "content/handbook/company/operating-principles/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/operating-principles/",
+      "title": "Operating Principles",
+      "sha256": "b1b1d3d707341e0e5c35301ef25f926a45b1b92323f3768571d5eadd3fc5a0d7",
+      "size_bytes": 4693
+    },
+    {
+      "category": "company",
+      "dataset_path": "gitlab-handbook-dataset/company/company/operating-principles/ownership-mindset.md",
+      "original_repository_path": "content/handbook/company/operating-principles/ownership-mindset.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/operating-principles/ownership-mindset/",
+      "title": "What “Ownership Mindset” means at GitLab",
+      "sha256": "c9c4834d3f66a616b9d0b8569a13f0e227ba264fe553bf839bde006374bffa7b",
+      "size_bytes": 6284
+    },
+    {
+      "category": "company",
+      "dataset_path": "gitlab-handbook-dataset/company/company/mission.md",
+      "original_repository_path": "content/handbook/company/mission.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/mission/",
+      "title": "GitLab Mission",
+      "sha256": "05d8d1f57827402ebc86c18df770070b3bb2c857a8e90354bae0fc02905dcba9",
+      "size_bytes": 9956
+    },
+    {
+      "category": "company",
+      "dataset_path": "gitlab-handbook-dataset/company/company/purpose.md",
+      "original_repository_path": "content/handbook/company/purpose.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/purpose/",
+      "title": "GitLab Purpose",
+      "sha256": "d1a1f3f4aa01867d7115e262695e86920228f4208cbdefa8080ed89593eb1e43",
+      "size_bytes": 8526
+    },
+    {
+      "category": "company",
+      "dataset_path": "gitlab-handbook-dataset/company/company/vision.md",
+      "original_repository_path": "content/handbook/company/vision.md",
+      "source_url": "https://handbook.gitlab.com/handbook/company/vision/",
+      "title": "GitLab Vision",
+      "sha256": "0f31205e175e23c8d00ff225d05123485b85b437bee376c561783f353cd8e94d",
+      "size_bytes": 4250
+    },
+    {
+      "category": "performance",
+      "dataset_path": "gitlab-handbook-dataset/performance/people-group/talent-assessment.md",
+      "original_repository_path": "content/handbook/people-group/talent-assessment.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/talent-assessment/",
+      "title": "Talent Assessment",
+      "sha256": "b64baaf7136acac5b8bba252332219550740d61bb18e5810f8f292ae00a10b07",
+      "size_bytes": 96368
+    },
+    {
+      "category": "performance",
+      "dataset_path": "gitlab-handbook-dataset/performance/people-group/promotions-transfers.md",
+      "original_repository_path": "content/handbook/people-group/promotions-transfers.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/promotions-transfers/",
+      "title": "Promotions and Transfers",
+      "sha256": "618703b11d3880746fef8590994430ff035474cb8a284be2d65828136569699c",
+      "size_bytes": 58728
+    },
+    {
+      "category": "performance",
+      "dataset_path": "gitlab-handbook-dataset/performance/people-group/quarterly-talent-review.md",
+      "original_repository_path": "content/handbook/people-group/quarterly-talent-review.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/quarterly-talent-review/",
+      "title": "Quarterly Talent Review (QTR)",
+      "sha256": "d14cecfd6ea2dd209439584df7679792cea8d8e4744cf5fa5fd3337ed8d658d3",
+      "size_bytes": 4407
+    },
+    {
+      "category": "performance",
+      "dataset_path": "gitlab-handbook-dataset/performance/people-group/360-feedback.md",
+      "original_repository_path": "content/handbook/people-group/360-feedback.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/360-feedback/",
+      "title": "360 Feedback",
+      "sha256": "ffa90e5fb56baaab83174357235fabe4a7708f444060950b8befc2a2bbbeede3",
+      "size_bytes": 15505
+    },
+    {
+      "category": "performance",
+      "dataset_path": "gitlab-handbook-dataset/performance/people-group/guidance-on-feedback.md",
+      "original_repository_path": "content/handbook/people-group/guidance-on-feedback.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/guidance-on-feedback/",
+      "title": "Guidance on Feedback",
+      "sha256": "3a7007a0f1358c0001859a775cd9bdac9f62de5cb7d4ad897301bf183f945a71",
+      "size_bytes": 14188
+    },
+    {
+      "category": "career_development",
+      "dataset_path": "gitlab-handbook-dataset/career_development/people-group/learning-and-development/_index.md",
+      "original_repository_path": "content/handbook/people-group/learning-and-development/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/",
+      "title": "Talent Development",
+      "sha256": "a39afd3fe051ca7c713463a3d78524f86e029955f2b4b323e35bd7f947881805",
+      "size_bytes": 12985
+    },
+    {
+      "category": "career_development",
+      "dataset_path": "gitlab-handbook-dataset/career_development/people-group/learning-and-development/career-development/_index.md",
+      "original_repository_path": "content/handbook/people-group/learning-and-development/career-development/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/career-development/",
+      "title": "Career Development and Mobility",
+      "sha256": "fa7d042eb004c2a5e33ede5307545a49a25572d53a1a9c423bb6f831508f9bbe",
+      "size_bytes": 19639
+    },
+    {
+      "category": "career_development",
+      "dataset_path": "gitlab-handbook-dataset/career_development/people-group/learning-and-development/career-development/igp-guide.md",
+      "original_repository_path": "content/handbook/people-group/learning-and-development/career-development/igp-guide.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/career-development/igp-guide/",
+      "title": "Your Individual Growth Plan (IGP) Journey",
+      "sha256": "34b2ec6832688c41b75b47b192242c712e88424b5d6538746ea4ba6d59e5952e",
+      "size_bytes": 8988
+    },
+    {
+      "category": "career_development",
+      "dataset_path": "gitlab-handbook-dataset/career_development/people-group/learning-and-development/growth-and-development/_index.md",
+      "original_repository_path": "content/handbook/people-group/learning-and-development/growth-and-development/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/",
+      "title": "Growth and Development Fund",
+      "sha256": "48edab1174f2d921061c5fe8850cb9669cc87ee6308e475631eacd1099b2ec64",
+      "size_bytes": 11970
+    },
+    {
+      "category": "career_development",
+      "dataset_path": "gitlab-handbook-dataset/career_development/people-group/learning-and-development/mentor/_index.md",
+      "original_repository_path": "content/handbook/people-group/learning-and-development/mentor/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/people-group/learning-and-development/mentor/",
+      "title": "Mentoring at GitLab",
+      "sha256": "a463e310d791ee93309adf84f1ad1ef820cc7d5877818276e498d79db81008fc",
+      "size_bytes": 20071
+    },
+    {
+      "category": "career_development",
+      "dataset_path": "gitlab-handbook-dataset/career_development/engineering/careers/_index.md",
+      "original_repository_path": "content/handbook/engineering/careers/_index.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/careers/",
+      "title": "Engineering Career Development",
+      "sha256": "479bedbbdf1bd6942dbe385f67349bf461fde4c768cda95f72dfe083ddc2c195",
+      "size_bytes": 36957
+    },
+    {
+      "category": "career_development",
+      "dataset_path": "gitlab-handbook-dataset/career_development/engineering/careers/management/management-career-development.md",
+      "original_repository_path": "content/handbook/engineering/careers/management/management-career-development.md",
+      "source_url": "https://handbook.gitlab.com/handbook/engineering/careers/management/management-career-development/",
+      "title": "Engineering Management Career Development",
+      "sha256": "1320f024409ab3420e38369249d3ec8d119328ccdd49aca17bae0da9f2b8ab83",
+      "size_bytes": 3166
+    }
+  ]
+}

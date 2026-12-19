@@ -12,3 +12,5 @@ sentence-transformers
 pytest
 beautifulsoup4
 langchain_huggingface 
+langchain-tavily
+langgraph-checkpoint-sqlite
