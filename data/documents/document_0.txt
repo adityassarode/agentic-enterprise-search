@@ -1,0 +1,13243 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Engineering | The GitLab Handbook
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The GitLab Handbook
+
+
+
+
+GitLab
+
+
+Handbook
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Toggle theme
+
+
+
+
+
+      Light
+      
+
+
+
+
+
+      Dark
+      
+
+
+
+
+
+      Auto
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The Handbook
+
+
+
+About GitLab
+
+
+
+AMAs
+
+
+Being a public company
+
+
+Cadence
+
+
+E-Group offsite
+
+
+
+Be clear about sticky bears
+
+
+
+
+E-Group Weekly
+
+
+Family and Friends Day
+
+
+GitLab All-Company Meetings
+
+
+GitLab Culture
+
+
+
+Executive Connect events
+
+
+All Remote
+
+
+
+A complete guide to the benefits of an all-remote company
+
+
+All-Remote Meetings
+
+
+Building and reinforcing a sustainable remote work culture
+
+
+Combating burnout, isolation, and anxiety in the remote workplace
+
+
+Considerations for working while traveling
+
+
+GitLab for Remote Teams
+
+
+GitLab Meeting Best Practices: Live Doc Meetings
+
+
+GitLab's Guide to All-Remote
+
+
+
+Remote Guide for Design Teams
+
+
+Remote Guide for Finance Teams
+
+
+Remote Guide for Legal Teams
+
+
+Remote Guide for People Operations
+
+
+
+
+How do you collaborate and whiteboard remotely?
+
+
+
+Collaborative Whiteboard Configurations
+
+
+
+
+How to be a great remote manager - the complete guide
+
+
+How to create the perfect home office setup for remote working
+
+
+Informal Communication in an all-remote environment
+
+
+Our long-term vision for remote work
+
+
+Parenting as a remote worker
+
+
+Remote work emergency plan: What to do (and where to start)
+
+
+Remote/work-from-home starter guide
+
+
+Scaling an all-remote team
+
+
+The 10 models of remote and hybrid work
+
+
+The complete guide to asynchronous and non-linear working
+
+
+The complete guide to remote onboarding for new-hires
+
+
+The complete guide to starting a remote job
+
+
+The definitive guide to all-remote work and its drawbacks
+
+
+The definitive guide to remote internships
+
+
+The GitLab Test — 12 Steps to Better Remote
+
+
+The importance of a handbook-first approach to communication
+
+
+The phases of remote adaptation
+
+
+The Remote Work Report 2021
+
+
+What not to do when implementing remote: don't replicate the in-office experience remotely
+
+
+Why GitLab uses the term all-remote to describe its 100% remote workforce
+
+
+Work-From-Home Field Guide
+
+
+
+
+Cross-Culture Collaboration Guide
+
+
+Diversity, Inclusion & Belonging
+
+
+
+ Recognizing Bias in Decision-Making
+
+
+Advisory Group Members
+
+
+Being Inclusive
+
+
+DIB Working Group
+
+
+
+Inclusive Practices
+
+
+
+
+Diversity Inclusion & Belonging Communications Strategy
+
+
+Engineering Initiatives
+
+
+Identity data
+
+
+Leadership Diversity Inclusion & Belonging Council
+
+
+Neurodivergence and NeuroInclusion at GitLab
+
+
+
+NeuroInclusion in Practice
+
+
+Support, Accommodations & Resources
+
+
+Understanding Neurodivergence
+
+
+
+
+Speaker Series
+
+
+Sponsorship Program Guide
+
+
+The Ally Lab
+
+
+TMxG – Team Member Resource and Advocacy Group Guide
+
+
+
+GitLab Mental Health Team Member Advocacy Group (TMAG)
+
+
+TMAG - Generational Understanding
+
+
+TMRG - API (Asian-Pacific Islander)
+
+
+TMRG - Black@GitLab
+
+
+TMRG - Caregivers
+
+
+TMRG - Gente
+
+
+TMRG - GitLab Disability & Neurodivergence
+
+
+TMRG - GitLab Pride
+
+
+
+The GitLab Pride Mentorship
+
+
+
+
+TMRG - GitLab Women
+
+
+
+Activate your Agile Career
+
+
+The GitLab Mentorship Program hosted by the Women TMRG
+
+
+
+
+TMRG - Global Voices
+
+
+TMxG Leadership Resources
+
+
+
+Definitions: What Counts?
+
+
+Event Planning Guide
+
+
+Executive Sponsorship for TMxGs
+
+
+Measuring Impact
+
+
+Quarterly Planning Guide
+
+
+Templates &amp; Tools
+
+
+
+
+
+
+
+
+GitLab CEO 101
+
+
+GitLab Events Code of Conduct
+
+
+GitLab Songbook
+
+
+GitLab Summit
+
+
+
+Previous GitLab Contributes & Summits
+
+
+
+
+
+
+GitLab licensing technology to independent Chinese company FAQ
+
+
+GitLab Mission
+
+
+GitLab Purpose
+
+
+GitLab Vision
+
+
+History of GitLab
+
+
+Infrastructure Standards
+
+
+
+Infrastructure Helpdesk and Support
+
+
+Infrastructure Labels and Tags
+
+
+Infrastructure Standards - Policies
+
+
+Infrastructure Standards - Realms
+
+
+
+Engineering Infrastructure Realm
+
+
+
+Engineering Infrastructure Realm Labels and Tags
+
+
+
+
+GitLab.com SaaS Realm
+
+
+
+GitLab.com SaaS Realm Labels and Tags
+
+
+
+
+Infrastructure Shared Services Realm
+
+
+
+Infrastructure Shared Services Realm Labels and Tags
+
+
+
+
+IT Realm
+
+
+
+IT Realm Labels and Tags
+
+
+
+
+Sandbox Cloud Realm
+
+
+
+Sandbox Realm Labels and Tags
+
+
+
+
+Security Realm
+
+
+
+Security Realm Labels and Tags
+
+
+
+
+
+
+Infrastructure Standards - Tutorials
+
+
+
+Infrastructure Groups Tutorials
+
+
+
+Infrastructure Standards - Tutorials - Group Access Request
+
+
+
+
+Infrastructure Realm Tutorials
+
+
+
+Infrastructure Standards - Tutorials - Realm Creation Request
+
+
+
+
+
+
+
+
+KPIs
+
+
+Meet Our Team
+
+
+Only Healthy Constraints
+
+
+Operating Principles
+
+
+
+What “Ownership Mindset” means at GitLab
+
+
+
+
+Organizational Structure
+
+
+Our stewardship of GitLab
+
+
+Quote to Cash
+
+
+Still a Startup
+
+
+Team Pets
+
+
+Working Groups
+
+
+
+Account Escalation Process
+
+
+AI Integration
+
+
+AI Security Working Group
+
+
+AI-Native Hiring Working Group
+
+
+API Vision
+
+
+Architecture Kickoff Working Group
+
+
+Automotive Development
+
+
+Bounded Contexts Working Group
+
+
+Category Leadership Working Group
+
+
+China Service Working Group
+
+
+CI Queue Time Stabilization Working Group
+
+
+CI/CD Build Speed (time-to-result)
+
+
+ClickHouse Working Group
+
+
+Cloud Native Tools Strategy Working Group
+
+
+Commercial & Licensing Working Group
+
+
+Continuous Scanning Working Group
+
+
+Contributor Growth
+
+
+Cross-Functional Prioritization
+
+
+Customer Use Case Adoption
+
+
+Dashboards
+
+
+Data POC Working Group
+
+
+Database Scalability Working Group
+
+
+
+Read-Mostly Data
+
+
+Time-Decay Data
+
+
+
+
+Dedicated Cross-Functional Working Group
+
+
+Demo & Test data working group
+
+
+Development Metrics Working Group
+
+
+DevSecOps Adoption
+
+
+Digital SMB + SA Working Group
+
+
+Disaster Recovery Working Group
+
+
+Dogfood Plan Working Group
+
+
+Ecommerce Motion
+
+
+Emerging Talent
+
+
+Engineering Career Matrices Working Group
+
+
+Engineering Internship
+
+
+Enterprise Market Leadership Working Group
+
+
+Event Stream Working Group
+
+
+Expense Management Working Group
+
+
+Experimentation Working Group
+
+
+Feature Flag usage Working Group
+
+
+Feature Testing Working Group
+
+
+FedRAMP Execution Working Group
+
+
+Frontend Observability Working Group
+
+
+Frontend Vision Group
+
+
+FY21 Product Engagement Actions
+
+
+GCP Partnership Working Group
+
+
+GitHost Migration Working Group
+
+
+GitLab Administration Working Group
+
+
+gitlab-ui (CSS and Reusable Components)
+
+
+GitLab.com Cost Working Group
+
+
+GitLab.com Revenue Working Group
+
+
+GitLab.com SAAS Data Pipeline
+
+
+GTM Product Usage Data
+
+
+High Performing Teams and Product Division
+
+
+IACV and Delta ARR
+
+
+IC Gearing Working Group
+
+
+Improve Ops Quality
+
+
+Incident Response Lifecycle
+
+
+Internship Pilot Working Group
+
+
+Isolation Working Group
+
+
+
+Fault Tolerance
+
+
+
+
+Issue Prioritization Framework
+
+
+Keep Around Refs Working Group
+
+
+Kubernetes Migration Working Group
+
+
+Learning Experience Working Group
+
+
+Learning Restructure Working Group
+
+
+Licensing and Transactions Improvements Working Group
+
+
+Lighthouse Metric Definitions
+
+
+Log Aggregation Working Group
+
+
+Logging Working Group
+
+
+Maintainership
+
+
+Major Releases Working Group
+
+
+Merge Request Report Widgets Working Group
+
+
+Minorities in Tech - Pilot Mentoring Program Working Group
+
+
+MLOps Working Group
+
+
+Modern Applications Go-To-Market
+
+
+Next Architecture Workflow
+
+
+Object Storage Working Group
+
+
+Performance Indicator Working Group
+
+
+Pipeline Validation Service Operations Working Group
+
+
+Product Accessibility Group
+
+
+Product Analytics Working Group
+
+
+Product Career Development Framework Working Group
+
+
+Product Development Flow Working Group
+
+
+Purchasing Reliability Working Group
+
+
+Python Stewardship Working Group
+
+
+Rate Limit Architecture Working Group
+
+
+Real-Time Working Group
+
+
+
+Real-Time Design Document
+
+
+
+
+Revenue Globalization Working Group
+
+
+Runtime Update Process
+
+
+Sec DB Decomposition Working Group
+
+
+Secure Offline Environment Working Group
+
+
+Self-managed Scalability Working Group
+
+
+Sharding Working Group
+
+
+Simplify Groups & Projects Working Group
+
+
+Single Codebase Working Group
+
+
+Software Supply Chain Security Working Group
+
+
+SOX PMO
+
+
+Talent Acquisition SSOT
+
+
+Task Groups
+
+
+
+BootstrapVue Removal Group
+
+
+CSS Utilities Task Group
+
+
+GitLab UI @vue/compat Compatibility Task Group
+
+
+Intelligent Model Selection
+
+
+Sentry Signal Loop
+
+
+Vue 3 Quarantined Tests Compatibility Task Group
+
+
+Vue 3 Router 4 Test Compatibility Task Group
+
+
+
+
+TeamOps Sales and Marketing
+
+
+Third-Party Data Working Group
+
+
+
+Third-Party Data Working Group: Components and decisions
+
+
+
+
+Tiering Working Group
+
+
+Token Management Working Group
+
+
+Transient bugs
+
+
+Upgrade improvements
+
+
+Upstream Diversity Working Group
+
+
+User Journey Map Working Group
+
+
+Vue.js 3 Migration Working Group
+
+
+webpack
+
+
+
+
+
+
+About the Handbook
+
+
+
+Content Websites and DRIs
+
+
+Contributing to the Handbook
+
+
+Editing the Handbook
+
+
+
+Edit your team member data
+
+
+Troubleshooting handbook edits
+
+
+
+
+GitLab Handbook Usage
+
+
+Handbook Changelog
+
+
+Handbook Direction
+
+
+Handbook Escalation
+
+
+Handbook Style Guide
+
+
+
+
+Acquisitions Handbook
+
+
+
+Acquisition Process
+
+
+
+Acquisition Integration
+
+
+Acquisition Process: Communications
+
+
+
+
+
+
+Board of Directors and Corporate Governance
+
+
+CEO
+
+
+
+CEO Shadow Program
+
+
+
+
+Customer Experience
+
+
+
+Account Team
+
+
+AI Governance Discovery Question Bank by Industry
+
+
+APJ Customer Success
+
+
+Commercial Sales - Customer Success
+
+
+
+Commercial Renewal Process
+
+
+
+
+CS & SA Roles Overview
+
+
+Customer Health Scoring
+
+
+Customer Success Management Handbook
+
+
+
+Account Engagement
+
+
+
+Strategies for Non-Engaged Customers
+
+
+
+
+Account Handoff CSM-to-CSM Checklist
+
+
+Adoption Landing Zones
+
+
+
+AI/ML Adoption Landing Zone
+
+
+CI Adoption Landing Zone
+
+
+DevSecOps Adoption Landing Zone
+
+
+
+
+Cadence Calls
+
+
+CSM and Support Interaction
+
+
+CSM Aspiring Leaders Program
+
+
+CSM Development
+
+
+CSM Executive Relationships
+
+
+CSM FY23 Big Rocks
+
+
+CSM Internship Program
+
+
+CSM Issue Tracking and OKRs
+
+
+CSM Manager Handbook
+
+
+
+Account Risk & Renewal Management
+
+
+CSM Quarterly Business Review
+
+
+Roles
+
+
+
+CSM Operations Manager
+
+
+
+
+
+
+CSM November 2021 Engagement Survey
+
+
+CSM Paid Time Off
+
+
+CSM Quaterly Business Reviews (QBRs)
+
+
+CSM Responsibilities and Services
+
+
+
+CSM Infrastructure Upgrade Coordination
+
+
+
+
+CSM Rhythm of Business
+
+
+CSM Strategies for Mitigating Risk In Customer Accounts
+
+
+
+Helping Customers Decide to Migrate to SaaS
+
+
+
+
+CSMA Mentorship
+
+
+CSMA Onboarding
+
+
+
+Meeting Shadowing
+
+
+
+
+Customer Health Assessment and Management
+
+
+Customer Onboarding
+
+
+Customer Renewal Tracking
+
+
+Customer Success Escalations Process
+
+
+
+Infrastructure Escalations
+
+
+
+
+Customer Success Teams
+
+
+
+AMER CSMs
+
+
+APJ CSMs
+
+
+Customer Success Architects (CSA)
+
+
+Customer Success Engineering
+
+
+
+CSE Assigned
+
+
+
+CSE Assigned: Who Is Covered & Scope of the Role
+
+
+CSE Assigned: Roles and Responsibilities
+
+
+CSE Assigned: Health Assessments & CTAs
+
+
+CSE Assigned: Engagement & CSE vs. Success Tiers
+
+
+
+
+CSE Pooled
+
+
+
+CSE Pooled: Offerings
+
+
+
+
+CSE Onboarding (First Order)
+
+
+How CSEs Run Customer Engagements
+
+
+CSE Webinars and Hands-on Labs
+
+
+A Day in the Life of a CSE
+
+
+CSE Team Member Onboarding
+
+
+CSE Content
+
+
+CSE Direct Responsible Individuals (DRI)
+
+
+CSM to CSE+ Account Transition Process
+
+
+
+
+EMEA CSMs
+
+
+
+
+DevSecOps Adoption Tracking in Gainsight
+
+
+Digital Customer Programs
+
+
+Engaging with Partners
+
+
+Engaging with Professional Services
+
+
+Executive Business Reviews (EBRs)
+
+
+FY24 Big Rocks
+
+
+FY25 CS Retrospective Program
+
+
+Leadership Recurring Check-Ins
+
+
+Researching Customer Questions
+
+
+Roleplay Scenarios
+
+
+Service Ping FAQ
+
+
+Stage Adoption Metrics
+
+
+Success Plans
+
+
+
+Continuous Planning
+
+
+Questions & Techniques for Success Plan Discovery
+
+
+Success Plan Deliverables
+
+
+
+
+Using Calendly as a CSM
+
+
+Using Gainsight as a CSM
+
+
+
+Calls to Action (CTAs)
+
+
+CSM Dashboard Overview
+
+
+Customer 360
+
+
+Customer Deployment Types
+
+
+Gainsight Dashboards
+
+
+Using Timeline
+
+
+
+
+Using Issue Prioritization Dashboard as a CSM
+
+
+Using the Customer Collaboration Project as a CSM
+
+
+Workshops and Enablement Sessions
+
+
+
+
+Customer Success Playbooks
+
+
+
+Continuous Delivery (CD) / Release Stage Playbook
+
+
+Continuous Integration (CI) / Verify Workshop
+
+
+GitLab Server Migrations Playbook
+
+
+
+
+Customer Success Reporting and Dashboarding framework
+
+
+Customer Success Vision
+
+
+Customer Success' Frequently Asked Questions
+
+
+Customer Terrain Mapping Engagements
+
+
+Customer Workshops
+
+
+
+CI Workshop
+
+
+Innersource Workshop
+
+
+Secure Workshop
+
+
+
+CSM Secure Workshop Discovery Questionnaire
+
+
+
+
+
+
+DAP Customer Feedback Framework
+
+
+Demo Systems
+
+
+
+Demo Systems Onboarding
+
+
+Demo Systems Tutorials
+
+
+
+Getting Started Tutorials
+
+
+
+Configuring GitLab with group-level Kubernetes cluster
+
+
+
+
+Integration Tutorials
+
+
+
+Create a Jenkins Pipeline
+
+
+
+
+
+
+Environments
+
+
+
+Training Cloud Omnibus-as-a-Service
+
+
+
+
+Infrastructure
+
+
+
+Demo Systems Infrastructure - Kubernetes
+
+
+Demo Systems Infrastructure - Networking
+
+
+
+
+
+
+Educational Services
+
+
+
+GitLab Education Services Support Handbook
+
+
+Tech Stack
+
+
+
+Articulate 360 Tech Stack Guide
+
+
+Credly Tech Stack Guide
+
+
+Instruqt Tech Stack Guide
+
+
+
+
+
+
+GitLab Product Training for Customer Success
+
+
+GitLab Quick Start for New GitLab.com Customers
+
+
+GitLab Training - Seminar
+
+
+GitLab University
+
+
+Initiatives
+
+
+
+Communities of Practice
+
+
+
+
+Partners
+
+
+
+Partner Capabilities Journey
+
+
+
+
+Product Usage Reporting Vision
+
+
+
+Freemium SaaS Usage Data
+
+
+Gainsight: Using Gainsight Statistics in SFDC
+
+
+GitLab Usage Statistics
+
+
+Health Scoring - Calculations and Methodology
+
+
+How to Use Product Usage Reporting
+
+
+Platform Adoption Scoring
+
+
+Product usage playbooks with usage metrics
+
+
+Use Case Adoption Scoring
+
+
+
+
+Professional Services Team Handbook
+
+
+
+CX Engineering
+
+
+Delivery Checklists
+
+
+Developing Software for Professional Services
+
+
+GitLab Certified Migration Services Engineer
+
+
+GitLab Certified Trainer Partner (CTP) Award
+
+
+GitLab Certified Trainer Program
+
+
+GitLab Professional Education Services
+
+
+
+GitLab Professional Education Services ILT Labs
+
+
+
+GitLab Advanced CI/CD - Hands-On Lab Overview
+
+
+GitLab Advanced CI/CD - Hands-On Lab: Configurations for Complex Processes
+
+
+GitLab Advanced CI/CD - Hands-On Lab: Deployment Strategies
+
+
+GitLab Advanced CI/CD - Hands-On Lab: Optimizing Build Pipelines
+
+
+GitLab Advanced CI/CD - Hands-On Lab: Optimizing Pipeline Testing
+
+
+GitLab Advanced CI/CD - Hands-On Lab: Review Apps
+
+
+GitLab Advanced CI/CD - Hands-On Lab: Reviewing Best Practices
+
+
+GitLab Advanced Security - Hands-On Lab Overview
+
+
+GitLab Advanced Security - Hands-On Lab: Auditing
+
+
+GitLab Advanced Security - Hands-On Lab: Authentication
+
+
+GitLab Advanced Security - Hands-On Lab: Custom Security Rulesets
+
+
+GitLab Advanced Security - Hands-On Lab: Enforcing Security
+
+
+GitLab Advanced Security - Hands-On Lab: Securing GitLab Code
+
+
+GitLab Agile Portfolio Management - Hands-On Lab Overview
+
+
+GitLab Agile Portfolio Management - Hands-On Lab: Project Planning
+
+
+GitLab Agile Portfolio Management - Hands-On Lab: Reporting & Portfolio Management
+
+
+GitLab Agile Portfolio Management - Hands-On Lab: Structuring your Organization
+
+
+GitLab Agile Portfolio Management- Hands-On Lab: Collaboration through MRs and Wikis
+
+
+GitLab Agile Portfolio Management- Hands-On Lab: Task Management & Progress Tracking
+
+
+GitLab CI/CD - Hands-On Lab Overview
+
+
+GitLab CI/CD - Hands-On Lab: Configure a Pipeline to Build an Application
+
+
+GitLab CI/CD - Hands-On Lab: Configuring Pipeline Testing
+
+
+GitLab CI/CD - Hands-On Lab: Deploying Applications
+
+
+GitLab CI/CD - Hands-On Lab: Investigating Broken Pipelines
+
+
+GitLab CI/CD - Hands-On Lab: Rules and Merging Changes
+
+
+GitLab CI/CD - Hands-On Lab: Working with CI/CD Components
+
+
+GitLab Compliance - Hands-On Lab Overview
+
+
+GitLab Compliance - Hands-On Lab: Audit Events
+
+
+GitLab Compliance - Hands-On Lab: Compliance Center and Frameworks
+
+
+GitLab Compliance - Hands-On Lab: Compliance Reports
+
+
+GitLab Compliance - Hands-On Lab: Enable and Configure License Compliance
+
+
+GitLab Compliance - Hands-On Lab: Pipeline Execution Policies
+
+
+GitLab Compliance - Hands-On Lab: Repository Control
+
+
+GitLab Compliance - Hands-On Lab: Scan Execution Policies
+
+
+GitLab Compliance - Hands-On Lab: Separation of Privileges
+
+
+GitLab Duo Agent Platform - Hands-On Lab Overview
+
+
+GitLab Duo Agent Platform - Hands-On Lab: Build a Custom Agent
+
+
+GitLab Duo Agent Platform - Hands-On Lab: Create a Custom Flow
+
+
+GitLab Duo Agent Platform - Hands-On Lab: Create and Secure Code with GitLab Duo Agent Platform
+
+
+GitLab Duo Agent Platform - Hands-On Lab: Use a Foundational Flow
+
+
+GitLab Duo Agent Platform - Hands-On Lab: Use Agentic Chat to Create an Issue
+
+
+GitLab Fundamentals - Hands-On Lab Overview
+
+
+GitLab Fundamentals - Hands-On Lab: Collaboration and Code Review
+
+
+GitLab Fundamentals - Hands-On Lab: Continuous Integration and Development
+
+
+GitLab Fundamentals - Hands-On Lab: Handling Analytics
+
+
+GitLab Fundamentals - Hands-On Lab: Implementing Security Scanners
+
+
+GitLab Fundamentals - Hands-On Lab: Organizing your work in GitLab
+
+
+GitLab Fundamentals - Hands-On Lab: Project Management with Epics and Issue Boards
+
+
+GitLab Fundamentals - Hands-On Lab: Repository Management and Branching
+
+
+GitLab Security Essentials - Hands-On Lab Overview
+
+
+GitLab Security Essentials - Hands-On Lab: Addressing Vulnerabilities
+
+
+GitLab Security Essentials - Hands-On Lab: Build Stage Scanners
+
+
+GitLab Security Essentials - Hands-On Lab: Enabling Policies
+
+
+GitLab Security Essentials - Hands-On Lab: Package Stage Scanners
+
+
+GitLab Security Essentials - Hands-On Lab: Test Stage Scanners
+
+
+GitLab System Admin - Hands-On Lab: Exploring the GitLab Kubernetes Instance
+
+
+GitLab System Admin - Hands-On Lab: Exploring the GitLab Omnibus Instance
+
+
+GitLab System Admin - Hands-On Lab: Exploring the Kubernetes Admin Dashboard
+
+
+GitLab System Admin - Hands-On Lab: Exploring the Omnibus Admin Dashboard
+
+
+GitLab System Admin - Hands-On Lab: Kubernetes Backup and Restore
+
+
+GitLab System Admin - Hands-On Lab: Logging and Monitoring GitLab Kubernetes
+
+
+GitLab System Admin - Hands-On Lab: Logging and Monitoring GitLab Omnibus
+
+
+GitLab System Admin - Hands-On Lab: Omnibus Backup and Restore
+
+
+GitLab System Admin - Hands-On Lab: Troubleshooting GitLab Kubernetes
+
+
+GitLab System Admin - Hands-On Lab: Troubleshooting GitLab Omnibus
+
+
+GitLab System Admin - Hands-On Lab: Upgrading GitLab Kubernetes
+
+
+GitLab System Admin - Hands-On Lab: Upgrading GitLab Omnibus
+
+
+GitLab System Administration with Kubernetes - Hands-On Lab Overview
+
+
+GitLab System Administration with Omnibus - Hands-On Lab Overview
+
+
+
+
+Thought Industries LMS Tech Stack Guide
+
+
+
+
+GitLab Technical Certifications
+
+
+Partner Collaboration
+
+
+Positioning Professional Services
+
+
+Professional Service Operations
+
+
+
+Mavenlink Processes
+
+
+
+
+Professional Services Delivery Methodology
+
+
+
+Agile to GitLab Terminology Mapping
+
+
+Archetype Definition
+
+
+Backlog Management
+
+
+Definition of Done
+
+
+Definition of Ready
+
+
+Discovery
+
+
+GitLab Best Practices
+
+
+Good Estimation Techniques
+
+
+Good User Stories
+
+
+How to Use CP Automation to Manage Engagements
+
+
+Iteration 0
+
+
+Iteration 0 Fundamentals
+
+
+Iteration Planning per Service Offering
+
+
+Iteration Scheduling
+
+
+Managing Risk, Project Wins, and Business Development
+
+
+Retrospectives
+
+
+
+
+Professional Services Enablement
+
+
+Professional Services Engagement Management
+
+
+
+GitLab Certified Engagement Manager Professional
+
+
+Professional Services EM Scoping Guidelines
+
+
+
+Professional Services EM Implementation Scoping
+
+
+Professional Services EM Scoping - CI/CD Pipeline Migration
+
+
+Professional Services EM Scoping - Migrations
+
+
+
+Migrating from Self-Managed GitLab to GitLab.com
+
+
+
+
+Professional Services EM Scoping - Transformational Services
+
+
+Scoping a Readiness Assessment
+
+
+
+
+Professional Services Engagement Management - Transacting ProServ business through AWS Marketplace
+
+
+
+
+Professional Services Instructional Design and Development
+
+
+Professional Services Offerings
+
+
+Professional Services Offerings Framework
+
+
+Professional Services Partner Invoice Example
+
+
+Professional Services Pre-Sales Methodology
+
+
+Professional Services Project Management
+
+
+Professional Services Remote Training Session Setup and Reporting
+
+
+Professional Services Technical Architect
+
+
+Remote Training Facilitation Best Practices
+
+
+Selling GitLab Professional Services
+
+
+Services to Accelerate Customer Adoption
+
+
+Setting up your Development Environment
+
+
+Working with Professional Services
+
+
+
+
+Public Sector
+
+
+
+Public Sector Solutions Architects
+
+
+
+
+Renewals Managers
+
+
+
+Renewals Managers
+
+
+Renewals Managers - How we do it
+
+
+Renewals Managers - What we do
+
+
+RM Onboarding
+
+
+
+
+Resources to get started with GitLab
+
+
+Success Tiers
+
+
+
+Accelerator Catalog
+
+
+Accelerator Development Template Usage Guide
+
+
+GitLab University Panorama
+
+
+
+
+Transitioning Accounts from Pre-Sales to Post-Sales
+
+
+Using Salesforce within Customer Success
+
+
+
+
+Engineering
+
+
+
+AI Engineering
+
+
+
+Agent Foundations
+
+
+
+Agent Developer Group
+
+
+Agent Execution Group
+
+
+AI Catalog Group
+
+
+
+GitLab for Slack app: release and manifest process
+
+
+
+
+Troubleshooting
+
+
+
+
+AI Catalog — Design Principles & Vision
+
+
+AI Clients
+
+
+
+Developer Clients Group
+
+
+
+Duo CLI
+
+
+
+Duo CLI auto mode (beta)
+
+
+
+
+glab
+
+
+JetBrains
+
+
+VS Code
+
+
+
+
+Duo Chat Group
+
+
+
+Chat Engine
+
+
+Web Chat
+
+
+
+
+Duo Client SDK Group
+
+
+
+Duo Client SDK
+
+
+
+
+
+
+AI Coding Group
+
+
+
+AI Coding:Code Review
+
+
+
+AI Coding:Code Review Workflow
+
+
+AI Coding:DAP Code Review
+
+
+
+
+AI Coding:DAP Adoption
+
+
+AI Coding:DAP Events
+
+
+AI Coding:Feature Stewardship
+
+
+
+AI Assisted Service
+
+
+Code Suggestions
+
+
+
+Development Guide
+
+
+
+Code Suggestions Implementation Guidelines
+
+
+Code Suggestions Model Evaluation Guide
+
+
+Code Suggestions Model Rollout Guide
+
+
+Code Suggestions Testing Guide
+
+
+
+
+Engineering Overview
+
+
+
+
+Duo Context Exclusion
+
+
+GitLab CLI
+
+
+
+
+
+
+AI Platform
+
+
+
+AI Core Infra Group
+
+
+
+AI Core Infra:Duo Service Infra
+
+
+AI Core Infra:Model Evaluation Infra
+
+
+AI Core Infra:Semantic Code Search
+
+
+
+
+AI Model Services Group
+
+
+
+
+Duo Chat's Technical Strategy - 
+
+
+Global Search Group
+
+
+
+Advanced Global Search Rollout on GitLab.com
+
+
+Global Search - How we work
+
+
+Global Search - JTBD
+
+
+
+
+
+
+Architecture
+
+
+
+Architecture Design Documents
+
+
+
+Cloud Connector
+
+
+GitLab Release Manifest
+
+
+Gitway
+
+
+Logging Blueprint for GitLab
+
+
+Scaling Git
+
+
+
+Alternative proposal: Control-Plane Clustering and Routing
+
+
+Scaling Git: Clustering and Routing
+
+
+
+
+Traversal IDs on issues
+
+
+
+
+Architecture Design Workflow
+
+
+Guidelines
+
+
+
+Data Lifecycle
+
+
+
+Data Retention Guidelines for Feature Development
+
+
+
+
+Database
+
+
+
+
+Key Abstractions
+
+
+
+Backend Languages
+
+
+Database Standards Matrix
+
+
+NATS - Message Bus
+
+
+PostgreSQL - OLTP Database
+
+
+Sidekiq - Background Processing
+
+
+
+
+Non-Linear Productivity
+
+
+
+MR Risk Labeler
+
+
+
+
+Practices
+
+
+
+Availability
+
+
+Scalability
+
+
+
+
+Technology Roadmap
+
+
+
+
+CTO Leadership Team
+
+
+Data Engineering and Monetization
+
+
+
+Priorities tracker guide
+
+
+Quarterly planning
+
+
+Pre-mortems for launches
+
+
+Database Excellence Stage
+
+
+
+Database Architecture Team
+
+
+Database Automation Team
+
+
+Database Framework Group
+
+
+
+Container Registry on PostgreSQL
+
+
+Crafting Queries with Postgres Ai Plans
+
+
+Database Group Activity Log
+
+
+Database Group Stable Counterparts
+
+
+Database Lexicon - terms and definitions relating to our database
+
+
+Database Partitioning
+
+
+Database Strategy
+
+
+Introduction to Background Migrations
+
+
+Introduction to Database Review
+
+
+Multi-database Background migrations
+
+
+Partitioning - Issue group search
+
+
+PostgreSQL 11 sharding with foreign data wrappers and partitioning
+
+
+PostgreSQL Upgrade Cadence
+
+
+Sharding GitLab by top-level namespace
+
+
+Sharding GitLab with CitusDB
+
+
+Understanding how Indexes Impact Performance on GitLab.com
+
+
+Working with the GitLab.com database for developers
+
+
+Workload analysis for GitLab.com
+
+
+
+
+Database Health Team
+
+
+Database Operations Team
+
+
+Database Stakeholders
+
+
+Getting Help with Database Issues
+
+
+Self-Managed Database Team
+
+
+
+
+
+
+Deployments and Releases
+
+
+
+Deployments
+
+
+
+
+Development
+
+
+
+AI Model Validation at GitLab
+
+
+Database Engineering
+
+
+Development Required Approvals
+
+
+Engineering Principles
+
+
+Fulfillment and Monetization Ways of Working
+
+
+Fulfillment Section
+
+
+Growth Stage
+
+
+
+Engaging Staff+ Engineers in Growth
+
+
+Engineering DRI for Large-Scale Initiatives
+
+
+Experimentation
+
+
+GitLab Epic Summary with Duo Agent
+
+
+GitLab Follow-up Issue Enhancement with Duo Agent
+
+
+Growth Fast Boot September 2019
+
+
+Growth Milestone Planning, Refinement and Estimation
+
+
+Modular Code Guiding Principle
+
+
+Operating Model for Growth Stage
+
+
+Technical Exploration ("Spike") Guidelines
+
+
+Trials Ownership and Collaboration Framework
+
+
+
+
+Monetization Section
+
+
+Sec Section
+
+
+
+Sec sub-department delineation
+
+
+Sec Tier 2 On Call
+
+
+
+Communication and Culture
+
+
+Coverage and Scheduling
+
+
+Handoffs and Continuity
+
+
+Joining and Leaving the Rotation
+
+
+Measuring Success of the SSCS Tier 2 On-Call Program
+
+
+SSCS Tier 2 On-Call Rotation Leader
+
+
+Tier 2 On-Call FAQ
+
+
+Time Off and Holidays
+
+
+Tools and Access
+
+
+Understanding the Basics
+
+
+Your First Shift
+
+
+
+
+Security Factory Stage
+
+
+
+Agentic Security Flows Group
+
+
+AI Security
+
+
+Application Security Testing, Composition Analysis
+
+
+
+Composition Analysis Runbooks
+
+
+
+Enable Semver Dialect Errors in Sentry
+
+
+
+
+
+
+Code Scanning Group
+
+
+
+Code Scanning Group Code Review Process
+
+
+Code Scanning Group Defined False Positives
+
+
+Code Scanning Runbooks
+
+
+
+How to monitor and respond to issues with SAST Automatic Vulnerability Resolution?
+
+
+SAST analyzer deprecation and removal instructions
+
+
+SAST analyzer rollback to last version in production
+
+
+
+
+Retrospective summaries
+
+
+Static Analysis Group EC2 development machine setup guide
+
+
+Static Analysis Group Reaction Rotation
+
+
+
+
+Code Security Group
+
+
+Products
+
+
+
+Secure Product Metrics
+
+
+
+
+Secret Detection Group
+
+
+
+Rule Development Process
+
+
+Secret Detection Metrics
+
+
+Secret Detection Runbooks
+
+
+
+Secret Detection Service: General FAQs
+
+
+Secret Detection Service: Monitoring
+
+
+Secret Detection Validity Checks Monitoring
+
+
+Secret Detection Validity Checks Troubleshooting
+
+
+Secret Detection Validity Checks: General FAQs
+
+
+Secret Push Protection Monitoring
+
+
+Secret push protection performance testing
+
+
+Secret push protection troubleshooting
+
+
+
+
+Validity Check Development Process
+
+
+
+
+Secure Technical Documentation
+
+
+
+Data model for Dependencies Information
+
+
+Secure Architecture - Feedback (Dismiss, create an issue or a Merge Request)
+
+
+
+
+Security Factory - Planning
+
+
+Security Factory QA Process
+
+
+Security Foundations
+
+
+Threat Research Group
+
+
+
+Threat Research - CNA Processes
+
+
+
+
+Tutorial: Add observability metrics to a CI-based analyzer
+
+
+Vulnerability Management Group
+
+
+
+Developer Vulnerability Management Setup Guide
+
+
+Setup Guide for Vulnerability Explanation and Resolution
+
+
+Vulnerability Archive Generation Guide
+
+
+Vulnerability Explanation and Vulnerability Resolution troubleshooting
+
+
+
+
+
+
+Security Factory: Shared Analyzer Engineering Practices
+
+
+Security Governance Stage
+
+
+
+AI Control Plane Group
+
+
+AI Governance Group
+
+
+Compliance Group
+
+
+Policy Engine Group
+
+
+Policy Management Group
+
+
+
+Policy Management - Planning
+
+
+Policy Management - Working on features
+
+
+Security Policies - How we prioritize our current work?
+
+
+
+
+Security Controls Group
+
+
+Security Governance Planning
+
+
+
+
+Security Platform Stage
+
+
+
+Abuse Engineering Group
+
+
+Authentication Group
+
+
+Authorization Group
+
+
+Build Security Group
+
+
+Dependency Firewall Group
+
+
+
+API Security team in the Dynamic Analysis Group
+
+
+Dynamic Analysis Group (archived)
+
+
+
+
+GATE Core Group
+
+
+GATE Infra Group
+
+
+Secrets Manager Group
+
+
+
+AI Prompts for Secrets Manager Group
+
+
+Secrets Manager (Application) Team
+
+
+Secrets Manager (OpenBAO) Team
+
+
+Secrets Manager Group - JTBD
+
+
+
+
+Security Platform charter and ways of working
+
+
+
+
+Security Risk Management Section (retired)
+
+
+
+
+
+
+DevOps Engineering
+
+
+
+Create
+
+
+
+Create Stage: Talent Assessments
+
+
+Create Stage: Tech Leads
+
+
+Create:Remote Development Group
+
+
+
+Create:Remote Development Principles
+
+
+Cultivating Contributions from the Wider Community
+
+
+Developer Cheatsheet
+
+
+
+
+Create:Source Code teams
+
+
+
+Create:Agentic Preview Team
+
+
+Create:Change Record Team
+
+
+Create:Repository Services Team
+
+
+Create:Source Code AI prompts 
+
+
+Create:Source Code BE Team
+
+
+Create:Source Code Hardening and Modernization Team
+
+
+
+
+Decision-making process: Clarifying roles and responsibilities
+
+
+Engineering Managers
+
+
+
+Engineering Managers Training Opportunities
+
+
+How we live our values
+
+
+Meetings
+
+
+Monitoring
+
+
+Objectives & Key Results (OKRs)
+
+
+Recommended Books for Engineering Managers
+
+
+
+
+Engineers
+
+
+
+Conferences
+
+
+Iteration Retrospectives
+
+
+Managing Effective Skip Level Meetings
+
+
+Professional Development
+
+
+Recommended Books for Engineers
+
+
+Training Opportunities
+
+
+
+
+Import Group
+
+
+
+
+How we measure team productivity
+
+
+Key Projects
+
+
+
+CI Catalog
+
+
+CI Steps - Key Project Plan
+
+
+Cluster Web Terminal
+
+
+Container Registry Metadata Database Self-managed
+
+
+External CI Keyword
+
+
+GCP Secrets Integration - Weekly Project Plan
+
+
+Kubernetes Dashboard
+
+
+Service Desk Ticket Work Item
+
+
+
+
+Package
+
+
+
+Package Group - GitLab Quality Assurance End-to-End Testing for the Package group
+
+
+Package Stage - The most important use cases for our customers
+
+
+
+
+Plan
+
+
+
+Plan Frontend Engineer Internship
+
+
+Plan:Planner Intelligence Engineering Team
+
+
+Plan:Planning Views Engineering Team
+
+
+
+Boards on Saved Views: Project Example
+
+
+
+
+Plan:Portfolio Planning Engineering Team
+
+
+
+Plan:Portfolio Planning Engineering Team - How we work
+
+
+
+
+Plan:Spec-Driven Development Engineering Team
+
+
+Plan:Work Items Team
+
+
+Working Groups
+
+
+
+Epic Work Items Migration
+
+
+Work Items API Performance Working Group
+
+
+
+
+
+
+Runner
+
+
+
+Environments Group
+
+
+
+Auto DevOps
+
+
+Environments Group - GitLab Quality Assurance End-to-End Testing for the Environments group
+
+
+
+
+Runner Group - JTBD
+
+
+Runner Group - Risk Map
+
+
+Runner Group - Team Resources
+
+
+Runner Group - User Stories
+
+
+Verify:CI Functions Platform
+
+
+Verify:Runner Core
+
+
+
+Runner Core Bug Triage Decision Matrix
+
+
+
+
+Verify:Runner Project Plans
+
+
+
+
+Tier 2 On Call
+
+
+
+Communication and Culture
+
+
+Coverage and Scheduling
+
+
+Handoffs and Continuity
+
+
+Joining and Leaving the Rotation
+
+
+Measuring Success
+
+
+Rotation Leaders
+
+
+Understanding the Basics
+
+
+Your First Shift
+
+
+
+
+Verify
+
+
+
+Verify:CI Platform Group
+
+
+Verify:Pipeline Authoring Group
+
+
+
+Pipeline Authoring Duo prompts 
+
+
+Pipeline Authoring Frontend Architecture Process
+
+
+Pipeline Authoring Group - JTBD
+
+
+Pipeline Authoring Group Resources
+
+
+
+
+Verify:Pipeline Execution Group
+
+
+
+Pipeline Execution Group - JTBD
+
+
+Pipeline Execution Group - Risk Map
+
+
+Project Plans
+
+
+
+CI Data Partitioning - Weekly Project Plan
+
+
+CI Primary Key Conversions - Weekly Project Plan
+
+
+Merge Trains Improvements (Fast-forward support) - Weekly Project Plan
+
+
+
+
+
+
+
+
+
+
+Embody Team
+
+
+Engineering Career Development
+
+
+
+Development Department Learning and Development
+
+
+
+Engineering manager role explained
+
+
+
+Work Of A Manager
+
+
+
+
+Resources for Staff+ roles
+
+
+Staff Engineers
+
+
+Transitioning from Individual Contributor to a Manager
+
+
+
+
+Engineering Career Framework
+
+
+
+Development Department Career Framework
+
+
+
+Dev Career Framework
+
+
+
+Backend
+
+
+
+Dev Career Framework: Intermediate Backend Engineer
+
+
+Dev Career Framework: Senior Backend Engineer
+
+
+Dev Career Framework: Staff Backend Engineer
+
+
+
+
+Dev Career Framework: Principal Engineer
+
+
+Frontend
+
+
+
+Dev Career Framework: Intermediate Frontend Engineer
+
+
+Dev Career Framework: Senior Frontend Engineer
+
+
+Dev Career Framework: Staff Frontend Engineer
+
+
+
+
+Fullstack
+
+
+
+Dev Career Framework: Intermediate Fullstack Engineer
+
+
+Dev Career Framework: Senior Fullstack Engineer
+
+
+Dev Career Framework: Staff Fullstack Engineer
+
+
+
+
+
+
+Development Department Career Framework: Intermediate
+
+
+Development Department Career Framework: Intern
+
+
+Development Department Career Framework: Principal
+
+
+Development Department Career Framework: Senior
+
+
+Development Department Career Framework: Senior Staff
+
+
+Development Department Career Framework: Staff
+
+
+
+
+Engineering Career Framework: Associate
+
+
+Engineering Career Framework: Intermediate
+
+
+Engineering Career Framework: Intern
+
+
+Engineering Career Framework: Principal
+
+
+Engineering Career Framework: Senior
+
+
+Engineering Career Framework: Senior Staff
+
+
+Engineering Career Framework: Staff
+
+
+Infrastructure Department Career Framework
+
+
+
+Associate - Infrastructure Department Career Framework
+
+
+Core Platform Career Framework
+
+
+
+Distribution
+
+
+
+Core Platform Career Framework: Intermediate Distribution Engineer
+
+
+Core Platform Career Framework: Senior Distribution Engineer
+
+
+
+
+
+
+Intermediate - Infrastructure Department Career Framework
+
+
+Intern - Infrastructure Department Career Framework
+
+
+Principal - Infrastructure Department Career Framework
+
+
+Senior - Infrastructure Department Career Framework
+
+
+Staff - Infrastructure Department Career Framework
+
+
+
+
+Software Engineer in Test Career Framework
+
+
+
+Quality Department SET Career Framework: Associate
+
+
+Quality Department SET Career Framework: Intermediate
+
+
+Quality Department SET Career Framework: Principal
+
+
+Quality Department SET Career Framework: Senior
+
+
+Quality Department SET Career Framework: Staff
+
+
+
+
+Support Career Framework
+
+
+
+Support Career Framework: Associate Support Engineer
+
+
+Support Career Framework: Customer Support Representative
+
+
+Support Career Framework: Intermediate Support Engineer
+
+
+Support Career Framework: Senior Support Engineer
+
+
+Support Career Framework: Staff Support Engineer
+
+
+
+
+
+
+Engineering IC Leadership
+
+
+
+Tech Lead at GitLab
+
+
+
+
+Engineering Management
+
+
+
+Engineering Management Career Development
+
+
+Engineering Management Project Management
+
+
+Engineering Manager Hiring
+
+
+Group Retrospectives
+
+
+
+
+
+
+Engineering Error Budgets
+
+
+
+Engineering Error Budget Custom Targets
+
+
+Engineering Error Budgets for Stage Groups
+
+
+
+
+Engineering Projects
+
+
+Engineering Team Readmes
+
+
+
+Amy Shiel README
+
+
+Ben King's README
+
+
+Chris 'CK' README
+
+
+Daniel Diniz's README
+
+
+David Wainaina README
+
+
+Duncan's README
+
+
+Eduardo Bonet's README
+
+
+Jane Gianoutsos' README
+
+
+Kamil Trzciński's README
+
+
+Lee Matos' README
+
+
+Lyle Kozloff's README
+
+
+Marin Jankovski's README
+
+
+Matt Kirkevold's README
+
+
+Matt Nohr's README
+
+
+Max Woolf's README
+
+
+Michael Lunøe's README
+
+
+Mike Dunninger's README
+
+
+MikeL's README
+
+
+README of Alexander Sosna
+
+
+README of Gabriel Yoachum
+
+
+README of Katrin Leinweber
+
+
+Savas Vedova's README
+
+
+Simon Street's README
+
+
+Thong Kuah's README
+
+
+Tom McAtee's README
+
+
+
+
+Engineering Workflow
+
+
+
+AI-Assisted Development Playbook
+
+
+
+MR Acceleration Playbook
+
+
+
+Keep work flowing
+
+
+Create and self-review MRs
+
+
+Review code
+
+
+Deploy
+
+
+
+
+
+
+Code Review Guidelines
+
+
+Code Review Values
+
+
+Cross Functional Prioritization
+
+
+Developer Onboarding
+
+
+Duo-First Development
+
+
+Engineering Communication
+
+
+
+Engineering Poster Boards
+
+
+
+
+Engineering Demo Process
+
+
+Engineering Hiring
+
+
+
+Generalist Engineering Hiring
+
+
+
+
+Fast Boot
+
+
+GitLab Repositories
+
+
+Guidelines for automation and access tokens
+
+
+Innovation at GitLab
+
+
+Iteration
+
+
+Onboarding
+
+
+
+Engineering Manager Onboarding
+
+
+
+
+Processes
+
+
+
+Development Talent Assessment Process
+
+
+Follow the Sun Coverage - Development Department
+
+
+General Information of Development Escalation Process (Retired)
+
+
+
+Development Escalation Process (Discontinued)
+
+
+
+
+Hiring Contingent Workers - Development Department
+
+
+Rollout Plan Process for Development
+
+
+
+
+Related Engineering Workflows
+
+
+Release/Feature Determination Workflow
+
+
+Root Cause Analysis
+
+
+Strategic Priority Codes
+
+
+Unplanned Upgrade Stop Workflow
+
+
+
+
+GitLab Brain
+
+
+
+Data Infrastructure
+
+
+Event Platform
+
+
+
+Analytics Instrumentation Group
+
+
+
+Analytics Instrumentation - Monitoring and troubleshooting
+
+
+Analytics Instrumentation agents and flows
+
+
+Internal Analytics Infrastructure
+
+
+Internal Events Data Flows
+
+
+Service Ping Data Flows
+
+
+
+
+
+
+GitLab Intelligence
+
+
+
+GitLab Intelligence: How we work
+
+
+
+
+Portfolio and headcount planning
+
+
+Search & Retrieval
+
+
+
+
+GitLab Releases
+
+
+
+Backports
+
+
+Internal Releases
+
+
+Monthly releases
+
+
+Patch Releases
+
+
+Release Managers
+
+
+Stable branches
+
+
+
+
+Incident Management
+
+
+Infrastructure
+
+
+Infrastructure Platforms
+
+
+
+AI Usage Principles
+
+
+Alert Playbook Management
+
+
+Availability Measurement for GitLab SaaS Services
+
+
+Capacity Planning for GitLab Infrastructure
+
+
+Career Development in the Infrastructure Platforms Department
+
+
+Change Management
+
+
+
+Platform Leadership Review Guidelines
+
+
+
+
+Cost Management
+
+
+
+GCP CUD
+
+
+Group Cost Metrics
+
+
+How to Engage
+
+
+Infrafin
+
+
+Infrastructure Analyst Board
+
+
+Infrastructure Analyst Role
+
+
+Learning Resources
+
+
+
+AWS
+
+
+GCP
+
+
+
+
+P&L Allocation
+
+
+
+
+Data Access Sub Department
+
+
+Database
+
+
+
+Database: Disaster Recovery
+
+
+
+
+Developer Experience
+
+
+
+AI in Developer Experience
+
+
+
+Top Tips
+
+
+
+
+API Platform team
+
+
+Bug Prioritization
+
+
+Custom Tooling and Dogfooding
+
+
+Data Golden Path
+
+
+Developer Experience Dashboards
+
+
+Developer Experience Design Documents
+
+
+Developer Experience Onboarding
+
+
+Developer Experience: Application Lifecycle
+
+
+
+Application Lifecycle Team Workflows
+
+
+Developer Experience: Application Lifecycle / Instance Configuration
+
+
+Developer Experience: Application Lifecycle / Lifecycle Management
+
+
+Developer Experience: Application Lifecycle / Platform Readiness
+
+
+
+
+Developer Experience: Platform Enablement
+
+
+
+Developer Experience: Platform Enablement / Deployment Environments
+
+
+Developer Experience: Platform Enablement / Deployment Interfaces
+
+
+Developer Experience: Platform Enablement / Performance Enablement
+
+
+
+
+Development Health Group
+
+
+
+Test Health
+
+
+
+
+Development Tooling team
+
+
+Engineering Metrics Datastore
+
+
+Engineering Productivity team
+
+
+LabKit
+
+
+Technical Depth interview
+
+
+Test Governance Group (Retired)
+
+
+Test Intelligence
+
+
+Triage Operations
+
+
+
+Issue Triage Onboarding
+
+
+
+
+Wider Community Merge Request Triage
+
+
+Workflow Automation
+
+
+
+
+Emergency Change Processes for GitLab SaaS
+
+
+Engineering Fellow, Infrastructure - Andrew Newdigate
+
+
+Getting Assistance on Infrastructure Platforms
+
+
+GitLab Dedicated Group
+
+
+
+Dedicated Commercial (was Environment Automation)
+
+
+Dedicated Migration Team
+
+
+Environment Automation Ecosystem Team
+
+
+GitLab Dedicated Architecture
+
+
+
+From Dedicated to Cells: A Technical Analysis
+
+
+
+
+GitLab Dedicated for Government
+
+
+GitLab Dedicated IMOC Response Team
+
+
+Switchboard team
+
+
+US Public Sector Services team
+
+
+
+
+GitLab Delivery
+
+
+
+Build Infrastructure
+
+
+Delivery Decisions
+
+
+GitLab Delivery:Build
+
+
+
+Build Team Merge Request Handling
+
+
+Build Team Strategic Vision
+
+
+Build Team Triage
+
+
+Build Team Workflow
+
+
+Distribution Team Demo
+
+
+Distribution Team Infrastructure and Maintenance
+
+
+
+Build Team usage of Renovate
+
+
+Distribution Team Infrastructure and Maintenance - Build Infrastructure
+
+
+Distribution Team Infrastructure and Maintenance - dev.gitlab.org
+
+
+Distribution Team Infrastructure: ARM
+
+
+
+
+Distribution Team Kubernetes and OpenShift release support policy
+
+
+Distribution Team Training
+
+
+
+
+Release & Deploy group
+
+
+
+Delivery Team Metrics
+
+
+Delivery Team Training
+
+
+Engineering Manager, Delivery
+
+
+Release and Deployment LLM/AI Use Cases
+
+
+
+
+Runway Team
+
+
+
+
+Incident Management
+
+
+
+Incident Follow Up Issues
+
+
+Incident Manager On Call onboarding
+
+
+Incident Metrics
+
+
+Incident Roles - Communications Lead
+
+
+Incident Roles - Incident Lead
+
+
+Incident Roles - Incident Responder
+
+
+On-Call Processes and Policies
+
+
+
+On-Call Processes and Policies - Best Effort Rotations
+
+
+On-Call Processes and Policies - Holiday Coverage Planning
+
+
+On-Call Processes and Policies - Tier 1
+
+
+On-Call Processes and Policies - Tier 2
+
+
+Tier 2 Path to Tier 1
+
+
+
+
+Tier 2 Escalations
+
+
+What if incident.io is Down?
+
+
+
+
+Incident Review
+
+
+
+Incident Review Bar Raiser
+
+
+
+
+Infrastructure Department Frequently Asked Questions
+
+
+Infrastructure Department Projects
+
+
+Infrastructure Environments
+
+
+
+Environments Canary Stage
+
+
+Staging Ref environment
+
+
+
+
+Infrastructure Feature Support
+
+
+Infrastructure Platforms Department Request for Help Process
+
+
+Infrastructure Platforms Tools Index
+
+
+
+Runway
+
+
+
+
+Infrastructure Product Management
+
+
+Network Security Management Procedure
+
+
+Operational Excellence
+
+
+Platforms Processes
+
+
+
+Calibration
+
+
+
+
+Production
+
+
+
+Component Ownership Model
+
+
+Platform Readiness Enablement Process (PREP)
+
+
+Production Architecture
+
+
+
+CI Service Architecture
+
+
+Disaster Recovery Architecture
+
+
+Supporting Architecture
+
+
+
+
+Production Readiness Review (Deprecated)
+
+
+
+
+Production Engineering
+
+
+
+Cloud Cost Utilization Team
+
+
+
+Communication and Confidentiality
+
+
+FinOps Glossary
+
+
+FinOps Opportunities
+
+
+How We Run Our Products
+
+
+Labeling Strategy
+
+
+
+
+Fleet Management Team
+
+
+Observability Team
+
+
+
+Capacity Planning
+
+
+Cost of Observability Stack
+
+
+Error Budgets
+
+
+Technical Blueprint
+
+
+
+
+Production Engineering Networking and Incident Management Team
+
+
+
+Disaster Recovery Practice (DR Gamedays)
+
+
+EOC Onboarding Buddies
+
+
+EOC Shadow and EOC Buddy Expectations
+
+
+On-call handover
+
+
+SRE Onboarding
+
+
+
+
+Production Engineering Runners Platform Team
+
+
+Tenant Controls Team
+
+
+
+
+Rate Limiting
+
+
+
+Bypass Policy
+
+
+Managing Limits
+
+
+Rate Limiting Troubleshooting
+
+
+
+
+Release Tools
+
+
+Service Maturity Model
+
+
+Team History
+
+
+Tenant Scale Group
+
+
+
+Cells Infrastructure Team
+
+
+
+AI Prompts
+
+
+Team processes
+
+
+
+
+Geo and Disaster Recovery
+
+
+
+Geo on staging.gitlab.com
+
+
+Geo scheduled pipelines
+
+
+
+
+Git Team
+
+
+Gitaly Team
+
+
+
+Debugging the Gitaly service
+
+
+Licensing Framework
+
+
+
+
+Group Tenant Scale - Operating System - Project Management
+
+
+Organizations Team
+
+
+
+AI Prompts
+
+
+DRI responsibilities
+
+
+Release stages
+
+
+Team processes
+
+
+
+
+Tenant Scale Group
+
+
+Tenant Services Team
+
+
+
+
+The Infrastructure Platforms Hiring Process
+
+
+The Infrastructure Platforms OKRs
+
+
+The Infrastructure Platforms Project Management
+
+
+
+
+Monitoring of GitLab.com
+
+
+
+Staging Monitoring
+
+
+
+
+On-Call
+
+
+Open Source at GitLab
+
+
+
+Open Source Growth Strategy
+
+
+
+
+Performance
+
+
+Policies related to GitLab.com
+
+
+
+Backups of GitLab.com
+
+
+Disaster Recovery of GitLab.com
+
+
+GitLab Teleport Access Policy
+
+
+Monitoring of GitLab.com
+
+
+
+
+R&D Tax Credits
+
+
+Recognition in Engineering
+
+
+Testing
+
+
+
+Debug Test Failures and Live Issues with Duo
+
+
+Deployment Workflow
+
+
+Developer Experience On-call Rotation
+
+
+End-to-end Pipeline Monitoring
+
+
+End-to-End Test Failure Issue Debugging Guide
+
+
+Flaky tests
+
+
+GitLab Performance Testing Tool Selection Guide
+
+
+GitLab Test Environments Catalog
+
+
+Observability Based Performance Testing at GitLab
+
+
+Operational Verification
+
+
+Performance Testing for Modular Features
+
+
+Pipeline Triage
+
+
+PREP Performance Metrics Guide
+
+
+Risk Mapping
+
+
+Self-Service Performance Regression Testing
+
+
+Test Coverage
+
+
+Test Platform in Distribution group
+
+
+Test Quarantine Process
+
+
+
+
+
+
+Enterprise Data Team
+
+
+
+AI and Data Team
+
+
+
+Agent Usage Guide
+
+
+Agentic Tool Development
+
+
+AI Agent Setup
+
+
+AI Context Layer
+
+
+
+Add a Domain Guide
+
+
+
+Eval Harness
+
+
+
+
+Context Layer Setup
+
+
+
+
+AI Vision and Strategy
+
+
+
+
+Data Governance
+
+
+
+Data Guides
+
+
+Data Quality
+
+
+Data Quality Program
+
+
+Data Stewardship Practices
+
+
+Data Team Data Management Page
+
+
+Data Team Incident Management
+
+
+Enterprise Data Catalog
+
+
+
+
+Data Team - How We Work
+
+
+
+Contributing to the Data Team Project
+
+
+
+CI Jobs You Should Know About on Any MR
+
+
+Preparing Your MR for Merging
+
+
+Working in the GitLab Web IDE
+
+
+
+
+Data Development
+
+
+Data Team - Planning Process
+
+
+Data Team Calendar - Meetings
+
+
+Data Triage Guide
+
+
+
+Analytics Engineering Triage Guide
+
+
+Data Platform Triage Guide
+
+
+
+
+dbt Change Workflow
+
+
+dbt Model Deprecation
+
+
+Functional Analytics Center of Excellence
+
+
+Merge Request Roles and Responsibilities
+
+
+New Data Source
+
+
+Registered Queries
+
+
+
+
+Data Team Organization
+
+
+
+Analytics Engineering at GitLab
+
+
+Data Analytics at GitLab
+
+
+Data Platform at GitLab
+
+
+Data Science Handbook
+
+
+
+Data Science Project Development Approach
+
+
+
+
+Data Steering Committee at GitLab
+
+
+Data Team Internships
+
+
+Data Team Learning and Resources
+
+
+Data Team Programs
+
+
+
+Data For Product Managers
+
+
+
+
+Enterprise Data & Insights Team Operating Principles
+
+
+Learnings From Internships
+
+
+
+SRE Internship
+
+
+
+
+
+
+Data Team Platform
+
+
+
+AWS Data Team Guide
+
+
+Data Enablement
+
+
+Data Infrastructure
+
+
+Data Pipelines
+
+
+
+Evaluating if data pipeline can be deprecated
+
+
+
+
+Data Platform Security
+
+
+
+Web Application Penetration Testing Process
+
+
+
+
+Data Team CI Jobs
+
+
+Data with GitLab Duo
+
+
+
+Duo Inspiration Hub
+
+
+
+
+dbt Guide
+
+
+Enterprise Data Warehouse
+
+
+Feature Store
+
+
+GDPR deletions
+
+
+Getting Started With CI/CD for Machine Learning Pipelines
+
+
+Jupyter Guide
+
+
+Monte Carlo Guide
+
+
+Permifrost
+
+
+Python Guide
+
+
+Python/Tools package management and inventory
+
+
+RStudio Guide
+
+
+SAFE Data Guide
+
+
+Snowflake Guide
+
+
+
+Clustering in Snowflake
+
+
+Cortex AI Credit Monitoring System
+
+
+Snowflake AI Functions: Usage and Cost Management Guide
+
+
+Snowflake CLI
+
+
+Snowflake SNS integration for Snowflake SnowPipe and task for failure
+
+
+
+
+Snowflake warehouse optimization
+
+
+Snowplow
+
+
+SQL Style Guide
+
+
+Tableau
+
+
+
+Handbook Embedding Demonstration Page
+
+
+Tableau Admin Guide
+
+
+Tableau Developer Guide
+
+
+
+Tableau Developer Tips and Tricks
+
+
+Tableau Style Guide
+
+
+
+
+Tableau Project Leaders Guide
+
+
+
+
+
+
+Marketing Analytics
+
+
+
+Allocadia
+
+
+Google Analytics 4
+
+
+Google Tag Manager
+
+
+Marketing Analytics - Analytics Engineering
+
+
+Marketing Analytics Data Overview and General Information
+
+
+
+Marketing Analytics Data - L2R Models
+
+
+Marketing Analytics Data - SFDC Models
+
+
+
+
+Marketing Dashboards
+
+
+
+Demand Generation Dashboard
+
+
+
+
+Marketing Metrics
+
+
+Marketing Persona Mapping
+
+
+
+
+
+
+Enterprise Technology and AI
+
+
+
+Architecture Review Board (ARB)
+
+
+Corporate Information Technology
+
+
+
+Compass
+
+
+
+Compass User Guide
+
+
+
+
+End User Services (EUS)
+
+
+
+2FA and Password Account Resets for Team Members
+
+
+Access Requests (ARs)
+
+
+
+Access Requests (AR) in Compass FAQs
+
+
+Access Requests (AR) Services
+
+
+
+Access Requests FAQ
+
+
+
+
+
+
+EUS - Supported Apps
+
+
+
+Google Workspace
+
+
+
+Google Calendar
+
+
+Google Groups
+
+
+Google Mail (Gmail)
+
+
+
+
+Reclaim.ai
+
+
+Zoom
+
+
+
+Zoom - Additional Configuration
+
+
+Zoom AI Companion
+
+
+Zoom Meetings
+
+
+Zoom Recording
+
+
+Zoom Security
+
+
+Zoom Setup
+
+
+Zoom Tips
+
+
+
+
+
+
+External Collaborators (Customers, Partners, Vendors)
+
+
+GitLab IT Onboarding 101
+
+
+
+GitLab IT - Mobile Device Onboarding
+
+
+GitLab Linux Onboarding 101
+
+
+
+
+GitLab Laptop Management
+
+
+
+Laptop Offboarding and Returns
+
+
+Laptop Ordering
+
+
+Laptop Repairs
+
+
+Laptop Security Configuration Standards
+
+
+
+Apple ID for Work
+
+
+Laptop Backups
+
+
+Laptop Disk Encryption
+
+
+Laptop Firewalls
+
+
+Laptop iCloud Drive
+
+
+Laptop Passwords
+
+
+Laptop Personal Use
+
+
+Laptop Remote Management and Monitoring
+
+
+Laptop Software Updates
+
+
+Laptop Touch ID Biometrics
+
+
+Laptop Web Browsers
+
+
+Laptop Wireless Networks
+
+
+Locking Laptop When Unattended
+
+
+
+
+Laptop Vendor Information
+
+
+Laptop Wipe (Factory Reset) Process
+
+
+
+
+Okta
+
+
+
+Okta FAQs
+
+
+
+
+Temporary Service Provider Services (Contractor Users)
+
+
+
+
+Zoom
+
+
+
+Zoom Setup Guide
+
+
+
+
+
+
+Customer Support Systems
+
+
+
+Audits
+
+
+Change management
+
+
+Contacting third parties
+
+
+Criticalities
+
+
+FAQs
+
+
+GitLab
+
+
+
+gl-support-bot
+
+
+gl-support-bot-admin
+
+
+Issues
+
+
+
+Issue boards
+
+
+Working issues
+
+
+
+
+Iterations
+
+
+Labels
+
+
+Milestones
+
+
+Project mirroring
+
+
+Project setup
+
+
+Support team YAML files
+
+
+US Government Coverage
+
+
+Working merge requests
+
+
+
+
+Incident.io
+
+
+Incidents
+
+
+
+When to page
+
+
+
+
+Pagerduty
+
+
+
+Oncall
+
+
+
+
+Reclaim
+
+
+Resources
+
+
+
+Coding standards
+
+
+Recommended setup
+
+
+
+
+Salesforce
+
+
+
+Account merges
+
+
+Cases
+
+
+SKU mapping
+
+
+
+
+Slack
+
+
+Summary Reports
+
+
+System checkers
+
+
+
+Calendly
+
+
+GitLab
+
+
+Pagerduty
+
+
+Zendesk Global
+
+
+Zendesk US Government
+
+
+
+
+Testing
+
+
+
+Zendesk Testing
+
+
+
+Groups
+
+
+Help Center User Segments
+
+
+Organization Fields
+
+
+Schedules
+
+
+User Fields
+
+
+
+
+
+
+Token management
+
+
+Transcend
+
+
+Workato
+
+
+Zendesk
+
+
+
+Access logs
+
+
+Action flows
+
+
+Agent Workspace
+
+
+Analytics
+
+
+
+Analytics dashboards
+
+
+Analytics reports
+
+
+
+
+API
+
+
+Apps
+
+
+
+App development
+
+
+Global apps
+
+
+US Government apps
+
+
+
+
+Automations
+
+
+Copilot
+
+
+
+Admin Copilot
+
+
+Auto assist
+
+
+Entity
+
+
+Knowledge
+
+
+Procedures
+
+
+Recommendations
+
+
+Sentiment
+
+
+Suggestions
+
+
+Topics
+
+
+Writing
+
+
+
+
+Deletion schedules
+
+
+Dev Pulse
+
+
+Dynamic content
+
+
+Groups
+
+
+Knowledge center
+
+
+
+Articles
+
+
+Categories
+
+
+Management permission groups
+
+
+Sections
+
+
+Themes
+
+
+User segments
+
+
+
+
+Liquid language
+
+
+Macros
+
+
+Maintenance
+
+
+Metrics definitions
+
+
+Mid-ticket feedback
+
+
+OAuth Clients
+
+
+Organizations
+
+
+
+Organization association
+
+
+Organization deletion
+
+
+Organization fields
+
+
+Shared organizations
+
+
+
+
+Sandbox
+
+
+Satisfaction
+
+
+Schedules
+
+
+Searching
+
+
+SLA Policies
+
+
+Tags
+
+
+Tickets
+
+
+
+Round robin
+
+
+Ticket fields
+
+
+Ticket forms
+
+
+Ticket processor
+
+
+
+
+Triggers
+
+
+
+Categories
+
+
+
+
+Users
+
+
+
+Agents
+
+
+Audit Events Analyzer
+
+
+Automated user deletion
+
+
+End-users
+
+
+Provisioning
+
+
+Roles
+
+
+User fields
+
+
+
+
+Views
+
+
+Webhooks
+
+
+
+
+Zendesk-Salesforce Sync
+
+
+
+
+Enterprise AI
+
+
+
+Strategy
+
+
+
+Guiding Principles
+
+
+Hub & Spoke & Hub
+
+
+
+AI Transformation Owner
+
+
+Operating Rhythm
+
+
+
+
+Prompts are Process
+
+
+
+Governance posture: platform mapping
+
+
+
+
+
+
+Tools
+
+
+
+Claude
+
+
+Glean End User Guide
+
+
+
+Glean Tips & Tutorials
+
+
+
+
+Relevance.ai
+
+
+
+
+
+
+Enterprise Data
+
+
+IT Business Systems
+
+
+IT Strategy and Operations
+
+
+
+
+Entity-Specific Information
+
+
+
+Entity-Specific Employment Policies
+
+
+GitLab GmbH (Germany) information & benefits
+
+
+GitLab Iberia s.r.l. (Spain) Information and Benefits
+
+
+GitLab India Private Limited information & benefits
+
+
+GitLab Israel Ltd. information & benefits
+
+
+
+
+Executive Business Administrators (EBAs)
+
+
+
+CEO Scheduling & Preferences
+
+
+E-Group Scheduling
+
+
+
+
+Finance
+
+
+
+Travel Safety and Security
+
+
+
+Sponsored Travel
+
+
+
+
+Accounting and Reporting
+
+
+
+Financial Operations
+
+
+
+Billing Operations
+
+
+Billing Operations, GPO
+
+
+NetSuite Tech Stack Guide
+
+
+
+
+
+
+Accounts Payable
+
+
+
+Coupa Tech Stack Guide
+
+
+Navan Expense Tech Stack Guide
+
+
+Navan Purchasing Card
+
+
+Virtual Card Guide for Accounts Payable
+
+
+
+
+Authorization Matrix
+
+
+Committee Composition
+
+
+Finance Growth and Development
+
+
+
+CFO Shadow Program
+
+
+Finance Learning and Development
+
+
+Finance Learning and Development
+
+
+Finance Mentorship Program
+
+
+Under Construction - FinBT Mentorship Program
+
+
+
+
+Finance Team Performance Indicators
+
+
+Financial Planning & Analysis
+
+
+
+Adaptive Insights
+
+
+Corporate FP&A
+
+
+FP&A Definitions
+
+
+FP&A Metrics
+
+
+FP&A Processes
+
+
+FP&A Team Structure
+
+
+G&A Finance
+
+
+GTM Analytics Hub
+
+
+Headcount Metrics and Processes
+
+
+R&D Finance
+
+
+
+Hosting
+
+
+
+
+
+
+GitLab Finance Team READMEs
+
+
+
+Danielle Ritter's README
+
+
+James (Jim) Gladen's README
+
+
+Jessica Ross - CFO - READ ME
+
+
+Julie Malloy's README
+
+
+Yao Chew's README
+
+
+Yin Yu's README
+
+
+
+
+Global Travel and Expense Policy
+
+
+Investor Relations
+
+
+JiHu Support
+
+
+
+JiHu contribution process
+
+
+JiHu guidelines for database changes
+
+
+JiHu Security Review Process
+
+
+JiHu validation pipelines
+
+
+Release Certification
+
+
+
+
+Payroll
+
+
+Sales Compensation Plan
+
+
+Spending Company Money
+
+
+The GitLab Procurement Team
+
+
+
+Charitable Contribution Requests
+
+
+Contingent Worker Policy
+
+
+Coupa FAQ
+
+
+External Consultant Orientation & Access Deprovisioning
+
+
+Field Marketing and Events
+
+
+Home Office Equipment and Supplies
+
+
+Individual Use Software
+
+
+Non-Cost related Agreements
+
+
+Tips for Submitting a Zip Request
+
+
+Vendor Guidelines
+
+
+
+GitLab Vendor Security Addendum
+
+
+Legacy Vendor Terms and Conditions v1
+
+
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+
+PURCHASE ORDER TERMS AND CONDITIONS
+
+
+Vendor Terms and Conditions
+
+
+
+
+Virtual Cards
+
+
+
+
+The GitLab Tax Team
+
+
+The Internal Audit Function
+
+
+
+Sarbanes-Oxley (SOX) Program
+
+
+
+
+Timekeeping Policies and Procedures
+
+
+
+
+GitLab Alliances Handbook
+
+
+
+GitLab Integration Instructions
+
+
+
+
+GitLab Channel Partner Program
+
+
+
+Channel Partner Tools and Resources
+
+
+Channel Partners: Working with GitLab
+
+
+Developing your GitLab Practice
+
+
+
+Channel Services Catalog
+
+
+
+
+GitLab Channel Program Guide
+
+
+
+Marketing Development Funds
+
+
+
+
+GitLab Partner Champions Program
+
+
+Partner Enablement
+
+
+Partner Technical Presales Enablement
+
+
+
+Channel Partner Implementation Services
+
+
+Channel Partner Migration Services
+
+
+GitLab LLM system prompts
+
+
+GitLab POWER
+
+
+
+
+
+
+GitLab Communication
+
+
+
+Ask Me Anything
+
+
+Confidentiality levels
+
+
+Deep Dives
+
+
+GitLab Communication — Zoom
+
+
+
+GitLab Webinars on Zoom
+
+
+
+
+GitLab Communication Chat
+
+
+Power of the Pause
+
+
+Sync vs. Async Culture
+
+
+Top Misused Terms - GitLab Communication
+
+
+
+
+GitLab's Guide to Total Rewards
+
+
+
+Incentives at GitLab
+
+
+Compensation at Gitlab
+
+
+
+Annual Compensation Review Cycle
+
+
+
+
+Benefits
+
+
+
+General & Entity Specific Benefits & Information
+
+
+
+Financial Wellness
+
+
+GitLab BV (Belgium) Benefits
+
+
+GitLab BV (Netherlands) Benefits
+
+
+GitLab Canada Corp
+
+
+GitLab France S.A.S.
+
+
+GitLab GK (Japan) Benefits
+
+
+GitLab Inc (US) Benefits
+
+
+GitLab Ireland Ltd
+
+
+GitLab Korea Limited Benefits
+
+
+GitLab LTD (UK) Benefits
+
+
+GitLab PTY Ltd. Benefits - New Zealand
+
+
+GitLab Singapore Pte Ltd
+
+
+Global Expansion
+
+
+Papaya Global Italy Dirigente
+
+
+PTY LTD Benefits
+
+
+Remote.com
+
+
+
+
+Leave of Absence Toolkit for Team Members and Managers
+
+
+Modern Health
+
+
+
+
+Equity Compensation
+
+
+
+
+Hiring & Talent Acquisition Handbook
+
+
+
+Candidate Experience Specialist Responsibilities
+
+
+Candidate Handbook Page
+
+
+
+Recruitment Privacy Policy
+
+
+
+
+Conducting a GitLab Interview
+
+
+Internal Hiring Process
+
+
+Interviewer Prep Requirements
+
+
+
+Interviewing at GitLab - Customer Support
+
+
+Interviewing at GitLab - Infrastructure
+
+
+Panel Interviews
+
+
+Technical Interviews
+
+
+
+
+Job Description Library Overview
+
+
+Referral Operations
+
+
+Referral Program and Process
+
+
+
+
+IT
+
+
+IT Enterprise Applications
+
+
+
+Business Technology - Tech Stack Details
+
+
+Documentation
+
+
+
+Application Accessibility
+
+
+Policies
+
+
+
+Business Continuity Plan
+
+
+
+
+Procedures
+
+
+
+
+Enterprise Applications READMEs
+
+
+
+Arif Willis-Browne's README
+
+
+Barbara Roncato's README
+
+
+Bien Balaba's README
+
+
+Caroline Swanson's README
+
+
+Chavit Casabar's README
+
+
+Derek Isla's README
+
+
+Jeff Ford README
+
+
+Kavya Nanjappa's README
+
+
+Louis Dwans README
+
+
+Manu Narayan - CIO - README
+
+
+Nitin Garg's README
+
+
+Renz Santos's README
+
+
+Rey Manlangit's README
+
+
+Rick Pollak's README
+
+
+Sarah Pang's README
+
+
+Sharath Shanker's README
+
+
+Xander Liwanag's README
+
+
+
+
+Infrastructure Reference Links
+
+
+Organizational Structure
+
+
+
+Architecture & Integrations
+
+
+Enterprise Application Guides
+
+
+
+Coupa End Users Guide
+
+
+Coupa End Users Quick Guide
+
+
+Coupa Prepaid Automation Process
+
+
+Coupa Supplier Management
+
+
+Coupa Virtual Card Guide
+
+
+Finance Guides
+
+
+
+Finance System Guides
+
+
+
+
+Navan Expense End Users Guide
+
+
+NS Custom Field guide
+
+
+Product Catalog Guide
+
+
+Salesforce Mobile App Users Guide
+
+
+Zip End Users Guide
+
+
+Zuora - Enterprise Application Guides
+
+
+Zuora Collect module
+
+
+
+
+Enterprise Applications - CRM Team
+
+
+
+Finance Systems Access Requests
+
+
+Quote to Cash Documentation
+
+
+
+Quote to Cash Entity Relationship Diagrams
+
+
+Troubleshooting: True Ups, Licenses + EULAs
+
+
+
+
+
+
+Enterprise Applications - PMO
+
+
+
+Governance and IT Program Management
+
+
+
+
+Enterprise Applications Team G&A (Finance Systems)
+
+
+IT Compliance
+
+
+IT Enterprise Applications Services
+
+
+
+
+Rolly
+
+
+Services
+
+
+
+Robotic Process Automation (RPA)
+
+
+
+
+Tech Stack Applications
+
+
+Tech Stack Guide Reference
+
+
+Tools
+
+
+
+Postman
+
+
+
+
+
+
+Job Description Library
+
+
+Labor and Employment Notices
+
+
+
+Offboarding Documents & Notices
+
+
+
+
+Leadership
+
+
+
+Underperformance
+
+
+1-1
+
+
+
+Suggested 1:1 Agenda and Daily Standup Format
+
+
+
+
+Biggest Tailwinds
+
+
+Book clubs
+
+
+Building Trust at GitLab
+
+
+Coaching
+
+
+Compensation Review Conversations
+
+
+Crucial Conversations
+
+
+Effective Delegation
+
+
+Emotional Intelligence
+
+
+
+CliftonStrengths:Unlocking Team Potential at Gitlab
+
+
+Psychological Safety
+
+
+Psychological Safety Short Course
+
+
+
+
+GitLab Onsites - Getting your team together in person
+
+
+High Output Management
+
+
+Identifying & Addressing Burnout
+
+
+Making Decisions
+
+
+Managing Conflict
+
+
+
+Leading through Adversity
+
+
+
+
+No Matrix Organization
+
+
+Skip Level Meetings - Overview
+
+
+Workforce Planning
+
+
+
+
+Legal & Corporate Affairs ("LACA")
+
+
+
+Agile Planning Terms
+
+
+Agile Planning Terms V1
+
+
+AI Functionality Terms V1
+
+
+AI Functionality Terms V2
+
+
+AI Functionality Terms V3
+
+
+AI Functionality Terms V4
+
+
+Anti-Corruption Policy
+
+
+Anti-Fraud Policy
+
+
+Anti-Retaliation Policy
+
+
+Code of Business Conduct & Ethics
+
+
+Commercial Legal
+
+
+Conference Sweepstakes Official Rules
+
+
+Conference Sweepstakes Official Rules - French Version
+
+
+Conference Sweepstakes Official Rules - German Version
+
+
+Content Removal Guidelines
+
+
+Contract Management and Storage
+
+
+Corporate & Compliance Legal
+
+
+Corporate Communications Policy
+
+
+DORA (Digital Operational Resilience Act) Mapping
+
+
+EU Data Act Supplemental Terms
+
+
+EU Illegal Content Report Form
+
+
+External Materials Compliance Tips
+
+
+Fulfillment Reseller Flow-Through Terms
+
+
+GitLab Acceptable Use Policy
+
+
+GitLab API Terms of Use
+
+
+GitLab Data Processing Addendum and Standard Contractual Clauses
+
+
+GitLab Duo AI Terms (Additional Terms)
+
+
+GitLab for Education Program Agreement
+
+
+GitLab for Open Source Program Agreement
+
+
+GitLab Inc. Philanthropy Policy
+
+
+GitLab Privacy
+
+
+
+Customer Product Usage Information
+
+
+Data Protection Impact Assessment (DPIA)
+
+
+FAQ - Customer Product Usage Events
+
+
+Guidelines for Law Enforcement Requests
+
+
+Personal Data Requests
+
+
+Team Member Privacy Policy
+
+
+Transparency Reports
+
+
+
+
+GitLab Professional Services Terms
+
+
+GitLab Related Party Transactions Policy
+
+
+GitLab SAFE Framework
+
+
+GitLab Subscription Agreement
+
+
+GitLab Testing Agreement
+
+
+GitLab Testing Agreement v1
+
+
+GitLab Testing Agreement v2
+
+
+GitLab Testing Agreement V3
+
+
+GitLab Testing Agreement v4
+
+
+GitLab Testing Agreement v5
+
+
+GitLab's Ethics and Compliance Program
+
+
+
+Ethics and Compliance Courses
+
+
+Fraud Governance Framework
+
+
+GitLab AI Ethics Principles for Product Development
+
+
+Learning Content Accessibility Guidelines
+
+
+
+
+GitLab's Modern Slavery Act Transparency Statement
+
+
+Guidelines for Use of Creative Assets and Third-party Content in External Materials
+
+
+Guidelines on public discussion of competitor product features
+
+
+Legacy Terms and Agreements
+
+
+
+GitLab Professional Services Agreement V2
+
+
+GitLab Professional Services Agreement V3
+
+
+GitLab Subscription Agreement V5
+
+
+Legacy GitLab Subscription Agreement V6
+
+
+Legacy GitLab Subscription Agreement V7
+
+
+Legacy Reseller Agreement V1
+
+
+Legacy v1: GitLab Open Source Program Agreement
+
+
+Legacy v1: GitLab Professional Services Agreement
+
+
+LEGACY: Data Processing Addendum and Standard Contractual Clauses
+
+
+LEGACY: GitLab Subscription Agreement
+
+
+LEGACY: GitLab Subscription Agreement V3
+
+
+LEGACY: GitLab Subscription Agreement V4
+
+
+LEGACY: Privacy Statement
+
+
+LEGACY: Privacy Statement V2
+
+
+
+
+Legal, Employment at GitLab: A Strategic Partnership
+
+
+Marketing Guide: Collaborating with GitLab Legal
+
+
+Materials Legal Review Process
+
+
+Navigating the EU Data Act with GitLab
+
+
+Non-Disclosure Agreement Process
+
+
+Partner Code of Ethics
+
+
+Patents
+
+
+Policies
+
+
+
+GitLab Website Terms of Use
+
+
+Policies related to Gifts and Contributions
+
+
+Use of Third-party Trademarks in GitLab
+
+
+
+
+Process for a Conference Sweepstakes (w/wo a Survey)
+
+
+Process for UX Research Prize Draws
+
+
+Procurement Guide: Collaborating with GitLab Legal
+
+
+Product and Intellectual Property
+
+
+Public Policy
+
+
+Publicity Waiver and Release Guidelines and Process
+
+
+Record Retention Policy
+
+
+Reseller/Referral Agreement
+
+
+Risk Management and Dispute Resolution (RMDR)
+
+
+Sales Guide | Collaborating with GitLab Legal
+
+
+Stategy & Legal Operations
+
+
+Sustainability
+
+
+
+Earth Month
+
+
+GitLab Fiscal Year 2023 (FY23) ESG Report
+
+
+Sustainability Training
+
+
+Team Member Sustainability Guide
+
+
+
+
+Technology Partner Agreement
+
+
+Technology Partner Agreement v1
+
+
+Trade Compliance
+
+
+Trademarks at GitLab
+
+
+UX Research Team Promotional Rules
+
+
+Vendor Data Processing Addendum
+
+
+Whistleblowing at GitLab
+
+
+
+
+Marketing
+
+
+
+Account Based Marketing
+
+
+Blog Handbook
+
+
+
+Blog dashboard
+
+
+Git Guide for Blog Contributors
+
+
+
+
+Brand Experience
+
+
+
+Brand Creative Handbook
+
+
+Brand Video
+
+
+
+Virtual Recording Equipment Guide
+
+
+
+
+GitLab swag program
+
+
+
+CRO organization swag program
+
+
+
+
+The GitLab Brand Strategy team
+
+
+The GitLab Content Style Guide
+
+
+The naming process at GitLab
+
+
+Trademark Guidelines
+
+
+
+
+Chief Marketing Officer
+
+
+CI/CD GTM Sales Plays
+
+
+
+Sales Play: Upsell Premium to Ultimate
+
+
+Upsell Premium to Ultimate message house
+
+
+Upsell Premium to Ultimate sales play planner
+
+
+
+
+CMO Shadow Program
+
+
+Core DevOps Solutions
+
+
+Corporate Communications Handbook
+
+
+
+Analyst Relations
+
+
+
+Analyst Resources for SDR and Sales Enablement Topics
+
+
+Forrester Total Economic Impact™ (TEI) Study Commissioned By GitLab, June 2020
+
+
+Industry Analyst Briefings at GitLab
+
+
+Industry Analyst Relations Inquiry
+
+
+
+
+Corporate Communications Resources and Trainings
+
+
+GitLab Incident Communications Plan
+
+
+GitLab Speakers Resources
+
+
+Social Marketing Handbook
+
+
+
+Open Social Media Strategies from GitLab
+
+
+Social Advocacy Curator Program
+
+
+Social Media Community Management
+
+
+Social Media Project Management and Admin
+
+
+Social Media Reporting
+
+
+Team Member Social Media Advocacy
+
+
+
+
+
+
+Customer or User Communications and Emergency Email Sends
+
+
+Demand Generation
+
+
+
+Demand Generation Campaigns Team
+
+
+
+Content in Campaigns
+
+
+Direct Mail
+
+
+Landing Page Creation
+
+
+
+
+
+
+Developer Relations
+
+
+
+Co-Create & Community Engineering Team
+
+
+
+Code Contributor Program Email templates
+
+
+Community pairing sessions
+
+
+Core Team
+
+
+DevRel Engineering Team - Code Contributor User Journey
+
+
+GitLab Community Hackathons
+
+
+GitLab Notable Contributor Selection Process
+
+
+How we work
+
+
+Innovation Pitch Competion
+
+
+Merge Request Coach Lifecycle
+
+
+Observability alert triage
+
+
+Reporting and measurement
+
+
+Showcase Your Contributions
+
+
+
+Contributor Stats Banner
+
+
+GitLab Rebased
+
+
+LinkedIn
+
+
+
+
+Workflows for working with community contributions
+
+
+
+
+Community Learning Pathway: Course Resources
+
+
+Developer Relations Department Performance Indicators
+
+
+Developer Relations Programs
+
+
+
+Co-Create Program
+
+
+
+A Compatibility Guide for Corporate Contributors: Navigating Project License Requirements
+
+
+Co-Create On-Site Engineer Guide
+
+
+Co-Create Program Success Metrics
+
+
+
+
+DevRel Programs Operational Guidelines
+
+
+Education Growth Strategy
+
+
+GitLab Contributors Program
+
+
+GitLab for Education Program
+
+
+
+GitLab for Education Program Workflows
+
+
+
+
+GitLab for Open Source Program
+
+
+
+GitLab for Open Source Program Workflows
+
+
+
+
+Program Resources and Workflows
+
+
+Strategic Plans
+
+
+
+Contributor Program Unification & Growth Plan
+
+
+
+
+
+
+Developer Relations Workflows and Tools
+
+
+
+Developer Relations workflow: Team Budgets
+
+
+E-mail response workflow
+
+
+Swag: Process & FAQ
+
+
+
+
+GitLab Meetup Checklist
+
+
+
+
+Digital Experience Handbook
+
+
+
+Accessibility
+
+
+Analytics
+
+
+Data Dictionary
+
+
+Decap CMS
+
+
+Dex Bot
+
+
+DEX Code Review Guidelines
+
+
+DEX Core Web Vitals
+
+
+Digital definitions
+
+
+Digital Experience Optimization Program
+
+
+Digital Experience: Foundations Agenda
+
+
+Engineering Marketo
+
+
+Figma Process
+
+
+Image Guidelines
+
+
+Incident Response Matrix
+
+
+Large request intake and timelines
+
+
+Localization best practices
+
+
+Marketing Cookies
+
+
+Marketing Site Approval Process
+
+
+Navigation Repository
+
+
+OneTrust
+
+
+OneTrust Cookie Consent Implementation
+
+
+
+
+GitLab Event Information
+
+
+
+Event Requirements
+
+
+
+
+GitLab Marketing Team READMEs
+
+
+
+Brian Tabbert README (Director, Sales Development (AMER))
+
+
+Laura Duggan's README
+
+
+Lauren Barker's README
+
+
+Lee Tickett - Fullstack Engineer, Developer Relations Engineering - README
+
+
+Manav Khurana - Chief Product and Marketing Officer - README
+
+
+Michael 'dnsmichi' Friedrich README (Principal Developer Advocate)
+
+
+Nathan Dubord's README
+
+
+Salina Tran | Senior Marketing Operations Manager
+
+
+
+
+GitLab Positioning FAQs
+
+
+Growth Marketing
+
+
+
+Corporate Event Marketing at GitLab
+
+
+Digital Agency
+
+
+
+Digital Strategy Management
+
+
+GitLab PMG Team
+
+
+Search Marketing
+
+
+
+GitLab SEO strategy
+
+
+SEO Content Manual
+
+
+Sitebulb
+
+
+Testing for conversion at GitLab
+
+
+Website Health Resolution
+
+
+
+
+
+
+Growth Community Programs
+
+
+Partner & Industry Marketing
+
+
+
+Hyperscaler Campaign
+
+
+Partner & Industry Marketing - Marketing Development Fund (MDF) Operations Process
+
+
+Partner Marketing Epics
+
+
+
+Partner Marketing Menu of Services
+
+
+
+
+
+
+Regional Marketing
+
+
+
+Field Marketing Epics
+
+
+Regional Marketing Owned Virtual Events
+
+
+
+
+
+
+Integrated Campaigns
+
+
+
+[NAME] Campaign
+
+
+CI/CD Campaign
+
+
+DevSecOps 2.0 Campaign
+
+
+
+
+Journeys
+
+
+Lifecycle Marketing
+
+
+
+Email Best Practices
+
+
+Emails & Nurture Programs
+
+
+Emails Processes
+
+
+
+
+Marketing Career Development - Overview
+
+
+
+Contributor Success Career Framework
+
+
+
+Contributor Success Career Framework: Intermediate Fullstack Engineer
+
+
+Contributor Success Career Framework: Senior Fullstack Engineer
+
+
+Contributor Success Career Framework: Staff Fullstack Engineer
+
+
+
+
+Marketing Career Development - Career Paths
+
+
+
+
+Marketing Operations
+
+
+
+
+
+
+6sense
+
+
+Adobe Marketo Measure (formerly known as Bizible)
+
+
+AI in Marketing
+
+
+Asana
+
+
+Backblaze
+
+
+Beefree
+
+
+Brilliant
+
+
+Campaigns and Programs
+
+
+Cognism
+
+
+Email Management
+
+
+
+Operational Email Sends
+
+
+
+
+GitLab for Startups Program Workflows
+
+
+Goldcast
+
+
+Hightouch
+
+
+iconik
+
+
+Impartner
+
+
+Inbox Monster
+
+
+Iterable
+
+
+JiffleNow
+
+
+Lead Lifecycle Management
+
+
+LeadGenius
+
+
+Learning Marketing Operations
+
+
+List Imports
+
+
+Marketing Technology Tiering System
+
+
+Marketo
+
+
+
+Marketo Interesting Moments
+
+
+Marketo Tech Stack Guide
+
+
+
+
+Marketo program/campaign support
+
+
+MQL SLAs
+
+
+Mutiny
+
+
+OceanFrogs
+
+
+Opensense Email Signatures
+
+
+Outreach
+
+
+PathFactory
+
+
+
+Content Library
+
+
+PathFactory Analytics
+
+
+
+
+Qualified
+
+
+Ringlead
+
+
+Self-Service List Imports
+
+
+Similarweb
+
+
+Traction Lead Complete
+
+
+UserGems
+
+
+Vendelux
+
+
+Vimeo
+
+
+Workato
+
+
+YouTube uses and access
+
+
+Zoominfo
+
+
+
+
+Marketing Project Management Guidelines
+
+
+
+Epics project management guidelines
+
+
+Issue and Kanban boards project management guidelines
+
+
+Issues project management guidelines
+
+
+Labels project management guidelines
+
+
+Managing Commitment
+
+
+Marketing Groups and Projects guidelines
+
+
+Milestones project management guidelines
+
+
+
+
+Marketing Team Processes - How We Work
+
+
+Prescriptive Buyer Journeys
+
+
+Product and Technical Marketing
+
+
+
+Developer Advocacy
+
+
+
+CFPs and speaking
+
+
+Community response
+
+
+Consulting
+
+
+Content
+
+
+Development environments
+
+
+Events
+
+
+Hacker News
+
+
+Learn Developer Advocacy
+
+
+Mentoring and coaching
+
+
+Projects
+
+
+Social media
+
+
+Team workflow
+
+
+Tools and platforms
+
+
+
+Cloud resources
+
+
+Code of Conduct
+
+
+Common Room
+
+
+Discord
+
+
+Forum
+
+
+Reddit
+
+
+Workato
+
+
+
+
+
+
+GitLab Content Strategy & Ops
+
+
+
+Blog style guide
+
+
+
+
+Globalization
+
+
+
+GitLab Product Documentation Localization
+
+
+Internationalization (i18n) at GitLab
+
+
+Localization Engineering and Technology Management at GitLab
+
+
+Marketing Localization
+
+
+Translation MR Review Workflow
+
+
+
+
+Product and Solution Marketing
+
+
+
+2019 DevOps Dozen
+
+
+
+2019 DevOps Dozen - Best DevOps Solution Provider Executive: Sid Sijbrandij
+
+
+2019 DevOps Dozen - Best DevOps Solution Provider: GitLab
+
+
+
+
+Competitive Intelligence
+
+
+
+Application Security Market Analysis
+
+
+CI/CD Tools Primer
+
+
+
+
+DEPRECATED-Demos
+
+
+
+CI/CD Deep Dive Demo
+
+
+Click Through Demos
+
+
+Conference Booth Setup
+
+
+Integration Demos
+
+
+Plan to Monitor (p2m) Demo
+
+
+Running Click-throughs off-line
+
+
+Scaled Agile Framework and GitLab
+
+
+Set up GitLab CE or EE on Azure Container Service
+
+
+Set up GitLab CE or EE on Google Kubernetes Engine
+
+
+
+
+DevOps tools
+
+
+Enablement
+
+
+
+Cloud Native Ecosystem Sales Enablement
+
+
+GitLab CI/CD for GitHub FAQ
+
+
+GitLab Secure and Govern Integrations - WhiteSource
+
+
+GitLab.com Subscriptions
+
+
+
+
+Enterprise IT Roles
+
+
+Getting Started with Agile/DevOps Metrics
+
+
+GitLab tiers
+
+
+GitLab tiers for sales assessment
+
+
+Hidden IT Groups
+
+
+
+Build
+
+
+
+Deliver Secure Applications
+
+
+Improve Cycle Time
+
+
+Modernize applications
+
+
+
+
+Organize
+
+
+Protect IT Group
+
+
+Run
+
+
+Test
+
+
+
+
+Market Insights
+
+
+Market Segmentation
+
+
+Market Strategy and Insights
+
+
+Peer Reviews
+
+
+Persona snippets
+
+
+
+Buyer Personas
+
+
+
+Alex Persona snippets
+
+
+Casey Persona snippets
+
+
+Dakota Persona snippets
+
+
+Erin Persona snippets
+
+
+Kennedy Persona snippets
+
+
+
+
+User Personas
+
+
+
+Cameron Persona snippets
+
+
+Delaney Persona snippets
+
+
+Devon Persona snippets
+
+
+Parker Persona snippets
+
+
+Rachel Persona snippets
+
+
+Sacha Persona snippets
+
+
+Sidney Persona snippets
+
+
+
+
+
+
+pmm inventory
+
+
+PMM Metrics
+
+
+Product and Solution Marketing Asset Inventory
+
+
+Product and Solution Marketing Metrics
+
+
+Product and Solution Marketing On-Boarding and Other How-to's
+
+
+
+101 - Creating Kubernetes cluster
+
+
+101 - No Tissues with Issues
+
+
+103 - Maintaining common slides across decks
+
+
+104 - Epic Templates - Repeatable sets of issues
+
+
+105 - Issue Automation - Keeping your issues squeaky clean
+
+
+Keeping Yourself Informed
+
+
+Product and Solution Marketing Project Management Overview
+
+
+
+
+Product Marketing - Solutions Go-to-market
+
+
+
+Auxiliary Solution Resource: Agile
+
+
+
+Agile Message House Template
+
+
+Usecase: Template - Keywords
+
+
+
+
+Auxiliary Solution Resource: Continuous Delivery
+
+
+
+Continuous Delivery Message House
+
+
+
+
+Auxiliary Solution Resource: GitOps
+
+
+
+GitOps Message House Template
+
+
+Usecase: Template - Keywords
+
+
+
+
+DevOps Solution Resource: Continuous Integration
+
+
+
+CI Message House
+
+
+Runner Message House
+
+
+
+
+DevOps Solution Resource: DevOps Platform
+
+
+
+DevOps Platform Message House
+
+
+
+
+DevOps Solution Resource: DevSecOps
+
+
+
+DevSecOps Message House
+
+
+
+
+DevOps Solution Resource: Software Compliance
+
+
+DevSecOps Solution Resource: Automated Software Delivery
+
+
+Proposed Use Case - Incident Management
+
+
+Proposed Usecase: Data Science
+
+
+
+Data Science Usecase: Keywords
+
+
+Data Science Usecase: Message House
+
+
+
+
+Technical Marketing BOM Elements
+
+
+Use case: GitLab + Google Cloud
+
+
+Usecase: Artifact Management
+
+
+Usecase: Template
+
+
+
+Message House Template
+
+
+Usecase: Template - Keywords
+
+
+
+
+Wedge conversation: Source Code Management
+
+
+
+Version Control & Collaboration Message House
+
+
+
+
+
+
+Product Marketing Messaging
+
+
+Product Marketing Professional Development
+
+
+Product Marketing Team
+
+
+
+Product Marketing Onboarding
+
+
+
+
+Product Release Updates
+
+
+Public Sector Go To Market
+
+
+QBR Support
+
+
+Reseller Marketing Kit
+
+
+Roles Personas
+
+
+
+Buyer Personas
+
+
+Day in the Life for the Security Operations Engineer persona
+
+
+Organization Archetype
+
+
+User Personas
+
+
+
+
+Travel Priorities
+
+
+
+
+Technical Writing
+
+
+
+Docs Engineering: Feature prioritization and process
+
+
+Hiring Technical Writers
+
+
+
+
+
+
+Sales Plays
+
+
+
+Sales Play: Expand with Package
+
+
+Sales Play: Infrastructure Automation with GitOps
+
+
+
+Sales Play: GitOps for First Order
+
+
+
+
+
+
+Team Member Social Media Policy
+
+
+The Source Handbook
+
+
+UTM Strategy
+
+
+Virtual Events
+
+
+
+External Virtual Events
+
+
+Self-Service Virtual Events
+
+
+Webcasts
+
+
+
+Webex Webcasts
+
+
+
+
+
+
+
+
+People Group
+
+
+
+Quarterly Talent Review (QTR)
+
+
+360 Feedback
+
+
+Anti-Harassment Policy
+
+
+Competencies
+
+
+Contracts, Background Screenings, Probation Periods & PIAA (Proprietary Information and Assignment Agreement)
+
+
+Directly Responsible Individuals (DRI)
+
+
+Employment Solutions - Overview
+
+
+Engagement Surveys and Employer Awards
+
+
+Gender and Sexual Orientation Identity Definitions and FAQ
+
+
+GitLab Internal Acceptable Use Policy
+
+
+GitLab Offboarding
+
+
+
+GitLab Offboarding FAQ
+
+
+GitLab Offboarding Standards
+
+
+
+
+GitLab Onboarding
+
+
+
+GitLab Onboarding Buddies
+
+
+Merge Request Buddies
+
+
+TaNewKi Tips
+
+
+
+
+GitLab People Operations Team
+
+
+GiveLab Volunteer Initiatives
+
+
+Global People Compliance at GitLab
+
+
+Guidance on Feedback
+
+
+Incident Response
+
+
+New Hires, Celebrations and Significant Life Events
+
+
+Organizational Change Management
+
+
+People Business Partner Team
+
+
+People Group Program Management
+
+
+People Operations Team
+
+
+
+People Analytics
+
+
+
+People Analytics Data Governance
+
+
+People Analytics Office Hours
+
+
+Data Guide to People Data Analysis
+
+
+People Analytics Survey Support
+
+
+People Analytics Tableau Dashboard Overview
+
+
+
+
+
+
+Promotion Document Style Guide
+
+
+Promotions and Transfers
+
+
+Pronoun Guidance and Information
+
+
+Relocation
+
+
+Talent Assessment
+
+
+Talent brand
+
+
+
+People communications & team member engagement
+
+
+Content library - life at GitLab
+
+
+
+
+Talent Development
+
+
+
+Career Development and Mobility
+
+
+
+Your Individual Growth Plan (IGP) Journey
+
+
+
+
+Elevate Programs
+
+
+
+Elevate
+
+
+Elevate Applied
+
+
+Elevate+
+
+
+ElevatePrep
+
+
+
+
+Growth and Development Fund
+
+
+
+Tax Impacts of Different Growth & Development Benefits
+
+
+
+
+Hone Partnership
+
+
+Internship for Learning
+
+
+Learning Initiatives
+
+
+LevelUp
+
+
+Mentoring at GitLab
+
+
+Self-Paced External Trainings
+
+
+Team Workshops
+
+
+Transitioning to a manager role
+
+
+
+
+Talent Development Program
+
+
+Team Member Relations at GitLab
+
+
+Time Off and Absence at GitLab
+
+
+
+Leave Types
+
+
+Time Away Philosophy
+
+
+Time Off Types
+
+
+
+
+Visas
+
+
+
+
+People Policies
+
+
+
+GitLab France S.A.S. Remote Work Charter
+
+
+GitLab France S.A.S. Right to Disconnect Charter
+
+
+GitLab India Private Limited EOP Policy
+
+
+GitLab India Private Limited Policy Against Sexual Harassment
+
+
+GitLab Ireland Ltd Right to Disconnect Policy
+
+
+Leave of Absence
+
+
+
+United States Leave of Absence Policies
+
+
+
+
+People Policies - GitLab Inc (USA)
+
+
+
+
+Product Development
+
+
+
+How we work
+
+
+
+AI Section Product Development Flow
+
+
+Issue Triage
+
+
+Product Development Flow
+
+
+
+Feature flags in development of GitLab
+
+
+Phase template
+
+
+Product Development Budgeting Process
+
+
+
+
+Product Development Roles and Responsibilities
+
+
+R&D Interlock
+
+
+
+
+Product Development Programs
+
+
+
+Healthy Backlog at GitLab
+
+
+
+
+R&D PMO
+
+
+
+
+Product Handbook
+
+
+
+AI-assisted features
+
+
+
+AI Continuity Plan
+
+
+GitLab Model Vendor Selection Guidelines
+
+
+UX maturity guidelines for AI-assisted features
+
+
+UX support for AI-assisted features
+
+
+
+
+Collaboration on shared feature and experience areas
+
+
+
+Collaboration on merge requests experience
+
+
+Collaboration on work items framework
+
+
+
+
+GitLab Product Management
+
+
+
+Product Internship - Best Practices
+
+
+Product Management CDF and Competencies
+
+
+Product Management Learning and Development
+
+
+The Product Manager Role at GitLab
+
+
+
+
+Product Group and Team Pages
+
+
+
+Analytics Section
+
+
+Fulfillment Guide
+
+
+
+Fulfillment section direction
+
+
+Fulfillment: Fulfillment Platform direction
+
+
+Fulfillment: Provision direction
+
+
+Fulfillment: Seat Management direction
+
+
+Fulfillment: Subscription Management direction
+
+
+Fulfillment: Utilization direction
+
+
+
+
+How the growth section works
+
+
+
+Growth Direction
+
+
+
+
+Plan:Work Items
+
+
+Product Data Insights
+
+
+
+Crash Course for Product Stage Resources
+
+
+dbt Cheat Sheet
+
+
+Engineering Metrics
+
+
+Engineering Metrics Dashboards
+
+
+Experimentation Design & Analysis
+
+
+Guide to Engineering Analytics Data
+
+
+PDI Dashboards, Analysis, & Insights
+
+
+Product Data Insights Data Models Cheat Sheet
+
+
+Team Processes
+
+
+
+
+Verify Product Group
+
+
+
+
+Product Leadership Team Resources
+
+
+
+CPO Shadow Program
+
+
+People Group for Product Management
+
+
+Product Leadership
+
+
+
+
+Product Principles
+
+
+Product Processes
+
+
+
+Analytics Instrumentation Guide
+
+
+
+Our Commitment to Individual User Privacy in relation to Service Usage Data
+
+
+
+
+Continuous Interviews
+
+
+Cross Functional Prioritization
+
+
+Customer 0
+
+
+Customer Issues Prioritization Framework
+
+
+Dogfooding for R&D
+
+
+Making GIFs
+
+
+New Product Introduction (NPI) Process
+
+
+Product Management Tips and Tricks
+
+
+Product Manager SAFE Guidance
+
+
+Product Milestones
+
+
+Product Procedures
+
+
+Product Team Board Meeting Prep
+
+
+Sensing Mechanisms
+
+
+Tiering Strategy & Guidance for Product Managers
+
+
+Using GitLab to plan work
+
+
+
+
+Product READMEs
+
+
+
+Manav Khurana - Chief Product and Marketing Officer - README
+
+
+
+
+Product sections, stages, groups, and categories
+
+
+
+Features by Group
+
+
+Features Category Quick Lookup
+
+
+GitLab the Product
+
+
+
+Advantages of a single application
+
+
+
+Data flow GitLab vs. multiple applications
+
+
+
+
+
+
+
+
+UX at GitLab
+
+
+
+Assessing Category Maturity
+
+
+
+Category Maturity - Competitor Comparison
+
+
+Category Maturity Scorecards
+
+
+
+
+Competitor Evaluations
+
+
+Design collaborator's playbook
+
+
+Documenting research insights in Dovetail
+
+
+GitLab Navigation
+
+
+
+Navigation inventory
+
+
+
+
+How to create a user persona
+
+
+Jobs to be Done at GitLab
+
+
+
+Anatomy of a JTBD Canvas
+
+
+JTBD - Beyond the Playbook
+
+
+JTBD Research Playbook
+
+
+Validated GitLab JTBD Canvases and Opportunity Scores
+
+
+
+
+Remote Design Sprint
+
+
+Think Big & Think Small Meetings
+
+
+Tracking Critical Experiences
+
+
+Upstream Forum
+
+
+User journeys
+
+
+UX Department Learning and Development
+
+
+
+GitLab-sponsored Tufts University Human Factors/Engineering Psychology Capstone Course
+
+
+
+
+UX Heuristics
+
+
+UX Quality Metrics Framework
+
+
+UX Resources
+
+
+
+Dark Mode Rollout Playbook
+
+
+Data for Design Decisions
+
+
+Experimentation for the User Experience Team
+
+
+Publishing Claude prototypes to GitLab Pages
+
+
+Step by Step Guide to Make Code Changes
+
+
+
+
+UX Scorecards
+
+
+
+
+
+
+Sales
+
+
+
+Account Planning
+
+
+
+Coaching Account Planning for ASMs
+
+
+
+
+Associating emails to Salesforce
+
+
+Best Practices for Building Value with Customers
+
+
+Command of the Message
+
+
+
+Command Plan
+
+
+Demystifying the Metrics Conversation
+
+
+Opportunity Consults
+
+
+Proof Points
+
+
+
+
+Commercial Sales
+
+
+
+Commercial Sales Enablement
+
+
+
+Guide to the Required 7
+
+
+
+
+Commercial Sales Opportunity Stages
+
+
+High Velocity Sales and First Orders - Feedback Collection and Best Practices
+
+
+High Velocity Sales and First Orders (formerly Global Digital SMB)
+
+
+Renewals FAQ
+
+
+
+
+Commissions
+
+
+Communicating with the Field
+
+
+
+Field-FYI Slack Channel
+
+
+
+
+CRO Career Development Day
+
+
+Customer & Partner Fireside Chat
+
+
+Enterprise Sales
+
+
+
+Effective Discovery
+
+
+
+
+FAQ from prospects
+
+
+Field Communications
+
+
+
+Field Alerts
+
+
+Field Flash Newsletter
+
+
+
+Field Flash Newsletter - Edition 2020-04-02
+
+
+Field Flash Newsletter - Edition 2020-05-05
+
+
+Field Flash Newsletter - Edition 2020-06-05
+
+
+Field Flash Newsletter - Edition 2020-07-07
+
+
+Field Flash Newsletter - Edition 2020-08-06
+
+
+Field Flash Newsletter - Edition 2020-09-01
+
+
+Field Flash Newsletter - Edition 2020-10-08
+
+
+Field Flash Newsletter - Edition 2020-11-02
+
+
+Field Flash Newsletter - Edition 2020-12-07
+
+
+Field Flash Newsletter - Edition 2021-01-06
+
+
+Field Flash Newsletter - Edition 2021-02-01
+
+
+Field Flash Newsletter - Edition 2021-03-01
+
+
+Field Flash Newsletter - Edition 2021-04-06
+
+
+Field Flash Newsletter - Edition 2021-05-03
+
+
+Field Flash Newsletter - Edition 2021-06-07
+
+
+Field Flash Newsletter - Edition 2021-07-06
+
+
+Field Flash Newsletter - Edition 2021-08-02
+
+
+
+
+Field Update Tickers
+
+
+GitLab Monthly Release Email to Sales
+
+
+Highspot at GitLab
+
+
+
+
+Field Manager Development Program
+
+
+Field Operations
+
+
+
+Business Operations - Salesforce Reference
+
+
+Career Development at GitLab & RSOE
+
+
+Customer Success Monthly Metrics Dashboard
+
+
+Customer Success Operations
+
+
+
+CS Rep Account and Oppty Assignment Processes
+
+
+Customer Programs
+
+
+
+All-Customer CSAT Survey (CS)
+
+
+Available Customer Programs
+
+
+Customer Contact Role Tagging for Personalized Communications
+
+
+Customer Newsletter
+
+
+Customer Programs Content & Style Guide
+
+
+Customer Satisfaction Surveys
+
+
+Getting Help from Digital Customer Success Programs
+
+
+
+
+Gainsight Administration
+
+
+
+Gainsight User Administration
+
+
+Gainsight: Go-To-Market Technical Documentation
+
+
+
+
+Rattle Configuration and Maintenance
+
+
+Renewals Operations Team
+
+
+
+
+Customer Success Strategy & Analytics
+
+
+Data Intelligence
+
+
+
+Data Governance
+
+
+
+
+Ecosystem Operations
+
+
+
+GitLab Sales FAQ - Selling with Partners
+
+
+Partner FAQ - Selling with GitLab
+
+
+
+
+Enterprise Applications - CRM Team
+
+
+
+Dataloader Installation, Deletion, and Upgrade Instructions at GitLab
+
+
+Dynamic Quote Templates
+
+
+Go-To-Market Integrated Environments
+
+
+Go-To-Market Technical Documentation
+
+
+
+Booking Metric Technical Documentation
+
+
+Incent Technical Documentation
+
+
+
+
+License Utilization Salesforce App
+
+
+Salesforce Config
+
+
+Salesforce Tech Stack Guide
+
+
+
+
+Field Enablement
+
+
+
+Executive Sponsorship Program
+
+
+Field Team Recognition Programs
+
+
+Go-to-Market (GTM) Enablement motion
+
+
+Sales Manager Best Practices
+
+
+
+
+Go to Market
+
+
+
+Go to Market Rules of Engagement
+
+
+
+
+Growth Resources
+
+
+Requesting Internal Support in Salesforce
+
+
+Sales Operations
+
+
+
+Deal Desk & Order Management KPI - Results
+
+
+Deal Desk Handbook
+
+
+LinkedIn Sales Insights
+
+
+Order Management Handbook
+
+
+PO Acceptance Criteria
+
+
+Sales Operations Go To Market
+
+
+
+Learn How to Use Chorus.ai
+
+
+
+
+Sales Operations Owned Provisioning
+
+
+
+
+Sales Order Processing
+
+
+Sales Strategy and Analytics Handbook
+
+
+
+FY22 Field Planning
+
+
+Sales Headcount
+
+
+Sales Strategy Projects
+
+
+
+
+Spekit for Operations/Process/Tools Updates
+
+
+VAT ID and Legal Entity Name Validation
+
+
+
+
+Field Team Meetings
+
+
+GitLab Academy
+
+
+
+Graduating from Sales Onboarding
+
+
+Sales & Customer Success Quick Start Learning Path
+
+
+
+Sales & Customer Success Onboarding Process
+
+
+
+
+Sales Quick Start (SQS) Learning Objectives
+
+
+Sales Quick Start (SQS) Workshop
+
+
+Targeted Sales & Customer Success Roles for Sales Quick Start (SQS)
+
+
+
+
+GitLab Field QBRs
+
+
+High Velocity Sales and First Orders Team at GitLab
+
+
+
+GitLab for Startups Program Workflows
+
+
+High Velocity Sales & FO's Product GTM at GitLab
+
+
+HVS-FO Data and Ops Team at GitLab
+
+
+
+
+Idea to Production Demo
+
+
+
+Set up your own test OpenShift Origin instance for the Idea to Production Demo
+
+
+
+
+Inside Sales Department
+
+
+Interview with an IT Agility Director
+
+
+Manager Operating Rhythm
+
+
+
+Channel Sales Manager Operating Rhythm
+
+
+Commercial Sales Manager Operating Rhythm
+
+
+Enterprise Area Sales Manager Handbook
+
+
+SMB Area Sales Manager Operating Rhythm
+
+
+
+
+MEDDPPICC
+
+
+Negotiate to Close
+
+
+President's Club
+
+
+Public Sector
+
+
+READMEs
+
+
+
+Ian Steward - CRO
+
+
+Noah Ing's README
+
+
+Tim Poffenbarger's README
+
+
+
+
+Revenue Analytics
+
+
+Sales Development
+
+
+
+Tanuki Tech - A GitLab Academy Program
+
+
+
+
+Sales Discovery and Qualification Questions
+
+
+Sales Operating Procedures
+
+
+
+Deal Closure
+
+
+Engage & Educate the Customer
+
+
+Facilitate The Opportunity
+
+
+Retain and Expand
+
+
+
+
+Sales Order Processing
+
+
+Sales Processes
+
+
+
+GitLab Version Check
+
+
+Sales Process > Account Management
+
+
+
+
+Sales Prospecting
+
+
+Sales Renewals Process Guide
+
+
+Sales Revenue Programs
+
+
+Sales Term Glossary
+
+
+
+ARR in Practice
+
+
+
+
+Sales Territories
+
+
+
+LATAM Region Handbook
+
+
+Sales Territories - Deprecating
+
+
+
+
+Sales Training
+
+
+
+Additional Resources for Sales Training
+
+
+Field Accreditation Program
+
+
+
+Field Accreditation: Customer Success Managers
+
+
+Field Accreditation: Solutions Architects
+
+
+Field Accreditation: Strategic Account Leaders
+
+
+
+
+Field Enablement Spotlight: Continuous Education at GitLab
+
+
+
+Enablement
+
+
+
+Collaborating with Community Programs
+
+
+
+
+
+
+Field Functional Competencies
+
+
+Product Certification for GitLab Field Team Members
+
+
+Sales Kickoff
+
+
+
+Sales Kickoff 2020
+
+
+Sales Kickoff 2021
+
+
+Sales Kickoff 2022
+
+
+Sales Kickoff 2023
+
+
+Sales Kickoff Planning
+
+
+
+
+Social Selling
+
+
+Technical Questions for Sales
+
+
+Technical Skills Exchange
+
+
+
+
+Territory Planning
+
+
+The Customer-Ready Shadow Program
+
+
+Tips for Selling GitLab or Partner Professional Services
+
+
+Total Addressable Market
+
+
+Understanding How Our Customers Use GitLab
+
+
+Using Gainsight at GitLab
+
+
+
+Using Gainsight within Sales
+
+
+
+
+
+
+Security at GitLab
+
+
+
+Access Management Policy
+
+
+AI in Security
+
+
+
+ATO in Security program plan
+
+
+
+
+Change Management Policy
+
+
+Contributing to GitLab the Product as a Security Team Member
+
+
+Controlled Document Procedure
+
+
+Corporate Security (CorpSec)
+
+
+
+Automation
+
+
+
+CorpSec Helpdesk Slack Issue Automation
+
+
+Google Workspace Deprovisioning
+
+
+
+
+Corporate Security (CorpSec) Support
+
+
+
+Corporate Security USB Device Encryption Guide
+
+
+
+
+CorpSec Direction
+
+
+CorpSec Engineering
+
+
+
+CorpSec Devices
+
+
+CorpSec Identity Engineering
+
+
+
+
+CorpSec Services
+
+
+
+CorpSec Change Management
+
+
+CorpSec Mobile Devices (Phones and Tablets) Services
+
+
+CorpSec Offboarding Services
+
+
+CorpSec Onboarding Services
+
+
+CorpSec Role Change Services
+
+
+Email Security Standards
+
+
+Identity Management Services
+
+
+Service Accounts
+
+
+
+
+CorpSec Systems and Tech Stack
+
+
+
+1Password
+
+
+
+1Password Groups
+
+
+1Password Passkey Guide
+
+
+1Password Setup Guide
+
+
+1Password Vaults
+
+
+
+
+Amazon Web Services (AWS)
+
+
+
+AWS Billing
+
+
+AWS Cells Dev Org
+
+
+AWS Cells Prod Org
+
+
+AWS Dedicated Dev Organization
+
+
+
+AWS Dedicated Dev Accounts
+
+
+
+
+AWS Dedicated Prod Organization
+
+
+AWS Marketplace Organization
+
+
+AWS Red Ops Organization
+
+
+AWS Sandbox Organization
+
+
+
+AWS Sandbox Accounts
+
+
+
+
+AWS Services Organization
+
+
+
+AWS Services Accounts
+
+
+
+Amazon Workspaces (VDI)
+
+
+
+
+AWS Services User Management
+
+
+
+
+AWS Systems Organization
+
+
+AWS Training Org
+
+
+
+
+Apple macOS
+
+
+Azure
+
+
+Backblaze
+
+
+Demo Systems
+
+
+GitLab Product Administration for Internal Team Members and Temporary Service Providers
+
+
+
+Corporate Systems GitOps Configuration Management (cfg.gitlab.systems)
+
+
+GitLab Product Development Instance (dev.gitlab.org)
+
+
+GitLab SaaS Staging for Internal Team Members (staging.gitlab.com)
+
+
+GitLab Sales Demo Instance (cs.gitlabdemo.cloud)
+
+
+GitLab Self Managed Deployments for Team Members
+
+
+
+GitLab Self Managed Internal Licenses for Team Members
+
+
+
+
+GitLab.com SaaS for Internal Team Members and Temporary Service Providers
+
+
+
+GitLab.com SaaS Internal Groups for Team Members and Temporary Service Providers
+
+
+GitLab.com SaaS Internal Licenses for Team Members and Temporary Service Providers
+
+
+GitLab.com SaaS Projects for Team Members and Temporary Service Providers
+
+
+GitLab.com SaaS Top-Level Namespace Groups for Internal Company Use Cases
+
+
+GitLab.com SaaS User Setup for Team Members and Temporary Service Providers
+
+
+
+
+Product Production GitOps Configuration Management (ops.gitlab.net)
+
+
+
+
+Google
+
+
+
+Google Calendar
+
+
+
+Google Calendar Delegation Guide
+
+
+Google Calendar Setup Guide
+
+
+
+
+Google Chrome
+
+
+Google Cloud Platform (GCP)
+
+
+
+Google Cloud (GCP) Organization (cells-dev / gitlab-cells.dev)
+
+
+
+Google Cloud (GCP) Organization (cells-dev / gitlab-cells.dev) Projects
+
+
+
+
+Google Cloud (GCP) Organization (cells-prd / gitlab-cells.com)
+
+
+Google Cloud (GCP) Organization (dedicated-dev / gitlab-private.org)
+
+
+
+Google Cloud (GCP) Dedicated Dev Projects
+
+
+
+
+Google Cloud (GCP) Organization (dedicated-prd / gitlab-dedicated.com)
+
+
+Google Cloud (GCP) Organization (gitlab.com)
+
+
+
+Google Cloud (GCP) Organization (gitlab.com) Projects
+
+
+Google Cloud (GCP) Organization (gitlab.com) User Management
+
+
+
+
+Google Cloud (GCP) Organization (sandbox / gitlabsandbox.cloud)
+
+
+
+Google Cloud (GCP) Sandbox Projects
+
+
+
+
+Google Cloud (GCP) Organization (sys / gitlab.systems)
+
+
+Google Cloud Billing
+
+
+
+
+Google Docs and Drive
+
+
+
+Google Docs and Drive Access Request Guide
+
+
+Google Docs and Drive External Sharing Guide
+
+
+Google Docs and Drive Internal Sharing Guide
+
+
+
+
+Google Groups
+
+
+
+Automated Google Groups
+
+
+
+
+Google Mail (Gmail)
+
+
+
+Google Mail (Gmail) Setup Guide
+
+
+Google Mail (Gmail) User Delegation Guide
+
+
+Google Mail (Gmail) Verification Guide
+
+
+
+
+Google User Accounts
+
+
+
+Google User Account Setup Guide
+
+
+
+
+Google Workspace (Organization)
+
+
+Google Workspace Apps
+
+
+
+
+HackyStack (Sandbox Cloud)
+
+
+Laptop VPN for Public Networks and System Administration
+
+
+
+NordLayer VPN Setup Guide
+
+
+NordLayer VPN Troubleshooting Guide
+
+
+
+
+Linux Desktop OS
+
+
+
+Linux Desktop OS Security Standards
+
+
+Linux Desktop OS Setup Guide
+
+
+
+
+Lumos
+
+
+
+Lumos Access Request Guide
+
+
+Lumos Access Reviews Guide
+
+
+
+
+Microsoft Windows
+
+
+Okta Workforce Identity and SSO
+
+
+
+Okta Access Request Guide
+
+
+Okta API Access
+
+
+Okta Applications
+
+
+
+Creating SCIM Applications
+
+
+Okta App Nomenclature
+
+
+Okta Application Setup Guide
+
+
+
+
+Okta Groups
+
+
+
+Hybrid Okta Groups
+
+
+Managed Okta Groups
+
+
+Manual Okta Groups
+
+
+Okta Group Nomenclature
+
+
+Okta Group Rule Nomenclature
+
+
+
+
+Okta Organization and Policies
+
+
+Okta Security Policies
+
+
+
+Okta Device Posture Checks
+
+
+
+Okta Device Posture Checks - Android
+
+
+Okta Device Posture Checks - Chrome Device Trust
+
+
+Okta Device Posture Checks - iOS
+
+
+Okta Device Posture Checks - macOS
+
+
+Okta Device Posture Checks - Windows
+
+
+
+
+
+
+Okta Users
+
+
+Okta Verify
+
+
+Okta Workflows
+
+
+
+Flows
+
+
+
+Google Workspace Deprovisioner
+
+
+
+
+
+
+Okta-Workday Sync
+
+
+
+
+SentinelOne Endpoint Detection and Response (EDR)
+
+
+
+SentinelOne EDR Setup Guide
+
+
+SentinelOne Endpoint Detection and Response (EDR) Troubleshooting Guide
+
+
+
+
+Slack
+
+
+
+Slack Apps
+
+
+Slack Channels
+
+
+Slack External Contributors (Users) Guide
+
+
+Slack Groups
+
+
+Slack User Setup Guide
+
+
+Slack Webhooks Guide
+
+
+
+
+Training Systems
+
+
+Yubikey User Guide
+
+
+
+Yubikey Self-Service Purchasing Guide
+
+
+Yubikey WebAuthn 2FA User Guide
+
+
+
+YubiKey User Guide for Android Mobile Devices
+
+
+YubiKey User Guide for Apple iOS Mobile Devices
+
+
+YubiKey User Guide for GitLab.com User Accounts
+
+
+YubiKey User Guide for Google
+
+
+YubiKey User Guide for Okta
+
+
+
+
+
+
+
+
+CorpSec Team Directory
+
+
+How We Work (CorpSec)
+
+
+
+
+Critical Projects
+
+
+Engaging with Security
+
+
+External Security Communications Procedure
+
+
+GitLab Audit Logging Policy
+
+
+GitLab Password Guidelines
+
+
+GitLab Security Labs Blog Category
+
+
+GitLab Security Resource Center
+
+
+GitLab Security Secure Coding Training
+
+
+gitleaks on your laptop
+
+
+Google Cloud Security Best Practices
+
+
+Individual Development Plan
+
+
+Information Security and Artificial Intelligence Management System
+
+
+Information System Contingency Plan (ISCP)
+
+
+Isolating your work laptop from other devices in your home network
+
+
+Penetration Testing Policy
+
+
+PGP Process
+
+
+Product Security
+
+
+
+Data Security
+
+
+Infrastructure Security
+
+
+
+InfraSec Issue Lifecycle
+
+
+Infrastructure Security - Capacity Indicators and Workflows
+
+
+Teleport
+
+
+
+
+Product Security Incident Response Team (PSIRT)
+
+
+
+PSIRT Runbooks
+
+
+
+CVSS Calculation
+
+
+General process for the product security incident response team in patch releases
+
+
+HackerOne Process
+
+
+Handling priority::1/severity::1 Issues
+
+
+Handling unintended vulnerability disclosures
+
+
+How to handle upstream security patches
+
+
+PSIRT Case Lifecycle
+
+
+PSIRT Holiday and Friends and Family Day Coverage
+
+
+Verifying Security Fixes
+
+
+Working with SIRT
+
+
+
+
+
+
+Security mentorship program
+
+
+Security Platforms & Architecture
+
+
+
+Application Security
+
+
+
+Application Security - Async Communication
+
+
+Application Security - Automation and Monitoring
+
+
+Application Security - Dogfooding and Product Feature Requests
+
+
+Application Security Metrics
+
+
+
+Application Security - Capacity Indicators, Classifications, and Workflows
+
+
+Application Security - Key Performance Indicators
+
+
+Application Security Results Indicators
+
+
+Application Security Risk Indicators
+
+
+
+
+Application Security Operations
+
+
+Application Security Review Process
+
+
+Application Security Runbooks
+
+
+
+AppSec Engineer's Local Setup
+
+
+AppSec Frequently Asked Questions
+
+
+AppSec Holiday and Friends and Family Day Coverage
+
+
+AppSec Review Template Process
+
+
+AppSec Threat Modeling Process
+
+
+AppSec's Engagement Plan and Ways to Measure Usage of Secure Code Warrior
+
+
+Bug Hunting Day Process
+
+
+Dependency review guidelines for AppSec engineers
+
+
+Federal AppSec Container Scan Result Review Process
+
+
+Investigating Package Hunter Findings
+
+
+JiHu Contribution Merge Monitor Reports
+
+
+Security Dashboard Review
+
+
+Triage Rotation
+
+
+
+
+Application Security Team Organization
+
+
+Application Vulnerability Management Procedure
+
+
+GitLab Application Security Inventory
+
+
+GitLab Security Project Classification
+
+
+Milestone Planning
+
+
+Product Security Incident Response Team (PSIRT) Services Overview
+
+
+Reproducible Builds
+
+
+Reproducible Vulnerabilities
+
+
+Secure Code Review
+
+
+
+Automated MR Security Reviewer
+
+
+Security Review Flow
+
+
+
+
+Secure Design & Development Team Services Overview
+
+
+Threat Modeling
+
+
+
+Threat Modeling HowTo
+
+
+
+
+
+
+Product Security Engineering
+
+
+
+Detailed Operating Workflow
+
+
+Product Security Engineering Runbooks
+
+
+
+HackerOne Tooling
+
+
+Product Security Automation Token Management
+
+
+Rotate Service Account Personal Access Tokens (PATs)
+
+
+Runway guidelines
+
+
+SBOM backfiller
+
+
+Team Member Upskilling
+
+
+
+
+
+
+Product Security Risk Register
+
+
+
+Well-Articulated Product Security Risks Guide
+
+
+
+
+Security Architecture
+
+
+
+Zero Trust
+
+
+
+
+Security Interlock
+
+
+
+Customer Zero Triage Process
+
+
+ProdSec to Product Process
+
+
+Request Customer Zero Validation from Security
+
+
+
+
+Security Research
+
+
+SPA Teams Guiding Principles
+
+
+
+
+Security Review Framework
+
+
+Supply Chain Risk Management Strategy
+
+
+Vulnerability Management
+
+
+
+Closing Vulnerability Tracking Issues
+
+
+Development Labels
+
+
+Encryption Policy
+
+
+Incident Response Guidance
+
+
+Infrastructure Vulnerability Management Procedure
+
+
+Responding to customers security scanners review requests
+
+
+SLA exceptions
+
+
+Vulnerability Lifecycle
+
+
+Vulnerability Management - Standard Issue Labels
+
+
+Vulnerability Management Automation
+
+
+Vulnerability Management Code Review and Development Standard
+
+
+Vulnerability Management Definition: What Does Fixed Mean?
+
+
+Vulnerability Management Team
+
+
+Vulnerability Management Team Runbooks
+
+
+
+Fixing vulnerabilities
+
+
+So, You've Got A Vulnerability
+
+
+Software Supply Chain Vulnerability Investigations
+
+
+Weekly Triage
+
+
+
+
+Vulnerability Resolution SLAs
+
+
+What is a vulnerability?
+
+
+Why should we fix vulnerabilities?
+
+
+
+
+Vulnerability Triage
+
+
+
+
+Providing assistance to GitLab.com customers during customer-based security incidents
+
+
+Responding to Ransomware
+
+
+Root Cause Analysis for Critical Vulnerabilities
+
+
+Security and Technology Policies Management
+
+
+Security and Technology Policy Exception Process
+
+
+Security Assurance
+
+
+
+Automation and Compliance
+
+
+Field Security Team
+
+
+
+Annual Field Security Study
+
+
+AnswerBase Quality Guide
+
+
+Field Security Engagement in QBRs
+
+
+Field Security Observation and OFI Quality Guide
+
+
+Field Security Research Program
+
+
+Field Security Sales Training Program
+
+
+GitLab's Customer Assurance Activities
+
+
+Independent Security Assurance
+
+
+Knowledge Base
+
+
+Request for Information Process
+
+
+Security Evangelism
+
+
+Trust Center Guide
+
+
+
+
+Observation Management Procedure
+
+
+Security Compliance Team
+
+
+
+Access Review Procedure
+
+
+Automated Evidence Collection and Control Testing
+
+
+External Audits, Certifications, and Attestations
+
+
+FedRAMP Vulnerability Deviation Request Procedure
+
+
+Gap Analysis Program
+
+
+GCF Security Control Lifecycle
+
+
+GitLab FedRAMP Authorization Program
+
+
+GitLab Security Compliance Controls
+
+
+PCI Charter
+
+
+PCI Internal Control Review Procedures
+
+
+Policy-as-code
+
+
+Risk-based Compliance at GitLab
+
+
+Risk-based Control Testing
+
+
+Security Content Automation Protocol (SCAP) Scanning
+
+
+Software-Bill-of-Materials (SBOM) Maturity Model and Implementation Plan
+
+
+
+
+Security Enablement Team Charter
+
+
+Security Governance Program
+
+
+
+Phishing Program
+
+
+Security Assurance - Automations Library
+
+
+Security Assurance Automation
+
+
+Security Awareness Training Program
+
+
+Security Awareness Training Standard
+
+
+Security Training
+
+
+
+
+Security Risk Team
+
+
+
+Security and Technology Operational Risk Management (STORM) Program & Procedures
+
+
+
+Business Impact Analysis
+
+
+Critical System Tiering Methodology
+
+
+
+
+Security Third Party Risk Management
+
+
+SOX CUEC Mapping Procedure
+
+
+
+
+Security Terms Glossary
+
+
+Technical and Organizational Security Measures for GitLab Cloud Services
+
+
+Technical Security Validation
+
+
+
+
+Security Change Management Procedure
+
+
+Security Department Gearing Ratios
+
+
+Security Department Learning & Development
+
+
+Security Department Performance Indicators
+
+
+Security Division Dogfooding Program
+
+
+Security Division Ecosystem
+
+
+Security Division Maturity Models
+
+
+Security Internship
+
+
+Security OKRs
+
+
+Security Operations
+
+
+
+Security Operations On-Call Guide
+
+
+Detection Engineering Team
+
+
+Red Team
+
+
+
+How the Red Team Operates
+
+
+
+Red Team Rules of Engagement
+
+
+
+
+Opportunistic Attacks
+
+
+Purple Teaming at GitLab
+
+
+Red Team Stealth Operations
+
+
+
+
+Security Incident Response Team - SIRT
+
+
+
+Security Incident Response Guide
+
+
+Security Incident Severity Matrix
+
+
+Security Incident Communications Plan
+
+
+Engaging the Security Engineer On-Call
+
+
+
+
+Security Logging
+
+
+
+Critical Logging Tiering Methodology
+
+
+
+
+Threat Hunting Team
+
+
+Threat Intelligence Team
+
+
+Trust & Safety Team
+
+
+
+Abuse on GitLab.com
+
+
+Intellectual Property on GitLab.com
+
+
+Trust & Safety Team Frequently Asked Questions
+
+
+Trust & Safety, Do It Yourself
+
+
+
+
+
+
+Security Planning
+
+
+
+Security Requirements for Development and Deployment
+
+
+
+
+Security Policies and Standards
+
+
+Security READMEs
+
+
+
+Byron's README
+
+
+Chaim Mazal - CISO - README
+
+
+Julie Davila's README
+
+
+Nick Malcolm's README
+
+
+
+
+Security Shadow Program
+
+
+Security Shadow: Product Security
+
+
+Security Shadow: Security Assurance
+
+
+Setting up external secret storage with Vault
+
+
+Software Development Lifecycle Policy
+
+
+Supply Chain Security for Open Source Dependencies and Libraries
+
+
+Transparency by Default
+
+
+Unified Security Risk Management (USRM) Program
+
+
+Women in Security
+
+
+Working in Security
+
+
+
+
+Solutions Architects Handbook
+
+
+
+Demonstrations
+
+
+SA Career Development
+
+
+SA Engagement Playbooks
+
+
+
+GitLab Dedicated Prospects
+
+
+Proof of Value (POV)
+
+
+
+Artificial Intelligence POV Scope and Acceptance
+
+
+Automated Software Delivery POV Scope and Acceptance
+
+
+DevOps Platform POV Scope and Acceptance
+
+
+DevSecOps POV Scope and Acceptance
+
+
+Duo Agent Platform POV and Trials
+
+
+Proof of Value (POV)
+
+
+Software Compliance POV Scope and Acceptance
+
+
+
+
+Selling Professional Services
+
+
+Solutions Architect Sales Plays
+
+
+Strategic Solution Selling
+
+
+
+
+SA Manager Operating Rhythm
+
+
+
+Gong Scorecard Handbook for Solutions Architect Managers
+
+
+SA Offsites
+
+
+
+
+SA Practices
+
+
+
+Business Value Services
+
+
+Commercial Solutions Architect Office Hours
+
+
+Day In The Life of a Developer
+
+
+Deliberate Practice
+
+
+Effective Objection Handling Practice
+
+
+Monthly Release Quiz
+
+
+Solution Architect (SA) Communities of Practice
+
+
+
+Integration Technologies
+
+
+
+
+Solution Architecture Retrospective Feedback
+
+
+Solutions Architects - Subject Matter Experts
+
+
+
+How to Request A SME
+
+
+SME Cadences
+
+
+SME Collateral and Resources
+
+
+SME Engage with Product Management
+
+
+SME Gather Feedback from Customers
+
+
+SME Operations - Collaboration Project, Groups, Slack Channels
+
+
+SME Program Structure, Roles and Responsibilities
+
+
+
+
+Solutions Architects (SA) Ride Alongs
+
+
+Solutions Architects People Leader Shadow Program
+
+
+Value Stream Discovery
+
+
+What is Cognitive Bias
+
+
+Whiteboard-based Facilitation
+
+
+Workshops
+
+
+
+
+Solutions Architects - Strategic Field Organization
+
+
+Solutions Architects Enablement
+
+
+
+Solutions Architects Onboarding
+
+
+
+
+Solutions Architects GitLab Docs Section
+
+
+Solutions Architects Processes
+
+
+
+Account Planning for Solutions Architects
+
+
+Alliance SA Engagement Model
+
+
+Channel SA Engagement Model
+
+
+Customer Success Plan
+
+
+Ecosystem SA Engagement Model
+
+
+Ecosystem SA Operating Rhythm
+
+
+High Velocity SA Engagement Model
+
+
+Pooled SA Engagement Model and SA Request Process
+
+
+RFI/RFP Process
+
+
+SA Opportunity Hygiene
+
+
+Solutions Architecture Collaboration Project
+
+
+Solutions Architecture Data Capture
+
+
+
+Customer Success Plans
+
+
+Email Logging in Gong
+
+
+Salesforce Field Logging Requirements
+
+
+Solutions Architecture Activity Logging
+
+
+
+
+Technical Discovery
+
+
+Technical Win
+
+
+Tools and Resources
+
+
+
+DAP Rapid — Field Issue Reporting
+
+
+GitLab Trial Guidelines
+
+
+Hands-on Workshop
+
+
+
+
+
+
+Solutions Architecture Center of Excellence Handbook
+
+
+
+Demo Architect Offerings
+
+
+Demo Systems Terms of Service
+
+
+New Business Solutions Architecture
+
+
+Workshop Contribution Guidelines
+
+
+
+
+Solutions Architecture Rules of Engagement
+
+
+Tools and Resources
+
+
+
+DAP Rapid — Field Issue Reporting
+
+
+GitLab Trial Guidelines
+
+
+Hands-on Workshop
+
+
+
+
+
+
+Support Team Handbook
+
+
+
+Advanced Support Topics
+
+
+AI and Support Work
+
+
+
+AI tool selection
+
+
+AI Usage Recommendations
+
+
+Using AI in Support
+
+
+
+
+Aspiring Leaders
+
+
+Browser Extensions
+
+
+Cross Platform Support Requests
+
+
+Customer Support Department Performance Indicators
+
+
+Enhanced Support Offerings
+
+
+
+Offering - Assigned Support Engineer (ASE)
+
+
+
+Account Teams working with ASEs
+
+
+ASE Workflows and Other Standard Practices
+
+
+
+ASE - Where to Document and Manage Work for Accounts
+
+
+ASE inventory
+
+
+ASE Time Tracking
+
+
+Introductory Meeting
+
+
+Onboarding an ASE Account
+
+
+Planning PTO as ASE
+
+
+Reports and Dashboards for ASEs
+
+
+
+
+Becoming and Being an ASE
+
+
+Emergency Workflow
+
+
+Global Support working with ASEs
+
+
+
+
+
+
+GitLab Support On-Call Guide
+
+
+
+incident.io access for Support
+
+
+
+
+Global Knowledge Base
+
+
+
+Docs vs. Knowledge Articles
+
+
+FAQ & Best Practices
+
+
+Knowledge Article Review Process
+
+
+Knowledge Base Article Creation Workflow
+
+
+Knowledge Base Communications
+
+
+Knowledge Base Features and Roadmap
+
+
+Knowledge Base Style Guide
+
+
+Knowledge Base Training Resources
+
+
+Knowledge Base Workflow
+
+
+Knowledge Centered Service (KCS)
+
+
+Knowledge Roles, Permissions, and Responsibilities
+
+
+Linking Knowledge to Support Tickets
+
+
+Reporting and Metrics
+
+
+Working with Knowledge Articles
+
+
+
+
+Gratis Support for Prospects
+
+
+Licensing & Renewals
+
+
+
+AMER Licensing & Renewals Team
+
+
+Licensing & Renewals Glossary of Terms
+
+
+Licensing & Renewals Workflows
+
+
+
+Automation Request
+
+
+AWS Marketplace license
+
+
+Billing, invoice and payments requests
+
+
+Communicating Licensing & Renewals Workflow Changes
+
+
+CustomersDot
+
+
+
+Associating purchases with additional accounts
+
+
+Customer Console
+
+
+CustomerDot Account Related Problems
+
+
+CustomersDot Admin Support Tools
+
+
+Troubleshoot Errors While Making Purchases on CustomersDot
+
+
+
+
+Handling L&R Internal Requests
+
+
+Incorrect SaaS or Self-Managed purchase
+
+
+Managing Product Issues
+
+
+Merging or splitting license/subscription requests
+
+
+Quarterly Subscription Reconciliations (QSR)
+
+
+Requests for documents or signatures from GitLab
+
+
+Self Managed
+
+
+
+Cloud licensing and the support exemption process explained
+
+
+Creating a license key
+
+
+Creating a wider community license
+
+
+Delivery of license files
+
+
+Generating HackerOne Reporter Award Licenses
+
+
+Generating NFR (Not For Resale) Licenses
+
+
+Handling flagged licensing provisioning failures
+
+
+Handling GitLab Dedicated License Requests
+
+
+Handling multi-year subscriptions
+
+
+Handling Opt Out of Services Usage Data request
+
+
+Handling trials and extensions for GitLab Self-Managed
+
+
+Sending licenses to a different email address
+
+
+Troubleshooting and categorising license activation errors
+
+
+Troubleshooting cloud licensing
+
+
+Troubleshooting license purchase errors
+
+
+Weekend Emergencies - Self-Managed License Request
+
+
+
+
+Software as a Service
+
+
+
+Associating a subscription with a namespace & troubleshooting errors
+
+
+Handling compute minutes and Storage
+
+
+Handling trials, extensions and plan changes on GitLab.com
+
+
+
+
+Subscription and billing issues
+
+
+Supporting GitLab Community Programs
+
+
+Updating customer organization name
+
+
+Usage Billing
+
+
+Workflow for handling Plan/License Ticket Attention Requests
+
+
+Working with Duo Trials
+
+
+Working with reseller related requests
+
+
+Working with Sales
+
+
+Zendesk L&R Ticket Form
+
+
+
+
+
+
+Partnerships
+
+
+
+Alliance Partner Support Guide
+
+
+Alliance Partners
+
+
+JiHu Partnership
+
+
+Open Partners
+
+
+Select Partners
+
+
+
+
+Providing Excellent Customer Service
+
+
+Public Sector Knowledge Base
+
+
+Readiness Team
+
+
+
+Support Readiness - Data
+
+
+
+
+Requesting Gratis Support
+
+
+Runbooks reference table
+
+
+Support Channels
+
+
+Support Engineer Career Path
+
+
+Support Engineer Resources
+
+
+
+Staff Support Engineer
+
+
+Support Engineering Mentorship
+
+
+
+
+Support Engineer Responsibilities
+
+
+Support Engineering Data Analysis Community
+
+
+Support Glossary
+
+
+Support Incident Response Framework
+
+
+Support Innovation Group (SIG)
+
+
+
+Support Innovation Group (SIG) Workflow and Approval Process
+
+
+Support Toolbox Project Lifecycle
+
+
+
+
+Support Learning & Training
+
+
+
+External Training Recommendations
+
+
+Support Hybrid Learning Path Checkpoint
+
+
+Support Onboarding Buddy
+
+
+Support Team Skill Areas
+
+
+Support Training Module Maintainer
+
+
+Support Training Specialised Domain Tracks
+
+
+Transition training module to LevelUp
+
+
+
+
+Support Managers
+
+
+
+Areas of Focus Workgroup
+
+
+Change Management in GitLab Support
+
+
+Getting To Know Your Team Members
+
+
+Metrics Analysis Workgroup
+
+
+
+Metrics Analysis - Hypothesis and Actions
+
+
+
+
+Performance Management for Support Managers
+
+
+Promoting a Support Engineer
+
+
+Senior Support Leadership Sync
+
+
+Support 1:1s
+
+
+Support Engineering Manager Responsibilities
+
+
+Support Hiring
+
+
+Support Leadership Sync
+
+
+Support Managers AMER
+
+
+Support Team hazards and challenges
+
+
+
+
+Support Pods
+
+
+
+Advanced Search Support Pod
+
+
+AI Support Pod
+
+
+Authentication and Authorization Support Pod
+
+
+CI/CD Support Pod
+
+
+Code Contributions Support Pod
+
+
+Database Support Pod
+
+
+Documentation Support Pod
+
+
+Example Support Pod
+
+
+Geo Support Pod
+
+
+GET Support Pod
+
+
+Git and Gitaly Support Pod
+
+
+GitLab Dedicated Support Pod
+
+
+
+GitLab Dedicated Monthly Business Review Prep
+
+
+
+
+GitLab Runner Support Pod
+
+
+Import Support Pod
+
+
+Integrations Support Pod
+
+
+Kubernetes Support Pod
+
+
+Licensing and Renewals Support Pod
+
+
+Performance and Reliability Support Pod
+
+
+Sec Support Pod
+
+
+Training Support Pod
+
+
+Upgrade Support Pod
+
+
+
+
+Support Stable Counterparts
+
+
+Support Team AMER
+
+
+Support Team APAC
+
+
+Support Team Member Time Off
+
+
+Support time off buddy system
+
+
+Support Workflows
+
+
+
+2FA Removal
+
+
+A Support Engineer guide to account escalations
+
+
+A Support Engineering Manager guide to account escalations
+
+
+Abuse Report Review Request
+
+
+Account Deletion & Data Access Requests - Introduction
+
+
+Account Deletion & Data Access Requests - Workflows
+
+
+Account Hold
+
+
+Account Ownership Verification
+
+
+AI Workflow
+
+
+BrowserStack
+
+
+Calendly Setup for Support
+
+
+ChatOps Commands for GitLab.com
+
+
+CI Pipeline minute limit removal
+
+
+CMOC Practice Events
+
+
+Communication tips
+
+
+Community Forum Workflows
+
+
+Confirmation Emails
+
+
+Converting a Support Emergency into an Account Escalation
+
+
+Cost optimization of Cloud Services
+
+
+Custom domain verification on GitLab.com
+
+
+Customer calls
+
+
+Customer Emergency Retrospectives
+
+
+Debugging LDAP
+
+
+Deploying a test instance of Keycloak
+
+
+DEPRECATED - Ensuring correct SLA and Zendesk views
+
+
+Dev Pulse
+
+
+Diagnose Errors on GitLab.com
+
+
+DMCA Removal Requests
+
+
+Downtime Credits
+
+
+Duo Chat case scenarios for support
+
+
+Emergency Exception Workflow
+
+
+Enabling and disabling feature flags for projects or groups on GitLab.com
+
+
+Feedback and Complaints
+
+
+Fieldnote Issues
+
+
+GitLab Dedicated Logs
+
+
+GitLab Dedicated Observability and Monitoring (Grafana)
+
+
+GitLab Dedicated Overview
+
+
+GitLab Dedicated Switchboard Troubleshooting
+
+
+GitLab Performance Tool (GPT) Quick Start
+
+
+GitLab.com custom limits
+
+
+GitLab.com Overview
+
+
+Google Cloud Credit Troubleshooting
+
+
+Handling data as a Support Engineer
+
+
+Handling Emotionally-Charged Tickets
+
+
+Handling fiscal residency document (COR) requests
+
+
+Handling Internal Requests
+
+
+Handling Licensing & Subscription Requests
+
+
+Handling Sales Information Requests
+
+
+Hosted runners for GitLab Dedicated
+
+
+How to be a Support Leader on the Hook (SLOTH 🦥)
+
+
+How to do a WIR Podcast
+
+
+How to Get Help
+
+
+How to Handle Product Offering Migration Tickets
+
+
+How to Perform CMOC Duties
+
+
+How to Perform Customer Emergencies Duties
+
+
+How to Perform GitLab Dedicated CMOC Duties
+
+
+How to Perform U.S. Government On-Call Duties
+
+
+How to Respond to Tickets
+
+
+How to write workflows
+
+
+Identifying the Cause of IP Blocks on GitLab.com
+
+
+Improving Documentation
+
+
+Investigate Blocked Pipeline
+
+
+Investigate Commits
+
+
+Investigate DB performance issues
+
+
+Jira with GitLab
+
+
+Locked, Blocked and Banned Accounts
+
+
+Log and audit requests
+
+
+Looking up customer account details
+
+
+Looking up customer technical details
+
+
+Lost Email Account
+
+
+Making Changes and Taking Actions on a user's behalf
+
+
+Marking tickets as spam in Zendesk
+
+
+Mattermost
+
+
+Name Squatting Policy
+
+
+Obsolete Page - Was "Meeting FRT SLA"
+
+
+OOO Ticket Management
+
+
+Organization association
+
+
+Pairify
+
+
+Pairing sessions
+
+
+Patching an instance
+
+
+Personal Data Removal Requests
+
+
+Preparation for U.S. Government On-Call Shift
+
+
+Printing ticket thread without internal notes
+
+
+Processing Signed Data Processing Addendums (DPAs)
+
+
+Product Category Field
+
+
+Project Exports for Customers
+
+
+Real Time Blocklist Delisting
+
+
+Reclaim.ai Setup for Support
+
+
+Redirecting bug bounty / vulnerability report disputes to HackerOne (reply template)
+
+
+Regional and Cross-Regional Workflows
+
+
+
+Cross-Region Coordination and Collaboration
+
+
+
+
+Remove Validation
+
+
+Removing Sensitive Information
+
+
+Request for source code of LGPL-licensed components in GitLab Advanced SAST
+
+
+Restoring Deleted Data Requests
+
+
+Restoring Deleted Data Requests for GitLab Dedicated
+
+
+SaaS Tier for Support Quick Reference
+
+
+SaaS, Self-Managed and Dedicated Troubleshooting tables
+
+
+Sales and Customer Success Escalations
+
+
+Satisfaction (CES) review and responding (for Managers)
+
+
+Scheduling Support Coverage for a Company-wide Event
+
+
+Sending Notices
+
+
+Sentry
+
+
+Service Desk Troubleshooting
+
+
+Setting ticket priority
+
+
+Sidekiq support
+
+
+Subpoenas, Court Orders and other requests for user information
+
+
+Support Assisted Customer Requests
+
+
+Support Team Knowledge Areas
+
+
+Suspecting a ticket to be malicious
+
+
+Team Workflows
+
+
+
+Performance reviews
+
+
+Shift Chair Role
+
+
+Technical Interview Setup
+
+
+Weekly Support Team Call
+
+
+Working on a promotion
+
+
+
+
+Testing Environment
+
+
+Ticket Lifecycle
+
+
+Ticket transfers
+
+
+Ticketing Style Guide
+
+
+Tracking Incidents
+
+
+Translating Tickets
+
+
+Triaging Tickets
+
+
+Troubleshooting GitLab Cloud Native chart deployments
+
+
+Upgrade Assistance workflow
+
+
+Use of Admin Notes
+
+
+Using Kibana
+
+
+Very Breached Tickets
+
+
+Working on High Priority All-Region Tickets
+
+
+Working on tickets
+
+
+Working on Zendesk automations, triggers, macros, views, etc.
+
+
+
+
+Working With GitLab Support
+
+
+
+GitLab Support - Support Ticket Attention Requests (STAR)
+
+
+
+
+
+
+Tools and tips
+
+
+
+1Password and Environment Variables
+
+
+AI at GitLab Tips
+
+
+
+AI use cases within the Security Division at GitLab
+
+
+Claude.ai Tips
+
+
+GitLab Duo Tips
+
+
+
+
+Editors and IDEs
+
+
+
+emacs
+
+
+GitLab Web IDE
+
+
+JetBrains IDEs
+
+
+
+Code Inspection
+
+
+
+Why are there noinspection comments
+
+
+
+
+Common JetBrains Setup and Configuration
+
+
+Individual IDEs
+
+
+
+GoLand
+
+
+RubyMine
+
+
+Webstorm
+
+
+
+
+Licenses
+
+
+Tracked JetBrains Issues
+
+
+
+
+Sublime Text
+
+
+vim
+
+
+Visual Studio Code (VS Code)
+
+
+
+
+git
+
+
+Linux tools and tips
+
+
+macOS tools and tips
+
+
+Mermaid Layouts
+
+
+Other apps
+
+
+Personal VPN
+
+
+RuboCop
+
+
+Searching GitLab like a pro
+
+
+
+Bookmark these GitLab keyword search paths
+
+
+
+
+Slack
+
+
+Zoom
+
+
+
+
+Upstream Studios
+
+
+
+Design Expression
+
+
+
+Accessibility
+
+
+Pajamas Design System
+
+
+
+Design System Review Process
+
+
+
+
+
+
+Design Strategy
+
+
+
+Concept Architects
+
+
+
+Concept Release Discipline
+
+
+
+
+DesignOps
+
+
+
+
+Design truths
+
+
+Experience Research at Upstream Studios
+
+
+
+Analyzing and synthesizing user research data
+
+
+Analyzing survey verbatim
+
+
+Attending a research event
+
+
+Choosing a research methodology
+
+
+Collecting useful data
+
+
+Community contributions for Actionable Insights
+
+
+Comparative testing for navigation
+
+
+Creating a first click study in Qualtrics
+
+
+Creating and managing a research participant panel
+
+
+Defining goals, objectives, and hypotheses
+
+
+Design and run your own cross-functional workshop
+
+
+Diary studies
+
+
+Doing UX research in the AI space
+
+
+Evaluating navigation
+
+
+Facilitating user interviews
+
+
+Finding SaaS users
+
+
+First click testing for navigation
+
+
+Foundational research
+
+
+GitLab Research Library
+
+
+How Experience Research operates
+
+
+How to find existing research
+
+
+How to recruit UX Research participants
+
+
+
+The Common Screener: an efficient way to screen for multiple studies
+
+
+UX research recruiting email tips
+
+
+
+
+How to write an effective screener
+
+
+Interview Carousel - Becoming a better interviewer 15 minutes at a time
+
+
+Kano Survey for feature prioritization
+
+
+Longitudinal studies
+
+
+Mental modeling
+
+
+Preference testing
+
+
+Problem validation and methods
+
+
+Problem Validation research for single-stage-group initiatives
+
+
+Product Analytics for UX Research
+
+
+Rapid Iterative Testing and Evaluation (RITE)
+
+
+Rapid Validations ("Rapids")
+
+
+Research growth and development
+
+
+Research insights
+
+
+Research prioritization
+
+
+Research shadowing
+
+
+Research tools and applications
+
+
+Researcher pairings
+
+
+Resources for Research DRIs
+
+
+Service Design at GitLab
+
+
+Solution Validation and methods
+
+
+Strategic research at GitLab
+
+
+
+GitLab Adoption Research Program
+
+
+
+
+Surveys
+
+
+
+Common types of survey questions
+
+
+Designing your survey
+
+
+How to identify low quality data when designing and reviewing your survey
+
+
+Piloting your survey
+
+
+Qualtrics tips and tricks
+
+
+Sample sizes for surveys
+
+
+Survey question scales
+
+
+
+
+Testing navigation: early Solution Validation
+
+
+Tracking actionable insights
+
+
+Tracking gold, silver, and bronze UX research projects
+
+
+Tracking research velocity
+
+
+Unmoderated usability testing
+
+
+Usability benchmarking
+
+
+Usability testing
+
+
+User story mapping
+
+
+Using quantitative data to find insights
+
+
+Using RITE to test navigation
+
+
+Using the UX Research Google Calendar
+
+
+UX Bash
+
+
+UX Cloud Sandbox
+
+
+When to conduct UX Research
+
+
+Writing a discussion guide for user interviews
+
+
+Writing a website usability testing script
+
+
+
+
+How we work
+
+
+
+AI usage
+
+
+Cross-stage design collaboration
+
+
+Figma provisioning and deprovisioning
+
+
+
+
+Product Design
+
+
+
+Hiring Product Designers
+
+
+Product Design Manager Workflows
+
+
+Product Design Operations
+
+
+Product Design Pairs
+
+
+Product Designer Workflow
+
+
+
+A Guide for Designing with AI
+
+
+Collaboration Model
+
+
+Merge Request Reviews
+
+
+
+Preview Merge Request Changes
+
+
+
+
+Product Designer Design Tools
+
+
+Product Designer Priorities and Capacity Management
+
+
+
+
+UX Themes
+
+
+
+
+Product Studios
+
+
+Research Operations (ReOps) at GitLab
+
+
+
+Experience Research Participation at GitLab
+
+
+Filling in for a Research Operations Coordinator
+
+
+Getting the word out about research insights
+
+
+Non-Disclosure Agreements for Research Participants
+
+
+Recruitment methods
+
+
+ReOps procurement best practices
+
+
+Research participation incentives
+
+
+The IP Assignment and when to show it
+
+
+
+
+Upstream Studios Operations
+
+
+Upstream Studios Performance Indicators
+
+
+
+System Usability Scale
+
+
+
+System Usability Scale responder outreach
+
+
+
+
+User Satisfaction Plus (USAT+) Survey
+
+
+
+
+Vision and Strategy
+
+
+
+
+
+
+
+
+
+
+
+
+ View page source
+  
+
+ Edit this page
+  
+
+ Manage maintainers
+    
+
+Maintainers
+
+
+Siva Padisetty
+
+
+
+
+On this page
+
+
+
+
+Engineering Direction
+Engineering Culture
+
+Engineering Excellence
+Engineering Initiatives
+Engineering Innovation
+Technical Roadmaps
+
+Technical roadmap process
+
+
+Community Contributions
+Diversity
+Growing our team
+Expand customer focus through depth and stability
+Taking time off
+
+1. Creating an Engineering coverage issue
+2. Sharing your Engineering coverage issue with your manager
+3. Manager reviews coverage issue
+4. Communicate your time off
+5. Take your time off
+6. Returning from Time Off
+
+
+
+
+Engineering Departments
+Other Related Pages
+
+Workflows
+GitLab in Production
+People Management
+Cross-Functional Prioritization
+SaaS Availability Weekly Standup
+Feature Change Locks
+
+Timeline
+Activities
+
+
+
+
+Engineering Performance Indicator process
+Manual verification
+Critical Customer Escalations
+
+Requirements for critical escalation
+Process
+DRI
+
+
+Pairing Engineers on priority::1/severity::1 Issues
+Internal Engineering handbook
+
+
+
+
+
+
+
+
+The Handbook
+
+    Engineering
+
+
+
+Engineering
+
+
+The GitLab Product team looks ahead for expanding the platform “What" (customer needs) and “Why” (business strategy) and Engineering determines the “How” (technical implementation) and “When” (scheduling) of the platform releases. The content on this page talks about how we do engineering at GitLab.
+Engineering Direction
+GitLab has a Three-Year Strategy, and we’re excited to see every member of the Engineering division contribute to achieving it. Whether you’re creating something new or improving something that already exists, we want you to feel empowered to bring your best ideas for influencing the product direction through improved scalability, usability, resilience, and system architectures. And when you feel like you need to expand your knowledge in a particular area, know that you’re supported in having the resources to learn and improve your skills.
+Our focus is to make sure that GitLab is enterprise grade in all its abilities and to support the AI efforts required to successfully launch AI features to General Availability.
+Making sure that GitLab is enterprise grade involves several teams collaborating on improving our disaster recovery and support offerings through ongoing work with GitLab Dedicated and Cells infrastructure. Our goal here is improved availability and service recovery.
+Engineering Culture
+Engineering culture at GitLab encompasses the processes, workflows, principles
+and priorities that all stem from our GitLab Values.
+All these things continuously strengthen our engineering craftsmanship and
+allow engineers to achieve engineering excellence, while growing and having a
+significant, positive impact on the product, people, and the company as a whole.
+Our engineering culture is primarily being carried and evolves through
+knowledge sharing and collaboration. Everyone can be part of this process
+because at GitLab everyone can contribute.
+Engineering Excellence
+Engineering excellence can be defined as an intrinsic motivation to improve
+engineering efficiency, software quality, and deliver better results while
+building software products. Engineering excellence is being fueled by a strong
+engineering culture combined with a mission: to build better software that
+allows everyone to contribute.
+Engineering Initiatives
+Engineering is the primary advocate for the performance, availability, and security of the GitLab project. Product Management prioritizes 60% of engineering time, so everyone in the engineering function should participate in the Product Management prioritization process to ensure that our project stays ahead in these areas. Engineering prioritizes 40% of time on initiatives that improve the product, underlying platform, and foundational technologies we use.
+Work in the 40% time budget should be coordinated and prioritized by the Engineering Manager of a team. Use the label Engineering Time for issues and MRs that are done as part of it so we can follow the work and the results across the engineering division.
+
+Contributing to broad engineering initiatives and participating in working group-related tasks.
+Review fixes from our support team. These merge requests are tagged with the Support Team Contributions label. You can filter on open MRs.
+Working on high priority issues as a result of issue triaging. This is our commitment to the community and we need to include some capacity to review MRs or work on defects raised by the community.
+Improvements to the performance, stability and scalability of a feature or dependency including underlying infrastructure. Again, the Product team should be involved in the definition of these issues but Engineering may lead here by planning, prioritizing, and coordinating the recommended improvements.
+Improvements and upgrades to our toolchain in order to boost efficiency.
+Codebase improvements: Removing technical debt, updating or replacing outdated dependencies, and enhancing logging and monitoring capabilities.
+Constructing Proof-of-Concept models for thorough exploration of new technologies, enhancements and new possibilites.
+Work on improvements and feature enhancements to the product, in the sense of internal community contributions, that would increase our internal engineering productivity by focusing on ready-to-go items that are currently assigned a low priority in the backlog.
+
+Engineering Innovation
+Engineering Innovation is a new process geared toward individual or small-team collaboration that encourages engineers to explore new ideas and Proof-of-Concepts. These projects are typically lean, time-boxed, iterative, and designed to validate whether an idea has the potential to evolve into a viable experimental feature or product.  See the Innovation at GitLab Guide.
+Technical Roadmaps
+Some of the above examples for the 40% time budget can help in forming a long-term technical roadmap for your group, and determine how best to prioritize your technical work to support overall business goals. In addition to the examples above:
+
+Ask yourself these questions
+
+What are your most frequent sources of delays? (Could be long-standing tech debt you have to work past while developing, could be lack of reviewers for your domain, could be external to your team like with pipeline duration)
+Do you have any consistently similar bugs or security issues that come in due to a certain area?
+Has your team been talking about potentially refactoring any areas?
+Is your team struggling with certain processes?
+Have you had recent incidents that allude to a larger problem?
+Are you getting frequent requests for help in some area?
+Is your team frequently missing their deliverable commitments? What would help?
+Does your area have performance (slow endpoints, inconsistent responses, intermittent errors) or scalability (the feature or area as-is will not scale) concerns?
+Where do you see the biggest instability? Have you talked to operations and support about feedback for  your area?
+Do you have application or rate limits in the right places?
+Have you burned down your security, corrective action, and infradev issues?
+Is your error budget green?
+Have your feature flags been removed from the codebase yet?
+Do you have adequate unit test, integration test and E2E coverage?
+Do you have adequate documentation for your features?
+Do you have adequate telemetry , logging, monitoring of your features?
+Do you have adequate error handling and error codes that allows fast and easy diagnostics?
+
+
+Gather data like this
+
+Master:Broken issues
+~“severity::1” and ~“severity::2”  bugs
+Missed-Slo issues
+Flaky test issues
+~“type::maintenance” issues
+
+
+Think about the future state of your product
+
+Where do you want your product to be this time next year?
+What are the technical requirements to achieve that?
+What are technical topics that would benefit from research/POCs?
+What would make it easier for you to achieve that if it was no longer a factor?
+What would be the performance and/or business impact once you address these issues?
+How would you evolve your team processes to regularly review your technical roadmap?
+
+
+
+Technical roadmap process
+Engineering Managers (EMs) are responsible for collaboratively developing their team’s technical roadmap backlog. All items should be documented as epics and issues using the “Technical Roadmap” label.
+Global initiatives will be defined and must be incorporated into each group’s roadmap and prioritization (e.g., allocating 40% of front-end capacity for Vue upgrade, completing all Cells issues for a specific area by milestone XYZ).
+Prioritization of items should align with:
+
+General business goals
+Engineering vision
+Team capacity and expertise
+
+Planning Guidelines:
+
+Allocate 40% of the overall time budget for technical roadmap items in the normal milestone planning process.
+Use the “Technical roadmap” label for all related issues to facilitate tracking and coordination.
+
+Key Steps:
+
+Identify and document technical debt and improvement opportunities
+Assess impact and effort for each item
+Prioritize based on business value and strategic alignment
+Integrate with existing iteration/milestone planning
+Regularly review and adjust the roadmap
+
+This process ensures a balanced approach between feature development and technical improvements, promoting long-term sustainability and efficiency of the engineering organization.
+Community Contributions
+We have a 3-year goal of reaching 1,000 monthly contributors as a way to mature new stages, add customer-desired features that aren’t on our roadmap, and even translate our product into multiple languages.
+Diversity
+Diverse teams perform better. They provide a sense of belonging that leads to higher levels of trust, better decision making, and a larger talent pool. They also focus more on facts, process facts more carefully, and are more innovative. By hiring globally and increasing the numbers of women and under represented groups (URGs) in the Engineering division, we’re helping everyone bring their best selves to work.
+Growing our team
+Strategic hiring is a top priority, and we’re excited to continue hiring people who are passionate about our product and have the skills to make it the best DevSecOps tool in the market. Our current focus areas include reducing the amount of time between offer and start dates and hiring a diverse team (see above). We’re also implementing industry-standard approaches like structured, behavioral, and situational interviewing to help ensure a consistent interview process that helps to identify the best candidate for every role. We’re excited to have a recruiting org to partner with as we balance the time that managers spend recruiting against the time they spend investing in their current team members.
+Expand customer focus through depth and stability
+As expected, a large part of our focus is on improving our product.
+For Enterprise customers, we’re refining our product to meet the levels of security and reliability that customers rightfully demand from SaaS platforms (SaaS Reliability). We’re also providing more robust utilization metrics to help them discover features relevant to their own DevOps transformations (Usage Reporting) and offering the ability to purchase and manage licenses without spending time contacting Sales or Support (E-Commerce and Cloud Licensing). Lastly, in response to Enterprise customer requests, we’re adding features to support Suggested Reviewers, better portfolio management through Work Items, and Audit Events that provide additional visibility into user passive actions.
+For Free Users, we’re becoming more efficient with our open core offering, so that we can continue to support and give back to students, startups, educational institutions, open source projects, GitLab contributors, and nonprofits.
+For Federal Agencies, we’re obtaining FedRAMP certification to strengthen confidence in the security standards required on our SaaS offering. This is a mandated prerequisite for United States federal agencies to use our product.
+For Hosted Customers, we’re supporting feature parity between Self-Managed and GitLab Hosted environments through the Workspace initiative. We’re also launching GitLab Dedicated for customers who want the flexibility of cloud with the security and performance of a single-tenant environment.
+For customers using CI/CD, we’re expanding the available types of Runners to include macOS, Linux/Docker, and Windows, and we’re autoscaling build agents.
+Taking time off
+
+Note: This process is expected for PTO that is five consecutive days or more, inclusive of adjacent public holidays (excluding weekend days). For PTO that is fewer than five consecutive days, including the cases where there are multiple PTO blocks with fewer than 5 consecutive days and a few working days in-between, a coverage issue is not required but a coverage issue can be filed for PTO of any length, especially if it’d be helpful to balance team continuity and individual flexibility.
+
+In order to ensure business continuity, and deliver on commitments; the Engineering Division is adopting a PTO Coverage Issue Process. Processes like this are already formalized in GitLab (e.g. PM Coverage Issue) and some team’s within Engineering have practiced this regularly at the Management+ level. This allows us to continue to support team member well-being through time away without negatively impacting the rest of the team.
+A PTO Coverage issue is required for appropriate job levels. For lower job levels and below a PTO Coverage issue is recommended as there is value in going through the process of creating the PTO Coverage issue even if there are minimal items to include (for all levels) in that it forces you to think about what you have on your plate and what impact your PTO will have on those items. So whether the result is that the work waits or there is someone designated as a replacement DRI, it makes the decision explicit and documented.
+Once planning for a milestone has been completed (see Monday, 5 days before the milestone begins) PTO for periods longer than 5 consecutive days, inclusive of adjacent public holidays (excluding weekend days), cannot be requested. This is to prevent disrupting plans for that milestone. There are exceptions to this, but all need to be discussed with your manager. Examples include:
+
+urgent scenarios
+a team/individual hits targets earlier in the milestone (we measure impact, not activity)
+a strong need for a team member to take PTO of this length
+
+These issues will help inform teams as they plan their milestones to ensure the work teams are committed to can be achieved with the staff available, or if there will be a lack of staff to achieve those commitments, to work with team members to see what can be done to achieve the results for our customers.
+The process below helps to clarify and expand upon the Flexible PTO Policy by making the coordination with the team members manager explicit.
+1. Creating an Engineering coverage issue
+You should use this issue template to define handshake responsibilities. For extended leave, it is important to find one or more Directly Responsible Individuals (DRIs) that will be able to make decisions while you are away. This may be your manager, another engineer, or maybe the Product Manager for your team. The coverage issue should contain all the necessary information for the DRIs to make good decisions in your absence, so please make sure to include as much detail as needed. The coverage issue should highlight work impact estimates, mitigations identified, and coverage alternatives.
+If additional context needs to be shared to provide color to the coverage issue, you can consider a specific handover meeting to cover further details.
+It is recommended to work with your manager and other stakeholders when considering cross-functional teammate capacity for a coverage task assignment. For example, while it’s optimal for PM, EM, and PDs to assist in covering for each other given their shared knowledge of their product area including customers and users, PM teammates may or may not have the bandwidth or expertise to take on covering engineering specific responsibilities. Alternatively, it may be better for the manager of the engineer or another engineer in the same stage to aid in coverage. Plan to have the necessary conversations across teams and managers.
+2. Sharing your Engineering coverage issue with your manager
+Once you’ve filed your engineering coverage issue, share this with your manager prior to milestone planning so they can review and approve. Check the latest guidance in our PTO policy on how much notice is required.
+Consider whether any new commitments would be affected by your planned PTO. If a team member falls behind on something, they will need to make sure they have a coverage plan in place to ensure success of their commitments.
+3. Manager reviews coverage issue
+Once the team member has shared their coverage issue with their manager, the manager will review the coverage issue and validate assumptions with stakeholders or impacted project DRIs as needed.
+The manager will make a decision on approval or discuss different arrangements or other contingency plans. Once the manager ticks their box on the coverage issue approving the leave, enter the time off into Workday.
+4. Communicate your time off
+After team members’ coverage issue is approved, team members will communicate their time off and enter the PTO into Deel/Workday including a link to their coverage issue. Team members will share their coverage issue with their relevant colleagues via Slack channels, GitLab status, etc. ahead of the milestone planning.
+5. Take your time off
+Please disconnect and take the time off that you need!
+6. Returning from Time Off
+Returning from time off can be overwhelming and daunting. You should work with your DRIs to understand what has changed during your absence and what the current priorities are. Also, communicate transparently that your response time may be slower because you are catching up. Here are some additional tips on how to return back to work after time off.
+Engineering Departments
+There are five departments within the Engineering Division:
+
+DevOps Engineering Department
+AI Engineering Department
+Sec Department
+Infrastructure Platforms
+Support Engineering Department
+
+Other Related Pages
+
+CTO Leadership Team
+Database Engineering
+Development Principles
+Engineering Metrics
+Engineering READMEs
+Frequently Used Projects
+GitLab Innovation Program, managed by the GitLab Legal Team
+Mentorship
+Pajamas Design System
+R&D Tax Credit Applications
+
+Workflows
+
+Engineering Workflow
+
+Code Review
+Security Issues
+Architecture Design
+Root Cause Analysis
+Strategic Priority Codes
+Automation
+GitLab Repositories
+Hiring
+Demos
+Cross-Functional Prioritization
+Developer Onboarding
+Engineering Communication
+Development Processes
+Development Onboarding
+
+
+Issue Triage Policies
+Contributing to Go projects
+Wider Community Merge Request Triage Policies
+Unplanned Critical Patch releases
+Incident Management
+
+GitLab in Production
+
+Workflow Diagram
+Error Budgets
+Performance of GitLab
+Monitoring of GitLab.com
+Production Readiness Guide
+
+People Management
+
+Engineering Career Development
+Engineering Career Mobility Principles
+Emerging Talent @ GitLab
+Engineering Management
+
+Cross-Functional Prioritization
+See the Cross-Functional Prioritization page for more information.
+SaaS Availability Weekly Standup
+To maintain high availability, Engineering runs a weekly SaaS Availability standup to:
+
+Review high severity (S1/S2) public facing incidents
+Review important SaaS metrics
+Track progress of Corrective Actions
+Track progress of Feature Change Locks
+
+Similar to Rounds run at a hospital, this meeting is intended to provide engineering leadership with a review of the reliability of all GitLab Platforms and enable coordinating cross-department discussion and decision making.
+
+SaaS Availability Meeting Agenda
+
+Each week teams from the engineering division report on incidents and key metrics:
+
+Incident Review
+
+Page Volume - indicates the stress on our responding teams
+High severity incidents (S1/S2) - raises visibility of the challenges faced by all GitLab platforms
+
+
+Capacity Planning
+
+P1 and P2 issues and other highlights from each GitLab platform are raised.
+
+
+Action Overview
+
+Overdue S1/S2 infradev issues from each department
+Include screenshots of the following graphs in the agenda.
+Feature Change Locks - each team in an FCL provides an update
+
+
+Discussions and Deep Dives - specific cross-department discussions
+
+Feature Change Locks
+A Feature Change Lock (FCL) is a process to improve the reliability and availability of the GitLab platform. FCLs are enacted for all S1 and S2 severity incidents on any GitLab Platform (GitLab.com, Self-Managed, Dedicated, or Dedicated for Government) including the License App, Customers Dot, and Versions.
+All exceptions must be approved by a VP of Engineering. Reasons for an FCL exception may include:
+
+The incident had no public facing impact
+The incident was not caused by an engineering division change
+
+The team involved is the owner of the service or feature. The team is responsible for both the coordination and completion of the FCL. The manager of the team is responsible for:
+
+Form the group of engineers working under the FCL. By default, it will be the owning team, but it could be a reduced group if there is not enough work for everyone.
+Plan and execute the FCL.
+Inform their manager (e.g. Senior Manager / Director) and Product counterpart that the team will focus efforts towards an FCL which may impact capacity planning.
+Provides updates at the Operational Excellence meeting.
+
+Direct reports involved in an active borrow should be included if they were involved in the authorship or review of the change.
+The purpose is to foster a sense of ownership and accountability amongst our teams, but this should not challenge our no-blame culture.
+Timeline
+Rough guidance on timeline is provided here to set expectations and urgency for an FCL.  We want to balance moving urgently with doing thoughtful important work to improve reliability.  Note that as times shift we can adjust accordingly. The DRI of an FCL should pull in the timeline where possible.
+The following bulleted list provides a suggested timeline starting from incident to completion of the FCL.  “Business day x” in this case refers to the x business day after the incident.
+
+Day 0: Incident
+Business day 1: open the FCL issue and begin planning. Request approval from VP of engineering if an FCL is not believed to be necessary.
+Business day 2-3: planning time
+Business days 2-9:  complete planned work
+Business days 10-11:  closing ceremony, retrospective and report back to the Operational Excellence meeting
+
+Activities
+During the FCL, all in-flight feature work is paused on the impacted service or feature category. Team members involved in the FCL are exclusively focused on reliability work. Maintainer duties can still be done during this period and should keep other teams moving forward. Explicitly higher priority work such as security and data loss prevention should continue as well.
+While an FCL generally will include the team that owns the feature category or service, other team members who contribute to the development of the feature or service may be included. As part of FCL setup, the team should:
+
+Identify all services and feature categories the team is responsible for that are under FCL
+Identify closely coupled or dependent services and teams who may also make changes to those services or feature categories
+Notify those teams about the FCL and coordinate to ensure changes are appropriate within the scope
+Consider applying a Change Lock to your teams services to prevent unintended deployments of your service.
+
+Teams making changes to services or feature categories owned by teams in an FCL should coordinate with the FCL team and should be included in the FCL issue for visibility. The Feature Change Locks project tracks all open FCLs.
+The team(s) must:
+
+Create a public slack channel called #fcl-incident-[number], with members
+
+The Team’s Manager
+The Author and their teammates
+The Product Manager, the stage’s Product leader, and the section’s Product leader
+All reviewer(s)
+All maintainers(s)
+The chain-of-command from the manager to the VP (Sr Manager, Sr/Director, VP, etc)
+
+
+Create an FCL issue in the FCL Project with the information below in the description:
+
+Name the issue: [Group Name] FCL for Incident(s) ####
+Links to the incident, original change, and slack channel
+FCL Timeline
+List of work items
+
+
+Complete the written Incident Review as the first priority after the incident is resolved.  The Incident Review must include completing all fields in the Incident Review section of the issue template. The incident issue should serve as the single source of truth for this information, unless a linked confidential issue is required. Completing it should create a common understanding of the problem space and set a shared direction for the work that needs to be completed.
+See that not only all procedures were followed but also how improvements to procedures could have prevented it
+A work plan referencing all the Issues, Epics, and/or involved MRs must be created and used to identify the scope of work for the FCL. The work plan itself should be an Issue or Epic.
+Daily - add an update comment in your FCL issue or epic using the template:
+
+Exec-level summary
+
+Target End Date
+Highlights/lowlights
+
+
+
+
+Add an agenda item in the SaaS Availability weekly standup and summarize status each week that the FCL remains open.
+Hold an asynchronous closing ceremony in the issue and/or slack channel upon completing the FCL to review the retrospectives and celebrate the learnings. Document all learnings in the issue.
+
+All FCL stakeholders and participants shall participate async. Managers of the groups participating in the FCL, including Sr. EMs and Directors should be invited.
+Outcome includes handbook and GitLab Docs updates where applicable.
+
+
+
+Determining FCL Scope
+What’s In Scope
+The team that owns the service or feature category identified as causal or contributing to the incident goes into FCL. The team pauses all in-flight feature work on the services and feature categories they are responsible for.
+For teams that maintain shared service infrastructure (e.g., the team that maintains Sidekiq infrastructure), if they go into FCL, they may not make changes to that infrastructure. Other teams may continue to use the service normally - for example, adding new Sidekiq jobs or running database migrations. As part of FCL setup, the team should notify other teams who may make changes to the infrastructure about the FCL
+Side-Effects vs Related Causes
+When determining FCL scope, it’s important to distinguish between side-effects and related causes:
+Side-Effects (Team NOT included in FCL scope):
+These are incidents where a change to one feature or service impacts another feature or service unexpectedly:
+
+Example: A Topology Service configuration change causes a 404 error in the Repository tree page, but the repository code itself did not contribute to causing the 404. The repository team would not be subject to an FCL since their code was not a contributing factor. Both teams should contribute to the post-incident review to better understand and improve the dependency or coupling that caused the incident.
+
+Related Causes (Team included in FCL scope):
+These are incidents where external changes occur, but the team’s code, configuration, or service compounds or contributes to the effect:
+
+Example: A shared service configuration change occurs, and a sidekiq job from feature category X compounds the effect due to a slow query, contributing to the incident. The team owning feature category X would be subject to an FCL because their code contributed to the incident’s impact.
+
+The key distinction is whether the team’s code, service, or configuration actively contributed to the incident beyond being a passive recipient of external changes.
+Scope of work during FCL
+After the Incident Review is completed, the team(s) focus is on preventing similar problems from recurring and improving detection. This should include, but is not limited to:
+
+Address immediate corrective actions to prevent incident reoccurrence in the short term
+Introduce changes to reduce incident detection time (improve collected metrics, service level monitoring, which users are impacted)
+Introduce changes to reduce mitigation time (improve rollout process through feature flags, and clean rollbacks)
+Ensure that the incident is reproducible in environments outside of production (Detect issues in staging, increase end-to-end integration test coverage)
+Improve development test coverage to detect problems (Harden unit testing, make it simpler to detect problems during reviews)
+Create issues with general process improvements or asks for other teams
+
+Examples of this work include, but are not limited to:
+
+Fixing items from the Incident Review which are identified as causal or contributing to the incident.
+Improving observability
+Improving unit test coverage
+Adding integration tests
+Improving service level monitoring
+Improving symmetry of pre-production environments
+Improving the GitLab Performance Tool
+Adding mock data to tests or environments
+Making process improvements
+Populating their backlog with further reliability work
+Security work
+Improve communication and workflows with other teams or counterparts
+
+Any work for the specific team kicked off during this period must be completed, even if it takes longer than the duration of the FCL. Any work directly related to the incident should be kicked off and completed even if the FCL is over. Work paused due to the FCL should be the priority to resume after the FCL is over. Items created for other teams or on a global level don’t affect the end of the FCL.
+Engineering Performance Indicator process
+The Product Analytics team is responsible for maintaining Engineering Performance Indicators. Work regarding KPI / RPI is tracked using the Product Analytics task intake tracker.
+Manual verification
+We manually verify that our code works as expected.
+Automated test coverage is essential,
+but manual verification provides a higher level of confidence that features behave as intended and bugs are fixed.
+We manually verify issues when they are in the workflow::verification state.
+Generally, after you have manually verified something, you can close the associated issue.
+See the Product Development Flow to learn more about this issue state.
+We manually verify in the staging environment whenever possible.
+In certain cases we may need to manually verify in the production environment.
+If you need to test features that are built for GitLab Ultimate then you can get added to the issue-reproduce
+group on production and staging environments by asking in the #development Slack channel.
+These groups are on an Ultimate plan.
+Critical Customer Escalations
+We follow the below process when existing critical customer escalations
+requires immediate scheduling of bug fixes or development effort.
+Requirements for critical escalation
+
+Customer is in critical escalation state
+The issues escalated have critical business impact to the customer, determined by Customer Success and Support Engineering leadership
+
+Failure to expedite scheduling may have cascading business impact to GitLab
+
+
+Approval from a VP from Customer Success AND a Director of Support Engineering are required to expedite scheduling
+
+Customer Success: approval from VP, Customer Success Management - Sherrod Patching
+Support Engineering: approval from VP, Support - Johnny Scarborough
+
+
+
+Process
+
+The issue priority is set to ~"priority::1" regardless of severity
+The label ~"critical-customer-escalation" is applied to the issue
+The issue is scheduled within 1 business day
+
+For issues of type features, approval from the Product DRI is needed.
+
+
+The DRI or their delegate provides daily process updates in the escalated customer slack channel
+
+DRI
+
+If issue is type bug DRI is the Director of Development
+If issue is type feature DRI is the Director of Product
+If issue requires Infrastructure work the DRI is the Engineering Manager in Infrastructure
+
+The DRI can use the customer critical merge requests process to expedite code review & merge.
+Pairing Engineers on priority::1/severity::1 Issues
+In most cases, a single engineer and maintainer review are adequate to handle a priority::1/severity::1 issue. However, some issues are highly difficult or complicated. Engineers should treat these issues with a high sense of urgency. For a complicated priority::1/severity::1 issue, multiple engineers should be assigned based on the level of complexity. The issue description should include the team member and their responsibilities.
+
+
+
+Team Member
+Responsibility
+
+
+
+
+Team Member 1
+Reproduce the Problem
+
+
+Team Member 2
+Audit Code Base for other places where this may occur
+
+
+
+If we have cases where three or five or X people are needed, Engineering Managers should feel the freedom to execute on a plan quickly.
+Following this procedure will:
+
+Decrease the time it takes to resolve priority::1/severity::1 issues
+Allow for a smooth handover of the issue in case of OOO or End of the Work Day
+Provide support for Engineers if they are stuck on a problem
+Provide another set of eyes on topics with high urgency or securing security-related fixes
+
+Internal Engineering handbook
+There are some engineering handbook topics that are internal only. These topics can be viewed by GitLab team members in the engineering section of the internal handbook.
+
+
+
+
+AI Engineering
+Vision Our goal is not merely to launch features, but to ensure they land successfully and provide …
+
+
+Architecture
+Complexity at Scale As GitLab grows, through the introduction of new features and improvements on …
+
+
+CTO Leadership Team
+The CTO Leadership Team is composed of the CTO’s direct reports and the Office of the CTO …
+
+
+Data Engineering and Monetization
+Building the unified data foundation, both operational and analytical, that scales GitLab across every deployment model and unlocks intelligent monetization.
+
+
+Deployments and Releases
+Overview and terminology This page describes the deployment and release approach used to deliver …
+
+
+Development
+
+
+
+DevOps Engineering
+Vision Our goal is not merely to launch features, but to ensure they land successfully and provide …
+
+
+Embody Team
+The Embody Team is a small team focused on experimental functionality.
+Vision To discover and …
+
+
+Engineering Career Development
+The Three Components of Career Development There are three important components of developing …
+
+
+Engineering Error Budgets
+The error budget provides a clear, objective metric that determines how unreliable the service is allowed to be within a single quarter.
+
+
+Engineering Projects
+ Name Location about.gitlab.com gitlab-com/marketing/digital-experience/about-gitlab-com AI Catalog …
+
+
+Engineering Team Readmes
+
+
+
+Engineering Workflow
+This document explains the workflow for anyone working with issues in GitLab Inc.
+
+
+GitLab Brain
+GitLab Brain turns what GitLab knows into intelligence for every person and every agent who builds.
+
+
+GitLab Releases
+Looking for product release information? See release posts, releases page, What’s new, …
+
+
+Incident Management
+This page has moved to Incident Management.
+
+
+
+Infrastructure
+GitLab Infrastructure
+
+
+Infrastructure Platforms
+The Infrastructure Platforms department is responsible for the availability, reliability, performance, and scalability of GitLab SaaS Platforms and supporting services
+
+
+Monitoring of GitLab.com
+GitLab.com Service Availability The availability of GitLab.com is monitored per customer. The …
+
+
+On-Call
+This page has moved to On-Call Processes and Policies.
+
+
+
+Open Source at GitLab
+We believe in Open Source As a company, GitLab is dedicated to open source. Not only do we believe …
+
+
+Performance
+Performance Facets We categorize performance into 3 facets
+Backend Frontend Infrastructure Backend …
+
+
+Policies related to GitLab.com
+The handbook pages nested under “policies” directory are controlled documents, and …
+
+
+R&D Tax Credits
+GitLab submits applications for R&D Tax Credits in a number of jurisdictions that implement …
+
+
+Recognition in Engineering
+Engineering Quarterly Achievers Quarterly, CTO Leadership will recognize Engineering team members …
+
+
+Testing
+ ⚠️ Note: As part of the DevOps transformation, testing is no longer a centrally-managed function. …
+
+
+  Last modified October 30, 2026: Delete Values page and all it's dependent references (2666725a)
+
+
+
+ View page source
+
+-
+
+ Edit this page
+
+
+
+-
+please contribute.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+© 2026 GitLab All Rights Reserved
+ Privacy Statement
+
+Cookie Settings
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

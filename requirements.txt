@@ -1,0 +1,14 @@
+langchain
+langgraph
+langchain-chroma
+langchain-community
+rich
+python-dotenv
+langchain-text-splitters
+langchain-groq
+langchain-google-genai
+rank-bm25
+sentence-transformers
+pytest
+beautifulsoup4
+langchain_huggingface 
