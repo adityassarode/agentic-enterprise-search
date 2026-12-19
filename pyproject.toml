@@ -1,0 +1,17 @@
+[project]
+name = "agentic-enterprise-search"
+version = "0.1.0"
+description = "Agentic enterprise search and knowledge retrieval system built with LangGraph, combining hybrid search, intelligent query routing, self-correcting retrieval, and source-verified answers with citations."
+readme = "README.md"
+authors = [
+    { name = "Aditya Sarode", email = "hello@adityasarode.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+agentic-enterprise-search = "agentic_enterprise_search:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
