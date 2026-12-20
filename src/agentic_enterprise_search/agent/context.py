@@ -1,8 +1,10 @@
 import json
+import tiktoken
 
+encoding = tiktoken.get_encoding("o200k_harmony")
 from langchain_core.messages import HumanMessage, AIMessage
 
-from agentic_enterprise_search.llm import llm
+
 from agentic_enterprise_search.config import (
     MAX_HISTORY_TOKENS,
     MAX_EVIDENCE_TOKENS
@@ -14,7 +16,12 @@ def normalize_query(query: str) -> str:
 
 
 def count_tokens(content: str) -> int:
-    return llm.get_num_tokens(content)
+    return len(
+        encoding.encode(
+            content,
+            disallowed_special=()
+        )
+    )
 
 
 def get_current_turn(messages):

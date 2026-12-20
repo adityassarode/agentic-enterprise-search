@@ -91,6 +91,17 @@ Generated answer:
 {draft.content}
 """)
     ])
+    print("\n--- ORIGINAL ANSWER ---")
+    print(draft.content)
+
+    print("\n--- VERIFIED ANSWER ---")
+    print(result.answer)
+
+    print("\n--- UNSUPPORTED CLAIMS ---")
+    print(result.unsupported_claims)
+
+    print("\n--- ANSWER CHANGED ---")
+    print(draft.content != result.answer)
     print(f"Verification: {perf_counter() - start:.2f}s")
     print(f"Supported: {result.supported}")
     print(f"Complete: {result.complete}")

@@ -36,14 +36,35 @@ def unique_queries(queries: list[str]) -> list[str]:
 
 
 async def internal_search(query: str):
+    start = perf_counter()
+
     documents = await hybrid_search(query)
+
+    print(
+        f"[Internal] {query} | "
+        f"Retrieved: {len(documents)} | "
+        f"Time: {perf_counter() - start:.2f}s"
+    )
+
+    rerank_start = perf_counter()
 
     ranked_documents = await asyncio.to_thread(
         rerank_documents,
         query,
         documents,
-        ttop_k=RERANK_TOP_K
+        top_k=RERANK_TOP_K
     )
+
+    print(
+        f"[Reranker] {query} | "
+        f"Selected: {len(ranked_documents)} | "
+        f"Time: {perf_counter() - rerank_start:.2f}s"
+    )
+
+    for doc in ranked_documents:
+        print(
+            f"  Source: {doc.metadata.get('source', '')}"
+        )
 
     return {
         "query": query,
@@ -58,9 +79,22 @@ async def internal_search(query: str):
 
 
 async def web_search(query: str):
+    start = perf_counter()
+
     response = await search_tool.ainvoke({
         "query": query
     })
+
+    results = response.get("results", [])
+
+    print(
+        f"[Web] {query} | "
+        f"Results: {len(results)} | "
+        f"Time: {perf_counter() - start:.2f}s"
+    )
+
+    for result in results:
+        print(f"  Source: {result.get('url', '')}")
 
     return {
         "query": query,
@@ -70,7 +104,7 @@ async def web_search(query: str):
                 "source": result.get("url", ""),
                 "title": result.get("title", "")
             }
-            for result in response.get("results", [])
+            for result in results
         ]
     }
 
@@ -112,6 +146,18 @@ async def execute_searches(
         "web": web_results
     }
 
+def log_evidence(results: dict, stage: str):
+    print(f"\n--- Evidence {stage} ---")
+
+    for source in ("internal", "web"):
+        for group in results.get(source, []):
+            print(
+                f"{source}: {group['query']} | "
+                f"Documents: {len(group['results'])}"
+            )
+
+            if "error" in group:
+                print(f"Error: {group['error']}")
 
 @tool
 def search_knowledge(
@@ -136,15 +182,25 @@ def search_knowledge(
     start = perf_counter()
 
     results = asyncio.run(
-        execute_searches(
-            internal_queries,
-            web_queries
-        )
+        execute_searches(internal_queries, web_queries)
     )
+
+    print(f"Search execution: {perf_counter() - start:.2f}s")
+
+    log_evidence(results, "BEFORE BUDGET")
+
+    budget_start = perf_counter()
 
     results = budget_evidence(results)
 
-    print(f"Search: {perf_counter() - start:.2f}s")
+    print(
+        f"Evidence budgeting: "
+        f"{perf_counter() - budget_start:.2f}s"
+    )
+
+    log_evidence(results, "AFTER BUDGET")
+
+    print(f"Total search: {perf_counter() - start:.2f}s")
 
     return results
 
