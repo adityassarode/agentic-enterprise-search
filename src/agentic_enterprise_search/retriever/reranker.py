@@ -1,23 +1,24 @@
-from functools import lru_cache
+from threading import Lock
 
 from sentence_transformers import CrossEncoder
 from langchain_core.documents import Document
 
+from agentic_enterprise_search.config import RERANK_TOP_K
 
-@lru_cache(maxsize=1)
-def get_model() -> CrossEncoder:
-    return CrossEncoder(
-        "cross-encoder/ms-marco-MiniLM-L-6-v2",
-        device="cpu",
-    )
+
+model = CrossEncoder(
+    "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    device="cpu"
+)
+
+model_lock = Lock()
 
 
 def rerank_documents(
     query: str,
     documents: list[Document],
-    top_k: int = 5,
+    top_k: int = RERANK_TOP_K
 ) -> list[Document]:
-    """Rank documents based on their relevance to the query."""
 
     if not documents or top_k <= 0:
         return []
@@ -27,12 +28,19 @@ def rerank_documents(
         for doc in documents
     ]
 
-    scores = get_model().predict(pairs)
+    with model_lock:
+        scores = model.predict(
+            pairs,
+            batch_size=16,
+            show_progress_bar=False
+        )
 
     ranked = sorted(
         zip(documents, scores),
         key=lambda item: item[1],
-        reverse=True,
+        reverse=True
     )
 
-    return [doc for doc, score in ranked[:top_k]]
+    return [
+        doc for doc, score in ranked[:top_k]
+    ]

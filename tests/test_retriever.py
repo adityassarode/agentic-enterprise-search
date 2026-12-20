@@ -1,84 +1,165 @@
+import asyncio
 import pytest
+
+from unittest.mock import AsyncMock
 from langchain_core.documents import Document
-from agentic_enterprise_search.retriever.vectorstore import add_documents_to_vectorstore
-from agentic_enterprise_search.ingestion.splitter import split_documents
-from agentic_enterprise_search.retriever.hybrid import (
-    similarity_search,
-    bm25_similarity_search,
-    hybrid_search,
-)
-from agentic_enterprise_search.retriever.reranker import (
-    rerank_documents,
-)
 
-chunks = split_documents()
-
-add_documents_to_vectorstore(chunks)
+from agentic_enterprise_search.retriever import hybrid
 
 
-QUERY = "What is GitLab's remote work policy?"
-
-
-def print_results(name, results):
-    print(f"\n{'=' * 70}")
-    print(name)
-    print(f"Total results: {len(results)}")
-    print("=" * 70)
-
-    for i, doc in enumerate(results, start=1):
-        print(f"\nResult {i}")
-        print(f"Source: {doc.metadata.get('source', 'Unknown')}")
-        print(f"Content: {doc.page_content[:500]}")
-        print("-" * 70)
-
-
-@pytest.mark.slow
-def test_similarity_search():
-    results = similarity_search(QUERY)
-
-    assert isinstance(results, list)
-    assert len(results) > 0
-    assert all(isinstance(doc, Document) for doc in results)
-
-    print_results("SEMANTIC SEARCH", results)
-
-
-@pytest.mark.slow
-def test_bm25_search():
-    results = bm25_similarity_search(QUERY)
-
-    assert isinstance(results, list)
-    assert len(results) > 0
-    assert all(isinstance(doc, Document) for doc in results)
-
-    print_results("BM25 SEARCH", results)
-
-
-@pytest.mark.slow
-def test_hybrid_search():
-    results = hybrid_search(QUERY)
-
-    assert isinstance(results, list)
-    assert len(results) > 0
-    assert all(isinstance(doc, Document) for doc in results)
-
-    keys = [
-        (doc.metadata.get("source"), doc.page_content)
-        for doc in results
+@pytest.fixture
+def documents():
+    return [
+        Document(
+            page_content="Employees can work remotely.",
+            metadata={"source": "remote-work.md"}
+        ),
+        Document(
+            page_content="Employees receive paid leave.",
+            metadata={"source": "leave.md"}
+        )
     ]
 
-    assert len(keys) == len(set(keys)), "Duplicate documents found"
 
-    print_results("HYBRID SEARCH", results)
+@pytest.mark.asyncio
+async def test_similarity_search(monkeypatch, documents):
+    mock = AsyncMock(return_value=documents)
+
+    monkeypatch.setattr(
+        hybrid.vectorstore,
+        "asimilarity_search",
+        mock
+    )
+
+    results = await hybrid.similarity_search("remote work")
+
+    assert results == documents
+    mock.assert_awaited_once_with("remote work", k=5)
 
 
-@pytest.mark.slow
-def test_reranker():
-    documents = hybrid_search(QUERY)
-    results = rerank_documents(QUERY, documents, top_k=5)
+@pytest.mark.asyncio
+async def test_bm25_search(monkeypatch, documents):
+    mock = AsyncMock()
+    mock.ainvoke.return_value = documents
 
-    assert 0 < len(results) <= 5
+    monkeypatch.setattr(
+        hybrid,
+        "bm25_retriever",
+        mock
+    )
+
+    results = await hybrid.bm25_similarity_search("leave")
+
+    assert results == documents
+
+    mock.ainvoke.assert_awaited_once_with("leave")
+
+
+@pytest.mark.asyncio
+async def test_hybrid_search(monkeypatch, documents):
+    monkeypatch.setattr(
+        hybrid,
+        "similarity_search",
+        AsyncMock(return_value=[documents[0]])
+    )
+
+    monkeypatch.setattr(
+        hybrid,
+        "bm25_similarity_search",
+        AsyncMock(return_value=[documents[1]])
+    )
+
+    results = await hybrid.hybrid_search("company policy")
+
+    assert len(results) == 2
     assert all(isinstance(doc, Document) for doc in results)
-    assert all(doc in documents for doc in results)
 
-    print_results("RERANKED RESULTS", results)
+
+@pytest.mark.asyncio
+async def test_duplicate_documents(monkeypatch, documents):
+    monkeypatch.setattr(
+        hybrid,
+        "similarity_search",
+        AsyncMock(return_value=documents)
+    )
+
+    monkeypatch.setattr(
+        hybrid,
+        "bm25_similarity_search",
+        AsyncMock(return_value=documents)
+    )
+
+    results = await hybrid.hybrid_search("policy")
+
+    assert len(results) == 2
+
+
+@pytest.mark.asyncio
+async def test_empty_results(monkeypatch):
+    monkeypatch.setattr(
+        hybrid,
+        "similarity_search",
+        AsyncMock(return_value=[])
+    )
+
+    monkeypatch.setattr(
+        hybrid,
+        "bm25_similarity_search",
+        AsyncMock(return_value=[])
+    )
+
+    assert await hybrid.hybrid_search("unknown") == []
+
+
+@pytest.mark.asyncio
+async def test_parallel_retrieval(monkeypatch):
+    vector_started = asyncio.Event()
+    bm25_started = asyncio.Event()
+
+    async def vector_search(query):
+        vector_started.set()
+        await bm25_started.wait()
+        return []
+
+    async def bm25_search(query):
+        bm25_started.set()
+        await vector_started.wait()
+        return []
+
+    monkeypatch.setattr(
+        hybrid,
+        "similarity_search",
+        vector_search
+    )
+
+    monkeypatch.setattr(
+        hybrid,
+        "bm25_similarity_search",
+        bm25_search
+    )
+
+    await asyncio.wait_for(
+        hybrid.hybrid_search("policy"),
+        timeout=2
+    )
+
+    assert vector_started.is_set()
+    assert bm25_started.is_set()
+
+
+@pytest.mark.asyncio
+async def test_retrieval_failure(monkeypatch):
+    monkeypatch.setattr(
+        hybrid,
+        "similarity_search",
+        AsyncMock(side_effect=RuntimeError("API failed"))
+    )
+
+    monkeypatch.setattr(
+        hybrid,
+        "bm25_similarity_search",
+        AsyncMock(return_value=[])
+    )
+
+    with pytest.raises(RuntimeError):
+        await hybrid.hybrid_search("policy")

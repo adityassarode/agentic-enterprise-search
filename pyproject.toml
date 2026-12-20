@@ -46,3 +46,10 @@ explicit = true
 markers = [
     "slow: tests requiring real models or external resources",
 ]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"
+
+[dependency-groups]
+dev = [
+    "pytest-asyncio>=1.5.0",
+]

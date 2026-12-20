@@ -9,6 +9,5 @@ embeddings = HuggingFaceEmbeddings(
     encode_kwargs={
         "normalize_embeddings": True,
         "batch_size": 16
-    },
-    show_progress=True
+    }
 )

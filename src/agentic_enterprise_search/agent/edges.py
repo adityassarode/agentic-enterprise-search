@@ -1,42 +1,28 @@
-
+from typing import Literal
+from langchain_core.messages import ToolMessage
 
 from agentic_enterprise_search.agent.state import AgentState
+from agentic_enterprise_search.agent.nodes import get_current_turn
+from langgraph.graph import END
 
 
-def search_router(
-    state: AgentState,
-):
 
-    if state["route"] == "retrieve":
-        return "retrieve_documents"
+def agent_router(state: AgentState):
 
-    elif state["route"] == "web_search":
-        return "web_search"
+    messages = state["messages"]
+    last_message = messages[-1]
 
-    return "direct_answer"
+    if last_message.tool_calls:
+        return "tools"
 
-def relevance_router(
-    state: AgentState,
-):
+    current_turn = get_current_turn(messages)
 
-    if state["sufficient_information"]:
-        return "generate_answer"
+    search_used = any(
+        isinstance(message, ToolMessage)
+        for message in current_turn
+    )
 
-    if state["retrieval_retries"] >= 2:
-        return "insufficient_information"
+    if search_used:
+        return "verify_answer"
 
-    return "rewrite_query"
-
-
-def answer_supported_router(
-    state: AgentState,
-):
-
-    if state["supported"]:
-        return "answer_with_citations"
-
-    if state["correction_retries"] >= 2:
-        return "unable_to_verify"
-
-    return "correct_answer"
-
+    return END

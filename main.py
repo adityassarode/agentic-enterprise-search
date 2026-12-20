@@ -1,30 +1,42 @@
-from src.agentic_enterprise_search.agent.graph import workflow
 from langchain_core.messages import HumanMessage
-import traceback
+from agentic_enterprise_search.agent.graph import workflow
+from rich import print
+import uuid
 
-thread_id = "2"
-config = {"configurable": {"thread_id": thread_id}}
+
+config = {
+    "configurable": {
+        "thread_id": str(uuid.uuid4())
+    },
+    "recursion_limit": 25
+}
+
 
 while True:
-    user_question = input("\nYou: ").strip()
 
-    if user_question.lower() in ["exit", "quit"]:
+    user_input = input("\nYou: ").strip()
+
+    if user_input.lower() in ["exit", "quit"]:
         break
 
-    if not user_question:
+    if not user_input:
         continue
 
-    initial_state = {
-        "question": user_question,
-        "messages": [HumanMessage(content=user_question)],
-        "retrieval_retries": 0,
-        "correction_retries": 0
-    }
-
     try:
-        result = workflow.invoke(initial_state, config=config)
-        print("\nAI:", result["answer"])
+
+        result = workflow.invoke(
+            {
+                "messages": [
+                    HumanMessage(content=user_input)
+                ]
+            },
+            config=config
+        )
+
+        print(
+            "\nAI:",
+            result["messages"][-1].content
+        )
 
     except Exception as error:
-        print(f"\nError: {error}")
-        traceback.print_exc()
+        print("\nError:", error)
