@@ -10,11 +10,6 @@ However, not every query requires retrieval, retrieved documents may not always 
 
 Agentic Enterprise Search explores a more adaptive approach, where the agent can determine when to retrieve information, evaluate retrieval quality, reformulate queries, search external sources and verify answers before returning them to the user.
 
-## Architecture
-
-![Agentic Enterprise Search Architecture](./assets/agentic-enterprise-search.png)
-
-The workflow is orchestrated using LangGraph, with conditional routing and feedback loops that allow the agent to adapt its execution based on the query, retrieved documents and generated response.
 
 ## Core Features
 
